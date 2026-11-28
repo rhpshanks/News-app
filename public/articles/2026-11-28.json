@@ -1,0 +1,449 @@
+{
+  "generatedAt": "2026-11-28T09:12:41+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "JUI-F claims scores held amid protests",
+      "summary": "AI summary: JUI-F staged protests across Khyber Pakhtunkhwa, Balochistan and parts of Punjab over what it called the detention of party chief Maulana Fazlur Rehman, claiming dozens of workers and leaders were arrested, while Lahore police said Fazl was never held and some arrests were tied to an FIR over a motorway blockade.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2047559/jui-f-claims-scores-held-amid-protests"
+        }
+      ],
+      "timestamp": "Nov 28, 8:23 AM",
+      "publishedAt": "2026-11-28T08:23:14+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Road blockades cause local disruption but no direct economic measures are reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "A major religious party in open street confrontation with authorities over its chief's alleged detention signals political friction."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Protests, road blockades and mass arrests disrupt daily movement and raise public order concerns."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited direct relevance to markets or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Report carries both the party's arrest claims and the police denial."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but most arrest counts are unverified party claims and police figures are loosely attributed."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Courts yet to settle if men can be prosecuted over 'marital rape': report",
+      "summary": "AI summary: A regional review by the SAMAJ coalition found that although Pakistan's 2006 rape law dropped any reference to marital status, no superior court has confirmed husbands can be prosecuted, citing Lahore High Court rulings against the idea; the piece also carries Senator Sherry Rehman's warning on the scale of child marriage.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2047555/courts-yet-to-settle-if-men-can-be-prosecuted-over-marital-rape-report"
+        }
+      ],
+      "timestamp": "Nov 28, 7:40 AM",
+      "publishedAt": "2026-11-28T07:40:55+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Highlights a legal gap but involves no immediate institutional change."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Points to weak legal protection for women against marital sexual violence and widespread child marriage."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Advocacy-led findings, but framing is about legal ambiguity rather than favoring government or opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read; based on a single advocacy report with no official response included."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "AJK PM extends olive branch to protesters in Rawalakot",
+      "summary": "AI summary: At a rally in Muzaffarabad, AJK Prime Minister Iftikhar Gillani offered talks with Rawalakot protesters within legal limits and urged them to keep away from armed groups, while outlining a 100-day development plan; the assembly speaker also called for polls to fill seven vacant Poonch seats.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2047568/ajk-pm-extends-olive-branch-to-protesters-in-rawalakot"
+        }
+      ],
+      "timestamp": "Nov 28, 7:18 AM",
+      "publishedAt": "2026-11-28T07:18:08+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Development pledges are announced but not yet funded or implemented."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Ongoing unrest in Rawalakot and seven vacant assembly seats point to strained governance in AJK, even with dialogue offered."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Continuing protests and references to armed groups suggest instability affecting residents."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "All speakers are government figures, but the piece reports their statements without overt editorializing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it is single-source and carries no protester response."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "PM calls for stronger Pak-Oman ties",
+      "summary": "AI summary: PM Shehbaz Sharif pressed for deeper trade, investment, energy and defence links in a meeting with Oman's ambassador, and separately ordered all PCSIR laboratories to pursue international accreditation, with a third-party validation report and a committee to review the council's mandate and performance.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2047567/pm-calls-for-stronger-pak-oman-ties"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451113/pm-directs-pcsir-labs-to-obtain-intl-accreditation"
+        }
+      ],
+      "timestamp": "Nov 28, 2:09 AM",
+      "publishedAt": "2026-11-28T02:09:37+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Accredited testing labs could ease export certification, and closer Oman ties may support trade and investment."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine diplomatic and administrative directives with no effect on stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Little immediate effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Lab accreditation and export support matter to exporters and industry."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Based on official releases, but straightforward reporting without partisan framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Corroborated by two outlets with matching details on the PCSIR directives, one read in full."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Human organ transplantation: PHOTA taking steps to streamline system",
+      "summary": "AI summary: Punjab's organ transplantation authority is working to streamline its system after a meeting chaired by health minister Khawaja Salman Rafique, alongside reported figures on surgeries, dialysis sessions and lab tests at Punjab Social Security hospitals over four months.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451119/human-organ-transplantation-phota-taking-steps-to-streamline-system"
+        }
+      ],
+      "timestamp": "Nov 28, 2:09 AM",
+      "publishedAt": "2026-11-28T02:09:37+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Administrative health reforms with no direct economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine provincial administration."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Better-regulated transplant services and hospital capacity may benefit patients."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not market relevant."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Based on official claims without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Working from the RSS excerpt only; figures are official and unverified."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "CBD pays tribute to Pak’s first astronaut in orbit",
+      "summary": "AI summary: Punjab's Central Business District authority honoured astronaut Zeshan Ali with a tribute video on a large 3D screen at CBD Vertex in Lahore, with its CEO congratulating him.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451120/cbd-pays-tribute-to-paks-first-astronaut-in-orbit"
+        }
+      ],
+      "timestamp": "Nov 28, 2:09 AM",
+      "publishedAt": "2026-11-28T02:09:37+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Promotional event with no economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No political dimension."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "A moment of national pride with broad public appeal."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not market relevant."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Celebratory reporting without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Working from the RSS excerpt only."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Pleas of Afghan students: LHC seeks replies from PMDC, others",
+      "summary": "AI summary: The Lahore High Court asked the PMDC and other respondents to respond by December 1 to a petition from Afghan MBBS students seeking registration ahead of their first professional exam in January 2027.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451114/pleas-of-afghan-students-lhc-seeks-replies-from-pmdc-others"
+        }
+      ],
+      "timestamp": "Nov 28, 2:09 AM",
+      "publishedAt": "2026-11-28T02:09:37+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine judicial proceeding."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Affects a small group of students' education pending a ruling."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not market relevant."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Procedural court reporting."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Working from the RSS excerpt only."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Pakistan to continue constructive role for conflict resolution through peace, dialogue: envoy",
+      "summary": "AI summary: In a Thanksgiving message, Pakistan's ambassador to the US, Rizwan Saeed Sheikh, said Pakistan would keep offering mediation in disputes, crediting the past year with stronger ties to Washington and describing Pakistan's role in shaping the US-Iran 'Islamabad MoU'.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/692922-pakistan-to-continue-constructive-role-for-conflict-resolution-through-peace-dialogue-amb-sheikh"
+        }
+      ],
+      "timestamp": "Nov 27, 3:45 PM",
+      "publishedAt": "2026-11-27T15:45:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No concrete economic measures announced."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Signals a stable diplomatic posture and improved relations with the US."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Diplomatic messaging with little immediate market impact."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports an official message as such; claims are attributed to the ambassador."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but all claims are the envoy's own with no independent verification."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Boat capsizing off Libya involving Pakistani migrants yet to be verified, says FO",
+      "summary": "AI summary: The Foreign Office said reports of a Europe-bound migrant boat carrying Pakistanis capsizing off Libya on November 21 remain unverified and that the Tripoli embassy is checking with Libyan authorities and the IOM; a separate report says at least 25 people from Bajaur are feared dead or missing, and police and the FIA have opened smuggling probes.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/692853-boat-capsizing-off-libya-involving-pakistanis-yet-to-be-verified-says-fo"
+        }
+      ],
+      "timestamp": "Nov 27, 2:51 PM",
+      "publishedAt": "2026-11-27T14:51:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic effect, though irregular migration reflects economic pressure."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Official response is procedural; no institutional impact."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Possible loss of many lives and grief for Bajaur families highlight the human cost of human smuggling."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not market relevant."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Official statement presented with the unconfirmed toll clearly attributed."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read; casualty figures rest on one attributed report and remain unconfirmed."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "Pakistani woman makes waves, breaks jet ski barriers",
+      "summary": "AI summary: A feature profiles Farhat Jabeen, a 35-year-old mother of four who works as a jet ski instructor at Kallar Kahar Lake in Chakwal, giving women a way to enjoy water rides where custom discourages riding with male drivers.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/692846-pakistani-woman-makes-waves-breaks-jet-ski-barriers"
+        }
+      ],
+      "timestamp": "Nov 27, 2:04 PM",
+      "publishedAt": "2026-11-27T14:04:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Small-scale tourism employment story with minimal economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No political dimension."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Expands recreational access and visible roles for women."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not market relevant."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Human-interest feature with no partisan framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; first-hand, low-stakes feature with named sources."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Pakistan, Saudi Arabia, Turkiye reaffirm commitment to collective defence at Islamabad meeting",
+      "summary": "AI summary: After the Makkah Defence Alliance committee met in Islamabad, Foreign Minister Ishaq Dar said Pakistan, Saudi Arabia and Turkiye reaffirmed collective defence and sovereignty, condemned Houthi attacks on Saudi civilians, and discussed a secretariat in Saudi Arabia and defence-industry cooperation.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/692826-yemen-conflict-on-agenda-as-makkah-defence-alliance-meeting-begins-in-islamabad-today"
+        }
+      ],
+      "timestamp": "Nov 27, 10:55 AM",
+      "publishedAt": "2026-11-27T10:55:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Defence-industry cooperation is discussed but no deals or figures are given."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Reinforces regional alliances and diplomatic standing."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life, though regional conflict remains a backdrop."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Regional security alignment and defence-industry plans are of interest to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Sourcing is official, but reported straightforwardly without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read; claims come from official statements without independent comment."
+        }
+      }
+    }
+  ]
+}
