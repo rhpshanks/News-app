@@ -1,0 +1,215 @@
+{
+  "generatedAt": "2026-11-29T09:25:00+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Pakistan still in grip of measles amid decline in global deaths",
+      "summary": "AI summary: A new WHO report says worldwide measles deaths hit a record low in 2025, but provisional WHO data places Pakistan sixth globally with over 8,000 confirmed cases between April and September 2026, while local health figures point to dozens of child deaths earlier in the year.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2047753/pakistan-still-in-grip-of-measles-amid-decline-in-global-deaths" }
+      ],
+      "timestamp": "Nov 29, 8:39 AM",
+      "publishedAt": "2026-11-29T08:39:38+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "A public health story with no direct effect on prices, jobs or business activity." },
+        "political": { "value": "neutral", "reason": "Points to gaps in immunisation coverage but involves no institutional dispute." },
+        "social": { "value": "negative", "reason": "Ongoing measles spread and child deaths, plus a large pool of unvaccinated children, threaten public health." },
+        "market": { "value": "low", "reason": "Little relevance to investors beyond the general health sector." },
+        "lean": { "value": "balanced", "reason": "Data driven reporting based on WHO and health authority figures without partisan framing." },
+        "confidence": { "value": "high", "reason": "Full article read; figures attributed to WHO and Pakistani health data, with the differing periods clearly noted." }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Trade deficit with nine states widens by 26pc",
+      "summary": "AI summary: Pakistan's trade gap with nine regional countries grew by about 26 percent to roughly $6.5 billion, driven mainly by rising imports from China, while exports to Afghanistan and India collapsed after trade suspensions.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2047769/trade-deficit-with-nine-states-widens-by-26pc" }
+      ],
+      "timestamp": "Nov 29, 7:57 AM",
+      "publishedAt": "2026-11-29T07:57:03+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "negative", "reason": "A widening regional trade deficit and falling exports add pressure on the external account." },
+        "political": { "value": "neutral", "reason": "Trade data analysis with no direct governance implication." },
+        "social": { "value": "neutral", "reason": "No immediate effect on daily life is described." },
+        "market": { "value": "high", "reason": "Trade balance and export trends matter directly to investors, exporters and currency outlook." },
+        "lean": { "value": "balanced", "reason": "Straight statistical reporting without partisan framing." },
+        "confidence": { "value": "medium", "reason": "Full article read, but figures are not tied to a named official source and reporting periods are mixed." }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Pakistan’s digital talent falls short of rising demand: World Bank",
+      "summary": "AI summary: A World Bank study finds Pakistan's education and training system is not producing enough skilled workers in AI, cloud, cybersecurity and data fields, citing outdated curricula and weak industry links, and recommends a unified skills framework and wider internships.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2047758/pakistans-digital-talent-falls-short-of-rising-demand-world-bank" }
+      ],
+      "timestamp": "Nov 29, 7:47 AM",
+      "publishedAt": "2026-11-29T07:47:41+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "negative", "reason": "A digital skills gap limits growth in tech jobs and the IT export sector." },
+        "political": { "value": "neutral", "reason": "A policy assessment by a multilateral lender, not a political dispute." },
+        "social": { "value": "neutral", "reason": "Long term implications for employment, but no immediate change to daily life." },
+        "market": { "value": "medium", "reason": "Relevant to IT firms and investors weighing talent availability." },
+        "lean": { "value": "balanced", "reason": "Reports the World Bank's findings without favouring any political side." },
+        "confidence": { "value": "medium", "reason": "Full article read; single source report, and the exact feed timestamp was confirmed only via the article page." }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "MQM cancels Karachi rally",
+      "summary": "AI summary: MQM-P called off its November 29 rally in Karachi over law and order concerns, after the city commissioner refused its proposed route along Shahrah-e-Faisal near Mazar-e-Quaid on police security advice.",
+      "sources": [
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40451230/mqm-cancels-karachi-rally" }
+      ],
+      "timestamp": "Nov 29, 2:20 AM",
+      "publishedAt": "2026-11-29T02:20:54+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "Cancelling the rally avoids possible traffic disruption but has no measurable economic effect." },
+        "political": { "value": "neutral", "reason": "A party stood down after a route was refused, with no reported confrontation." },
+        "social": { "value": "neutral", "reason": "Security concerns were cited, but the cancellation itself avoids disruption to the city." },
+        "market": { "value": "low", "reason": "Minimal relevance to business decisions." },
+        "lean": { "value": "balanced", "reason": "Gives both the party's reason and the administration's explanation." },
+        "confidence": { "value": "medium", "reason": "Article read, but it is short and gives limited detail on the security threat." }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Governor for stronger Pak-Bangladesh trade ties",
+      "summary": "AI summary: Sindh Governor Nehal Hashmi told a visiting Bangladeshi parliamentary delegation that two way trade remains under $1 billion despite a combined population above 400 million, and proposed regular business dialogue and easier visa and customs rules.",
+      "sources": [
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40451227/governor-for-stronger-pak-bangladesh-trade-ties" }
+      ],
+      "timestamp": "Nov 29, 2:20 AM",
+      "publishedAt": "2026-11-29T02:20:54+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "Proposals only; no agreement or concrete trade measure was announced." },
+        "political": { "value": "neutral", "reason": "Routine diplomatic engagement with a friendly delegation." },
+        "social": { "value": "neutral", "reason": "No direct effect on daily life." },
+        "market": { "value": "medium", "reason": "Of interest to exporters in textiles, food, IT and engineering eyeing Bangladesh." },
+        "lean": { "value": "balanced", "reason": "Reports statements from both sides of the meeting without partisan framing." },
+        "confidence": { "value": "medium", "reason": "Article read; single source account of a meeting with no independent detail." }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Pakistan reaffirms solidarity with Palestinian people",
+      "summary": "AI summary: In a statement marking the International Day of Solidarity with the Palestinian People, Pakistan restated its backing for Palestinian statehood on pre-1967 borders and urged full implementation of the Gaza ceasefire, unhindered aid and reconstruction.",
+      "sources": [
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40451228/pakistan-reaffirms-solidarity-with-palestinian-people" }
+      ],
+      "timestamp": "Nov 29, 2:20 AM",
+      "publishedAt": "2026-11-29T02:20:54+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "A foreign policy statement with no economic measures." },
+        "political": { "value": "neutral", "reason": "Restates a long standing national position with broad domestic agreement." },
+        "social": { "value": "neutral", "reason": "No direct effect on public wellbeing in Pakistan." },
+        "market": { "value": "low", "reason": "Not relevant to market decisions." },
+        "lean": { "value": "balanced", "reason": "A government press release on a consensus foreign policy issue, not framed against any domestic party." },
+        "confidence": { "value": "medium", "reason": "Article read, but it is an official press release rather than independent reporting." }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Punjab supplies 656,000 subsidised flour bags",
+      "summary": "AI summary: Punjab's food minister Salma Butt said over 656,000 subsidised 10kg flour bags priced at Rs1,275 were supplied through more than 9,000 shops in a single day, while action was taken against 25 mills for violations, including licence suspensions.",
+      "sources": [
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40451229/punjab-supplies-656000-subsidised-flour-bags" }
+      ],
+      "timestamp": "Nov 29, 2:20 AM",
+      "publishedAt": "2026-11-29T02:20:54+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "positive", "reason": "Subsidised flour supply and enforcement against mills help contain food prices." },
+        "political": { "value": "neutral", "reason": "Routine provincial administration with no political dispute." },
+        "social": { "value": "positive", "reason": "Wider access to cheaper flour eases household food costs." },
+        "market": { "value": "medium", "reason": "Relevant to flour millers and wheat traders given price data and enforcement action." },
+        "lean": { "value": "balanced", "reason": "Relays a minister's figures plainly; no partisan comparison is made." },
+        "confidence": { "value": "medium", "reason": "Figures come solely from the provincial minister's own statement." }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "‘N’ courts PPP for smooth sailing in parliament",
+      "summary": "AI summary: A PML-N delegation led by Deputy PM Ishaq Dar met PPP chairman Bilawal Bhutto-Zardari ahead of upcoming parliamentary sessions, with the PPP signalling it will stay in the coalition but judge legislation bill by bill; Bilawal also asked Dar to look into an alleged police raid on JUI-F chief Fazlur Rehman's Islamabad home, claims that were not answered by police or officials in either report.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/693040-bilawal-takes-up-raid-on-fazlur-rehmans-home-with-dpm-dar" },
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2047777/n-courts-ppp-for-smooth-sailing-in-parliament" }
+      ],
+      "timestamp": "Nov 28, 9:02 PM",
+      "publishedAt": "2026-11-28T21:02:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "A brief Charter of Economy mention aside, no economic measures were agreed." },
+        "political": { "value": "negative", "reason": "Conditional coalition support, a disputed referendum idea and an alleged raid on an opposition leader's home point to rising political friction." },
+        "social": { "value": "neutral", "reason": "Alleged harassment of a political family is serious but not shown to affect the wider public." },
+        "market": { "value": "medium", "reason": "Coalition stability matters to investors watching the legislative agenda." },
+        "lean": { "value": "balanced", "reason": "Both outlets carry PPP and PML-N accounts; the raid claims are attributed to PPP and JUI-F rather than asserted as fact." },
+        "confidence": { "value": "medium", "reason": "Two outlets agree on the meeting details, but the raid allegations rest on one side with no official response." }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "PM Shehbaz, CDF Munir speak live with Pakistani astronaut aboard Tiangong space station",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif and Field Marshal Asim Munir held a live video call from Suparco with astronaut Muhammad Zeeshan Ali aboard China's Tiangong station, which Chinese space officials say he reached on the Shenzhou-24 mission as the first Pakistani in space.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/693007-pm-shehbaz-cdf-munir-speak-live-with-pakistani-astronaut-aboard-tiangong-space-station" }
+      ],
+      "timestamp": "Nov 28, 3:50 PM",
+      "publishedAt": "2026-11-28T15:50:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "A scientific milestone with no immediate economic effect." },
+        "political": { "value": "neutral", "reason": "A ceremonial event that does not change governance or institutional balance." },
+        "social": { "value": "positive", "reason": "A source of national pride and interest in science." },
+        "market": { "value": "low", "reason": "Little direct relevance to investors." },
+        "lean": { "value": "balanced", "reason": "Ceremonial coverage of a national milestone; mission details attributed to Chinese space officials." },
+        "confidence": { "value": "medium", "reason": "Full article read; mission facts rely on Chinese state sources reported by a single outlet." }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "PM Shehbaz seeks easier access to bank loans for small and medium enterprises",
+      "summary": "AI summary: The prime minister ordered simpler SME lending rules, including using export records and cash flow in place of traditional collateral, as banks pledged Rs2 trillion in SME credit to about 775,000 borrowers by June 2028, according to a PM Office release.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/692987-pm-shehbaz-seeks-easier-access-to-bank-loans-for-small-and-medium-enterprises" }
+      ],
+      "timestamp": "Nov 28, 1:08 PM",
+      "publishedAt": "2026-11-28T13:08:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "positive", "reason": "Easier credit for small businesses could support investment and jobs if delivered." },
+        "political": { "value": "neutral", "reason": "Routine policy directive with no institutional conflict." },
+        "social": { "value": "neutral", "reason": "Potential long term benefit to livelihoods but no immediate change for the public." },
+        "market": { "value": "high", "reason": "Directly relevant to banks, SMEs and lenders given credit targets and prudential review." },
+        "lean": { "value": "balanced", "reason": "Reports an official announcement without partisan comparison, though no outside view is included." },
+        "confidence": { "value": "medium", "reason": "Figures come only from a government news release with no independent verification." }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Rescuers recover another body from Karachi building rubble, death toll rises to 15",
+      "summary": "AI summary: The toll from the collapse of an under-construction six storey building in Karachi's Admin Society reached 15 with two people still missing, as police filed murder and negligence charges and the Sindh government removed the SBCA chief and suspended local officials pending an inquiry.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/692962-karachi-building-collapse-death-toll-reaches-11-after-two-more-bodies-pulled-out-of-rubble" }
+      ],
+      "timestamp": "Nov 28, 9:24 AM",
+      "publishedAt": "2026-11-28T09:24:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "Local losses, but no wider economic effect is reported." },
+        "political": { "value": "neutral", "reason": "Officials were held to account through suspensions and an inquiry, without wider institutional strain." },
+        "social": { "value": "negative", "reason": "Deaths, injuries and repeated building collapses highlight serious public safety failures." },
+        "market": { "value": "low", "reason": "Possible relevance to construction regulation, but limited for markets." },
+        "lean": { "value": "balanced", "reason": "Relies on rescue and official figures; no partisan framing." },
+        "confidence": { "value": "high", "reason": "Detailed full article with figures from district administration, Rescue 1122 and police." }
+      }
+    }
+  ]
+}
