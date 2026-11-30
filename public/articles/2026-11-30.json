@@ -1,0 +1,179 @@
+{
+  "generatedAt": "2026-11-30T11:14:58+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Spanish right, far right end PM Sanchez’s era in snap vote",
+      "summary": "AI summary: Spain's conservative PP and far-right Vox together won a parliamentary majority in a snap election, with nearly all votes counted, and Prime Minister Pedro Sanchez conceded defeat. PP leader Alberto Nunez Feijoo is expected to head the next government, though he did not mention a coalition with Vox.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2048094/spanish-right-far-right-end-pm-sanchezs-era-in-snap-vote" }
+      ],
+      "timestamp": "Nov 30, 11:07 AM",
+      "publishedAt": "2026-11-30T11:07:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "The report describes no immediate effect on jobs, prices or business activity." },
+        "political": { "value": "neutral", "reason": "Power is set to change hands through an election whose result the losing leader accepted, though coalition terms remain unclear." },
+        "social": { "value": "neutral", "reason": "Critics fear a rollback of social rights, but no policy change has happened yet." },
+        "market": { "value": "low", "reason": "The report gives little direct information for investors or businesses in Pakistan." },
+        "lean": { "value": "balanced", "reason": "A foreign election story that does not favor either side in Pakistani politics; rival Spanish leaders and voters all get space." },
+        "confidence": { "value": "high", "reason": "Full AFP report read; seat totals add up and the concession is on record, with the count nearly complete." }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Israel approves 'pilot' deployment of Gaza force part of US-backed ceasefire",
+      "summary": "AI summary: Israel says it has authorised an initial pilot deployment in Gaza of an international stabilisation force, with the stated aim of disarming Hamas, and insists rebuilding must wait until that is done. Hamas says it remains committed to the ceasefire and that the move should not distract from truce and aid obligations.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-force-part-of-us-backed-ceasefire" }
+      ],
+      "timestamp": "Nov 30, 10:39 AM",
+      "publishedAt": "2026-11-30T10:39:11+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "Reconstruction stays tied to disarmament, so no immediate economic change is described." },
+        "political": { "value": "neutral", "reason": "The deployment is a step in the ceasefire plan, but disarmament and Israeli withdrawal remain unresolved." },
+        "social": { "value": "neutral", "reason": "A pilot force could help security, but delayed rebuilding and aid concerns leave the effect on civilians unclear." },
+        "market": { "value": "low", "reason": "The report describes no direct market or business effect." },
+        "lean": { "value": "balanced", "reason": "Foreign wire coverage carrying Israeli, Board of Peace and Hamas statements, with no side taken in Pakistani politics." },
+        "confidence": { "value": "medium", "reason": "Full AFP report read, but it is one report and the pilot's results depend on unresolved commitments." }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "PML-N to give its stance on new units ‘at right time’",
+      "summary": "AI summary: Punjab Information Minister Azma Bokhari said the prime minister is consulting parties on creating new provinces and that PML-N will announce its position later, after a PPP minister in Sindh questioned its leaders' silence. PM's adviser Rana Sanaullah said any referendum needs consensus, while federal minister Qaiser Ahmed Shaikh backed holding one.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2048018/pml-n-to-give-its-stance-on-new-units-at-right-time" }
+      ],
+      "timestamp": "Nov 30, 8:30 AM",
+      "publishedAt": "2026-11-30T08:30:56+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "A suggested review of the NFC Award could matter later, but no fiscal decision has been made." },
+        "political": { "value": "neutral", "reason": "Parties differ on new provinces, but consultations continue and no decision has been announced." },
+        "social": { "value": "neutral", "reason": "Better service delivery is argued as a benefit, but nothing has changed for residents yet." },
+        "market": { "value": "low", "reason": "The debate is at an early stage with no immediate business effect." },
+        "lean": { "value": "balanced", "reason": "PML-N figures get most of the space, but their views differ and the PPP challenge is reported, so no clear government or opposition side is favored." },
+        "confidence": { "value": "medium", "reason": "Full article read, but PPP's position is mostly relayed by others and the debate does not split neatly into government and opposition." }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+      "summary": "AI summary: Zeeshan Ali, reported as the first Pakistani in orbit and the first foreigner aboard China's space station, landed safely early Monday with two Chinese crew members after a mission of about five days that included scientific experiments. Chinese state news agency Xinhua said all three were in good physical condition.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2048019/zeeshan-comes-back-after-conquering-final-frontier" },
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40451257/pakistani-astronaut-returns-to-earth-after-historic-trip-to-chinas-space-station" }
+      ],
+      "timestamp": "Nov 30, 7:29 AM",
+      "publishedAt": "2026-11-30T07:29:44+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "A scientific milestone with no immediate effect on jobs or prices described." },
+        "political": { "value": "neutral", "reason": "The mission reflects close ties with China but does not directly change governance or institutional stability." },
+        "social": { "value": "positive", "reason": "The crew's safe return and the research milestone may boost public pride and interest in science." },
+        "market": { "value": "low", "reason": "No immediate commercial or investment effect is described." },
+        "lean": { "value": "balanced", "reason": "The celebratory tone centers on the mission, not on any domestic political side." },
+        "confidence": { "value": "high", "reason": "Full articles at both sources agree on the return and the mission's main details." }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "At least 11 coal miners gunned down in Balochistan's Kohlu: police",
+      "summary": "AI summary: Police said attackers they had not identified killed at least 11 coal miners in the Jandran area of Balochistan's Kohlu district on Sunday, and a search was under way. A provincial government media aide blamed \"Fitna al-Hindustan\", the label used by officials, but neither report independently verifies that claim.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/693128-11-coal-miners-killed-by-militants-in-balochistans-kohlu" },
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40451254/at-least-11-coal-miners-gunned-down-in-balochistans-kohlu-police" }
+      ],
+      "timestamp": "Nov 29, 7:20 PM",
+      "publishedAt": "2026-11-29T19:20:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": { "value": "negative", "reason": "Deadly violence against mine workers threatens jobs and mining activity in the area." },
+        "political": { "value": "negative", "reason": "A mass killing points to serious and continuing security problems in Balochistan." },
+        "social": { "value": "negative", "reason": "At least 11 workers were killed, harming their families and raising safety fears for local workers." },
+        "market": { "value": "medium", "reason": "Attacks on mine workers raise security risks for mining businesses in Balochistan." },
+        "lean": { "value": "balanced", "reason": "Officials dominate the reaction and Geo's report uses some official terms, but Business Recorder says the attackers were unidentified and no partisan side is favored." },
+        "confidence": { "value": "medium", "reason": "Both full reports agree on the toll and location, but Geo's account varies on how the attack happened and an official's attribution of blame is unverified." }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "KU holds first computerised admission test for evening programme",
+      "summary": "AI summary: The University of Karachi has begun its first computerised admission tests, covering its computer science and software engineering degrees for 2027, with batches spread across two days. The vice chancellor said the system supports transparency, and the university reported no technical faults on the first day.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/693122-ku-holds-first-computerised-admission-test-for-evening-programme" }
+      ],
+      "timestamp": "Nov 29, 5:35 PM",
+      "publishedAt": "2026-11-29T17:35:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "A change to university admissions with no direct effect on the wider economy." },
+        "political": { "value": "neutral", "reason": "An administrative change at one university with no wider governance effect described." },
+        "social": { "value": "positive", "reason": "Computerised testing could make admissions fairer and more efficient for applicants, as the university says." },
+        "market": { "value": "low", "reason": "Little direct relevance to investors or business decisions." },
+        "lean": { "value": "balanced", "reason": "The report relies on the university's own account but does not take a political side." },
+        "confidence": { "value": "medium", "reason": "Full article read, but the performance claims come only from the university and the body does not explain the headline's evening programme reference." }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Maulana Fazlur Rehman discharged after angiography at Multan hospital",
+      "summary": "AI summary: JUI-F chief Maulana Fazlur Rehman was discharged after an angiography in Multan, with hospital sources calling his condition satisfactory. Amid detention reports, a Punjab minister said he had not been arrested and police said he came willingly; a local official said he had fallen ill, while his brother said the tests were routine and done at the administration's insistence.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/693114-punjab-minister-says-maulana-fazlur-rehman-has-not-been-arrested" }
+      ],
+      "timestamp": "Nov 29, 5:06 PM",
+      "publishedAt": "2026-11-29T17:06:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "Road closure calls could disrupt business, but the report does not describe actual economic losses." },
+        "political": { "value": "negative", "reason": "Detention reports, differing accounts of the hospital visit and a dispute about road closure calls point to political tension." },
+        "social": { "value": "neutral", "reason": "He was discharged in satisfactory condition, and no wider effect on daily life is confirmed." },
+        "market": { "value": "low", "reason": "No direct investor or business effect is described." },
+        "lean": { "value": "balanced", "reason": "A minister's criticism goes unanswered, but the family's differing account is included, so the lean is not clear enough to assign a side." },
+        "confidence": { "value": "medium", "reason": "Full article read, but accounts of the hospital visit conflict, there is no direct JUI-F reply to the minister, and party alignments are uncertain." }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "PIA eyes 50-plus aircraft deal to modernise fleet, expand network",
+      "summary": "AI summary: PIA plans to order more than 50 aircraft in early 2027, including 20 wide-body and 30 narrow-body planes, according to its chief executive. The airline aims to replace older Boeing 777s and expand its routes, but the deal has not been finalised.",
+      "sources": [
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40451251/pia-eyes-50-plus-aircraft-deal-to-modernise-fleet-expand-network" }
+      ],
+      "timestamp": "Nov 29, 4:42 PM",
+      "publishedAt": "2026-11-29T16:42:07+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "positive", "reason": "If finalised, a larger fleet and network could support aviation jobs, travel and trade, though funding would be a major commitment." },
+        "political": { "value": "neutral", "reason": "An airline business plan with no direct effect on governance stability described." },
+        "social": { "value": "neutral", "reason": "More routes could help travelers later, but no service change has taken effect." },
+        "market": { "value": "high", "reason": "A purchase of this size would matter to aviation, lenders, leasing firms and travel businesses." },
+        "lean": { "value": "balanced", "reason": "The report is upbeat about the airline's plan but does not favor a political side." },
+        "confidence": { "value": "medium", "reason": "Full article read, but the plan rests on company statements and an unnamed aviation publication, and the order is not final." }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "PM Shehbaz says Pakistan can overcome debt burden through tough decisions",
+      "summary": "AI summary: At a workshop in Islamabad, Prime Minister Shehbaz Sharif said Pakistan could escape its debt burden if parties and society back difficult economic reforms, and called for growth of 6 percent against a projected 3.5 percent this year. He also said exports rose 8 percent in the first quarter and that Rs900 billion was recovered by tax authorities in FY2025-26.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/693104-pm-shehbaz-urges-unity-tough-choices-to-overcome-debt-burden" },
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40451252/pm-shehbaz-says-pakistan-can-overcome-debt-burden-through-tough-decisions" }
+      ],
+      "timestamp": "Nov 29, 3:59 PM",
+      "publishedAt": "2026-11-29T15:59:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "The PM cited gains in exports and tax recovery, but debt remains heavy and the growth goal has not been met." },
+        "political": { "value": "neutral", "reason": "The PM urged political unity on reform, but no agreement between parties was announced." },
+        "social": { "value": "neutral", "reason": "Reforms and subsidy cuts could affect households, but the speech does not establish a new, immediate change." },
+        "market": { "value": "high", "reason": "Debt, growth, reserves, tax recovery and privatisation matter directly to investors and businesses." },
+        "lean": { "value": "pro-government", "reason": "Both reports carry the government's claims at length without independent checks, opposition views or economists' responses." },
+        "confidence": { "value": "medium", "reason": "Two full reports match on the main remarks, but both cover the same speech, its figures were not independently checked, and lean is a judgement based on limited sourcing." }
+      }
+    }
+  ]
+}
