@@ -1,0 +1,337 @@
+{
+  "generatedAt": "2026-12-01T11:47:31+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "FBR misses collection target by Rs230bn",
+      "summary": "AI summary: Pakistan's tax authority collected Rs5.033 trillion from July to November, up 6 percent on a year earlier but Rs230 billion below target. Income tax fell well short of its goal while sales tax beat its target; November collection alone missed by Rs136 billion.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2048241/fbr-misses-collection-target-by-rs230bn"
+        }
+      ],
+      "timestamp": "Dec 1, 9:25 AM",
+      "publishedAt": "2026-12-01T09:25:37+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "A large revenue gap adds pressure on public finances, even though collection grew from last year."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The shortfall is a fiscal challenge, but the report describes no effect on institutions or government stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No new tax or spending cut is reported, so the effect on households is not established."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Tax revenue matters directly to fiscal policy, government borrowing and businesses."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The report sets the collection figures against their targets, showing both growth and shortfalls, without favoring a political side."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; its tax totals and shortfalls add up, though it is one report based on an FBR statement."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "In Moscow, PM and CDF look to melt the ice",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif has begun a four-day visit to Russia that includes planned talks with President Putin, while Field Marshal Asim Munir met Russian security official Sergei Shoigu. The Foreign Office expects 14 to 16 agreements or memorandums, and Pakistan's ambassador cited a $5 billion trade target for 2030.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2048265/in-moscow-pm-and-cdf-look-to-melt-the-ice"
+        }
+      ],
+      "timestamp": "Dec 1, 7:35 AM",
+      "publishedAt": "2026-12-01T07:35:06+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Agreements and a business forum could help trade, but the deals were still expected and payment issues remain."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The visit may widen diplomatic ties, but its results were not known when the report was published."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "The report describes no immediate change to public wellbeing or daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Possible trade and energy deals matter to businesses, but no final terms had been reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Official hopes get much of the space, but the report also covers practical obstacles and limits on closer ties."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but the visit was still under way and parts rely on unnamed officials and analysis."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "PM welcomes Zeeshan's return",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif welcomed the return to Earth of Wing Commander Muhammad Zeeshan Ali, reported as the first Pakistani to reach orbit, after nearly five days on China's Tiangong space station. Ali landed in Inner Mongolia on November 30 aboard the Shenzhou-23 return capsule.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451467/pm-welcomes-zeeshans-return"
+        }
+      ],
+      "timestamp": "Dec 1, 4:11 AM",
+      "publishedAt": "2026-12-01T04:11:44+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The report describes no immediate effect on jobs, prices or business activity."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The mission reflects Pakistan-China cooperation, but no change to governance is described."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "A safe return and a reported national first may build public pride and interest in science."
+        },
+        "market": {
+          "value": "low",
+          "reason": "The report describes no direct commercial or investment effect."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The report relays the PM's congratulations, but centers on a national milestone and not a partisan dispute."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read and the mission details were clear, but this card relies on one report."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Entitlements: FCC says permanent workman status must be determined in accordance with the law",
+      "summary": "AI summary: The Federal Constitutional Court said workers doing permanent jobs who meet the legal requirements qualify as permanent workmen, and that employers cannot defeat those protections through repeated short appointments with artificial breaks. The case involves SNGPL and workers hired in 2009; the report does not state the court's final order on the company's petitions.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451469/entitlements-fcc-says-permanent-workman-status-must-be-determined-in-accordance-with-the-law"
+        }
+      ],
+      "timestamp": "Dec 1, 4:11 AM",
+      "publishedAt": "2026-12-01T04:11:44+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Clearer job status may help workers but raise costs for some employers; the net effect is unclear."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The court interprets existing labour law, with no clear change to institutional stability."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "The reasoning supports job protections for workers who meet the legal tests for permanent status."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Employers using repeated short-term appointments may need to consider the legal reasoning."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A legal report centered on the judgment, with no political side favored."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it is one report and does not state the final order or the workers' response."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Rescue operation at Karachi building collapse site ends after five days",
+      "summary": "AI summary: The Sindh government said rescue work had ended at a six-storey building that collapsed during construction in Karachi on November 25, with 16 people confirmed dead and 15 rescued alive. An adviser said no verifiable record or family could be traced for the last name on the search list; several officials were suspended for alleged negligence.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693272-rescue-operation-at-karachi-building-collapse-site-ends-after-five-days"
+        }
+      ],
+      "timestamp": "Nov 30, 11:49 PM",
+      "publishedAt": "2026-11-30T23:49:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The loss is serious, but the report gives no wider effect on jobs, prices or business activity."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Alleged official negligence raises governance concerns, while the suspensions may be a step toward accountability; no findings were reported."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Sixteen people died, and the collapse raises serious public safety concerns."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "The collapse and suspensions at the building regulator matter to construction and property businesses."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The account relies on the Sindh government, but reports alleged official negligence and does not clearly favor a political side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but its figures come from officials, the cause is not given and one listed name remains unresolved."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Defence minister assails PPP after Pakistani flag 'removed' during Karachi rally",
+      "summary": "AI summary: Defence Minister Khawaja Asif criticised the PPP after a video reportedly showed workers of an unnamed nationalist party removing Pakistan's flag during a Karachi rally. Sindh government spokesperson Sumeta Afzal Syed hit back, saying the PPP had never compromised on national security and accusing his party of attacking state institutions when not in power.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693263-defene-minister-assails-ppp-after-pakistani-flag-removed-during-karachi-rally"
+        }
+      ],
+      "timestamp": "Nov 30, 10:24 PM",
+      "publishedAt": "2026-11-30T22:24:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The report describes no direct effect on jobs, prices or business activity."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "The public clash between a federal minister and the Sindh government adds to political tension."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "The dispute may heighten tensions, but no violence or direct effect on daily life is reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "The report describes no direct market or business effect."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Both the minister's criticism and the Sindh government's reply get space."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it does not verify the video or include the nationalist party's response, and its reference to Tuesday conflicts with its Monday publication date."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "New provinces: Bilawal warns of political fallout from ministers' 'divisive' remarks",
+      "summary": "AI summary: Speaking by video link on the PPP's foundation day, Bilawal Bhutto-Zardari criticised federal ministers' remarks on dividing provinces, warned of a political reaction and said any decision needs consensus, not pressure. Dawn described his tone as softer than before; Dawn and Geo also reported his call for an inquiry linked to the treatment of JUI-F chief Fazlur Rehman or his family.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693238-new-provinces-bilawal-warns-of-political-fallout-from-ministers-divisive-remarks"
+        },
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2048261/bilawal-softens-tone-on-new-units-urges-fresh-consensus"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451475/bilawal-steps-up-criticism-of-game-of-dividing-provinces"
+        }
+      ],
+      "timestamp": "Nov 30, 7:13 PM",
+      "publishedAt": "2026-11-30T19:13:27+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "He raised economic problems, but no policy change or direct economic effect was reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Despite the call for consensus, his warning of political consequences shows a serious dispute about the federation."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "The debate may add to public uncertainty, but no direct change to daily life is reported."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Continued uncertainty about provincial boundaries could matter to businesses, though no change has been decided."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The reports center on Bilawal's remarks without replies from ministers, but the PPP's current status relative to government and opposition is not clear enough to assign a side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Three full reports match on his main message, but all cover the same speech, they describe its tone differently, and the PPP's status makes lean uncertain."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Pakistan approaches Netflix for reciprocal restrictions on Indian-origin content",
+      "summary": "AI summary: Pakistan's telecom regulator asked Netflix to suspend Indian-origin entertainment in Pakistan, citing unequal treatment of Pakistani content in India. It also asked Netflix to add no new Indian titles for now, explain its decisions and reply within three working days; neither report included a response from Netflix.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693216-pakistan-approaches-netflix-for-reciprocal-restrictions-on-indian-origin-content"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451474/pta-urges-netflix-to-suspend-indian-origin-content"
+        }
+      ],
+      "timestamp": "Nov 30, 6:47 PM",
+      "publishedAt": "2026-11-30T18:47:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Restrictions could affect streaming businesses, but no suspension had been reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The request adds to a cross-border media dispute, but no effect on domestic stability is described."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Viewers could lose access to some titles, but no change in availability was reported."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "The request and possible further measures matter to streaming, media and digital businesses."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Coverage relies heavily on the regulator and lacks Netflix's reply, but it does not clearly favor a side in domestic politics."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Two full reports match on the regulator's requests, but both rely on its statement and differ on the background to the dispute."
+        }
+      }
+    }
+  ]
+}
