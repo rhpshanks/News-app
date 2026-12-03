@@ -1,0 +1,449 @@
+{
+  "generatedAt": "2026-12-03T10:55:08+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "FBI identifies Vikash Yadav as Indian Cabinet Secretariat employee in plot to assassinate Sikh leader",
+      "summary": "AI summary: The FBI has said Vikash Yadav, wanted over an alleged 2023 plot to kill Sikh separatist Gurpatwant Singh Pannun in New York, works for India's Cabinet Secretariat, the department that oversees the RAW intelligence agency. US prosecutors say he directed the plot; he remains at large, and the allegations have not yet been tested at trial.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2048729/fbi-identifies-vikash-yadav-as-indian-cabinet-secretariat-employee-in-plot-to-assassinate-sikh-leader"
+        }
+      ],
+      "timestamp": "Dec 3, 10:41 AM",
+      "publishedAt": "2026-12-03T10:41:25+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A US criminal case abroad with no direct effect on Pakistani jobs, prices or business."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The case concerns US-India legal matters and does not bear on Pakistan's own institutions."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life in Pakistan is reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to Pakistani markets or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Claims are attributed to the FBI and US prosecutors, and the piece notes they are untested at trial."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read and claims are clearly sourced, but it is a single-outlet report of untested allegations."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Karachi police issue traffic plan ahead of religious party's procession",
+      "summary": "AI summary: Karachi traffic police announced road closures and diversions for a religious procession on Thursday running from Lasbela Chowk to Garden Chowk via Gurumandir, Numaish and Capri Chowk. Commuters were advised to take alternative routes and follow traffic staff directions.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693613-karachi-police-issue-traffic-plan-ahead-of-religious-partys-procession"
+        }
+      ],
+      "timestamp": "Dec 3, 10:15 AM",
+      "publishedAt": "2026-12-03T10:15:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A one-day traffic disruption with no lasting economic effect reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine policing advisory with no bearing on governance stability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Road closures across central Karachi will disrupt commuting for the day."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Of little relevance to investors beyond a brief local slowdown."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A factual advisory listing routes and diversions without political framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; it is a direct, concrete police advisory."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "UBL says internal probe launched after US moves against bank's UAE branches over Iran-linked allegations",
+      "summary": "AI summary: United Bank Limited has begun an internal investigation after the US Treasury's FinCEN proposed cutting its UAE branches off from the US financial system over alleged transactions tied to Iranian networks, a proposal FinCEN says will not affect UBL's operations in Pakistan. The US also sanctioned a UBL Dubai branch employee, and UBL says the rule is not final and it will cooperate with Pakistani, UAE and US regulators.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2048721/ubl-says-internal-probe-launched-after-us-moves-against-banks-uae-branches-over-iran-linked-allegations"
+        }
+      ],
+      "timestamp": "Dec 3, 8:49 AM",
+      "publishedAt": "2026-12-03T08:49:08+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "US action against a major Pakistani bank's foreign branches raises compliance and reputational costs for the banking sector."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A regulatory matter between a bank and US authorities, not a change in domestic governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "FinCEN says domestic operations are unaffected, so customers in Pakistan should see no direct change."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Directly relevant to bank shareholders, the financial sector and cross-border banking."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The piece gives both the US Treasury's allegations and UBL's response, attributing each."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read, with official US statements and the bank's own statement both reported."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Shehbaz to reach Iran as ECO summit opens",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif is heading to Tehran from Russia for the 18th Economic Cooperation Organisation summit, the first Iran has hosted in 17 years. Leaders are expected to adopt a Tehran Declaration and an ECO Vision 2035 roadmap focused on transit corridors and regional trade, with Pakistan pushing tariff cuts and freight connectivity.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2048665/shehbaz-to-reach-iran-as-eco-summit-opens"
+        }
+      ],
+      "timestamp": "Dec 3, 7:43 AM",
+      "publishedAt": "2026-12-03T07:43:18+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Regional trade and connectivity agreements could open new trade routes over time."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine summit diplomacy with no effect on domestic institutional stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life is expected."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Of moderate interest to traders and logistics firms watching regional corridors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the agenda and official statements from several sides without promoting one."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but outcomes are still prospective and partly sourced to state media."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Finance Minister Aurangzeb seeks deeper economic ties with US",
+      "summary": "AI summary: Finance Minister Muhammad Aurangzeb met US Treasury Secretary Scott Bessent in Washington to discuss Pakistan's tax, energy and privatisation reforms and wider bilateral investment, including in energy and critical minerals. The IMF board is due on December 11 to consider reviews that would release about $1.2 billion to Pakistan if approved.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2048695/finance-minister-aurangzeb-seeks-deeper-economic-ties-with-us"
+        }
+      ],
+      "timestamp": "Dec 3, 7:23 AM",
+      "publishedAt": "2026-12-03T07:23:36+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Closer US economic ties and pending IMF disbursements support financing and investment prospects."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine ministerial meeting with no effect on domestic institutional stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on households is reported."
+        },
+        "market": {
+          "value": "high",
+          "reason": "IMF reviews and US investment links matter directly to markets and investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Largely based on an official statement but reported factually, with IMF dates and figures added as background."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, though meeting details come mainly from an official statement."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "ADB approves USD150m for rural water, hygiene services in Sindh",
+      "summary": "AI summary: The Asian Development Bank has approved a $150 million concessional loan to improve rural water supply, sanitation and hygiene in ten Sindh districts, expected to reach about 1.5 million people. The project is co-financed with the World Bank as lead lender and combines infrastructure with hygiene training and governance support.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451848/adb-approves-usd150m-for-rural-water-hygiene-services-in-sindh"
+        }
+      ],
+      "timestamp": "Dec 3, 4:56 AM",
+      "publishedAt": "2026-12-03T04:56:28+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Concessional financing funds infrastructure work in rural Sindh."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A development loan with no bearing on governance stability."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Better water and sanitation should improve health for about 1.5 million people."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to development finance and contractors, less so to wider markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A factual announcement of a lender decision without political framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Worked from the RSS description only, not the full article."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "FCC says constitution empowers it to call for any case record",
+      "summary": "AI summary: The Federal Constitutional Court ruled that the constitution allows it to call up the record of any pending case that raises a constitutional interpretation question and decide it on merits, not only on that question. A three-judge bench dismissed ten review petitions against its earlier February judgment, including one from the Khyber Pakhtunkhwa Revenue Authority over sales tax.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451851/fcc-says-constitution-empowers-it-to-call-for-any-case-record"
+        }
+      ],
+      "timestamp": "Dec 3, 4:56 AM",
+      "publishedAt": "2026-12-03T04:56:28+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The ruling touches tax disputes but its broad economic effect is unclear."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "It clarifies the court's jurisdiction; whether that strengthens or strains institutional balance is not established in the excerpt."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life is reported."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Of interest to firms involved in tax and constitutional litigation."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A straightforward report of a court judgment without political framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Worked from the RSS description only, not the full article."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Pakistan’s ageing truck fleet raises concerns over freight costs, road safety",
+      "summary": "AI summary: A Business Recorder feature says a large share of Pakistan's roughly 354,000 registered goods vehicles were built between 1981 and 2000, driving up freight costs and road risks. Experts quoted propose a 25-year retirement age, digital fitness checks, scrappage incentives and cheap financing, and call for trucking to be recognised as an industry.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451783/pakistans-ageing-truck-fleet-raises-concerns-over-freight-costs-road-safety"
+        }
+      ],
+      "timestamp": "Dec 3, 4:56 AM",
+      "publishedAt": "2026-12-03T04:56:26+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "An old, inefficient fleet raises freight costs across the economy."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A policy discussion with no effect on governance stability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Ageing trucks are linked to road safety risks for the public."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to logistics, transport and vehicle-financing businesses."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Draws on several experts and data sources without favouring a political side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Worked from the RSS description only, and its fleet data dates from 2022."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Pakistan likely to experience warmer winter, below-normal rainfall in parts: PMD",
+      "summary": "AI summary: The Pakistan Meteorological Department expects a warmer than normal winter across most of the country through February, with below-normal rain in much of Punjab, Sindh and Balochistan. It also warned of dense fog and smog in the Punjab plains in December and January, which could affect health, roads, flights and vegetable crops.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693557-pakistan-likely-to-experience-warmer-winter-below-normal-rainfall-in-parts-met-office"
+        }
+      ],
+      "timestamp": "Dec 2, 9:50 PM",
+      "publishedAt": "2026-12-02T21:50:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Below-normal rainfall and cold spells could hurt crops, and fog may disrupt transport."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A weather outlook with no bearing on governance."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Smog and fog threaten health and travel safety in Punjab."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to agriculture, transport and aviation businesses."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A factual report of an official forecast."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; it relays a detailed official PMD outlook."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "ECP announces schedule for first phase of LG polls in Punjab",
+      "summary": "AI summary: The Election Commission of Pakistan has set February 7, 2027 for the first phase of local government elections in 21 Punjab districts, including Lahore and Rawalpindi, and barred public office holders from announcing development schemes or campaigning in those areas. Punjab has not held local polls since 2015 after repeated delays, and the schedule followed disagreement with the provincial government over timing.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693539-ecp-announces-schedule-for-first-phase-of-lg-polls-in-punjab"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451823/ecp-notifies-phase-wise-lg-elections-in-punjab"
+        }
+      ],
+      "timestamp": "Dec 2, 7:07 PM",
+      "publishedAt": "2026-12-02T19:07:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Election spending is minor, and curbs on new development announcements have limited economic effect."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Long-delayed local elections would restore elected local government in Punjab."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Elected local bodies can improve delivery of municipal services."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited direct relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Both outlets report the schedule factually, and Business Recorder notes the ECP and Punjab government disagreement."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Corroborated by two outlets on the polling date and districts, with the Geo article read in full."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Punjab announces winter vacations for schools",
+      "summary": "AI summary: Punjab Education Minister Rana Sikander Hayat said schools will close for winter from December 24 to January 17, with classes resuming January 18; no official notification had been issued yet. The move follows Met Office warnings of smog and fog in the Punjab plains this winter.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693537-punjab-announces-winter-vacation-for-schools"
+        }
+      ],
+      "timestamp": "Dec 2, 6:31 PM",
+      "publishedAt": "2026-12-02T18:31:07+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A routine school holiday with little economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine administrative decision."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "The break reduces children's exposure to smog and fog during the worst months."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not relevant to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the minister's announcement and notes the notification is still pending."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but the dates are not yet officially notified."
+        }
+      }
+    }
+  ]
+}
