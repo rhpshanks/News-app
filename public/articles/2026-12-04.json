@@ -1,0 +1,413 @@
+{
+  "generatedAt": "2026-12-04T10:37:21+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Aurangzeb meets International Monetary Fund officials",
+      "summary": "AI summary: Finance Minister Muhammad Aurangzeb held talks with senior IMF officials in Washington ahead of a Dec 11 executive board meeting that will weigh releasing about $1.21 billion to Pakistan under its EFF and RSF programmes. Approval would lift total disbursements under the two arrangements to roughly $5.7 billion, though the staff-level deals still need the board's sign-off.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2048941/aurangzeb-meets-international-monetary-fund-officials"
+        }
+      ],
+      "timestamp": "Dec 4, 7:45 AM",
+      "publishedAt": "2026-12-04T07:45:17+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "A pending $1.21bn IMF tranche would support reserves and external financing stability."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine engagement with a lender; no change to governance or institutions."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life reported."
+        },
+        "market": {
+          "value": "high",
+          "reason": "IMF disbursement timing is directly relevant to currency, debt and investor sentiment."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Procedural, factual reporting with no partisan framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; figures are specific and attributed to IMF programme terms."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "‘Afghan instability delaying regional energy projects’",
+      "summary": "AI summary: Speaking at a Washington think-tank panel, Pakistan's ambassador to the US, Rizwan Saeed Sheikh, blamed political instability and militancy in Afghanistan for stalling long-planned projects such as the TAPI gas pipeline and CASA-1000 power line. He pitched Pakistan as a trade bridge between the Gulf and Central Asia and urged US help in opening corridors; no Afghan response was reported.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2048904/afghan-instability-delaying-regional-energy-projects"
+        }
+      ],
+      "timestamp": "Dec 4, 7:38 AM",
+      "publishedAt": "2026-12-04T07:38:46+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Continued delays to TAPI and CASA-1000 hold back energy supply and regional trade gains."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A diplomatic statement of position; no domestic institutional change."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct change to daily life, though security concerns are restated."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to energy and infrastructure investors watching regional connectivity."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports an official Pakistani view; does not frame domestic government versus opposition, though no Afghan counterview is included."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single-source account of one official's assertions without independent verification."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Prolonged ad hoc jobs undermine civil service: SC",
+      "summary": "AI summary: A three-member Supreme Court bench led by Justice Muhammad Ali Mazhar held that keeping staff on ad hoc terms indefinitely erodes the civil service, overturning a Punjab Service Tribunal decision. It ordered the Punjab government to pay annual increments to a teacher who served on an ad hoc basis for about 27 years before retiring.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2048909/prolonged-ad-hoc-jobs-undermine-civil-service-sc"
+        }
+      ],
+      "timestamp": "Dec 4, 7:24 AM",
+      "publishedAt": "2026-12-04T07:24:05+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "An individual pay ruling with limited direct fiscal or market effect."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Strengthens rule-based civil service practice and judicial oversight of administrative conduct."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Supports fair treatment and job security for long-serving public employees."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to markets or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports a court judgement; no government response included, but no partisan framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; details of the bench, parties and order are specific."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "ECP issues Punjab LG polls schedule for first phase",
+      "summary": "AI summary: The Election Commission has announced a first-phase timetable for local government elections across 3,142 union councils in 21 Punjab districts, with voting set for February 7 and nominations opening December 10. Polling in 19 councils stays on hold due to pending court cases.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452007/ecp-issues-punjab-lg-polls-schedule-for-first-phase"
+        }
+      ],
+      "timestamp": "Dec 4, 4:51 AM",
+      "publishedAt": "2026-12-04T04:51:09+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Electoral scheduling has no direct effect on jobs or prices."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Moves long-pending local government elections forward, supporting devolved governance."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Local councils give residents more direct representation on civic services."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Minimal relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Factual announcement of an electoral schedule."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; article page not read."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Karachi to compile list of illegal, unsafe buildings",
+      "summary": "AI summary: Karachi authorities plan to draw up a list of illegal and structurally unsafe buildings as part of a crackdown on unauthorised construction. Planned steps include faster enforcement under the Sindh Building Control Ordinance, disconnecting utilities to illegal or sealed structures, demolition committees and QR codes at building sites.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451994/karachi-to-compile-list-of-illegal-unsafe-buildings"
+        }
+      ],
+      "timestamp": "Dec 4, 4:51 AM",
+      "publishedAt": "2026-12-04T04:51:09+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Could disrupt some construction activity while improving regulatory certainty; net effect unclear."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "An administrative enforcement measure without wider governance change."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Identifying unsafe buildings may reduce collapse risks, though utility cuts and demolitions could displace occupants."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to Karachi real estate and construction businesses."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Describes planned official measures without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; article page not read."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "PTI to participate in Punjab LG elections: Gohar",
+      "summary": "AI summary: PTI chairman Barrister Gohar Ali Khan said the party will fully contest Punjab's upcoming local government polls, scheduled for February 7, 2027. A party spokesman meanwhile urged that the process be paused until the Lahore High Court decides a petition against the Punjab Local Government Act, 2025.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451968/pti-to-participate-in-punjab-lg-elections-gohar"
+        }
+      ],
+      "timestamp": "Dec 4, 4:51 AM",
+      "publishedAt": "2026-12-04T04:51:08+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic effect."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Broad party participation lends the local polls wider legitimacy, though a legal challenge is still pending."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life yet."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Minimal relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relays a party's stated position as news, without evident slant in the excerpt."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; article page not read."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Pakistan strongly condemns Houthi attack on Riyadh as missile debris injures several",
+      "summary": "AI summary: Pakistan's Foreign Office condemned an attack on Riyadh after Saudi authorities said debris from an intercepted Houthi cruise missile hit an office tower, injuring four people, and reaffirmed support for Saudi Arabia's right to defend itself. Saudi officials attributed the strike to the Houthis, though the exact cause of the damage had not been confirmed and no Houthi comment was reported.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693732-pakistan-condemns-attack-on-riyadh-as-missile-debris-injures-four"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452012/fo-condemns-houthi-attack-on-riyadh"
+        }
+      ],
+      "timestamp": "Dec 3, 10:59 PM",
+      "publishedAt": "2026-12-03T22:59:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct domestic economic effect, though Gulf instability is a background risk for remittances and oil."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A foreign policy statement; no change to domestic governance."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Civilian injuries and rising regional violence affect safety concerns, including for Pakistanis in Saudi Arabia."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Gulf security escalation can move oil prices and regional risk sentiment."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Wire-based reporting of official statements without domestic partisan framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Corroborated by two outlets with matching details; attribution of the attack rests on Saudi claims."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "State Bank of Pakistan says US action on bank in UAE doesn’t affect domestic operations",
+      "summary": "AI summary: The US Treasury has proposed cutting UBL's UAE branches off from US dollar correspondent banking, alleging they processed over $775 million since 2024 for entities possibly tied to Iranian sanctions-evasion networks, and sanctioned a branch employee. UBL has opened an internal probe, while the State Bank and US officials say the bank's Pakistan operations are unaffected and the UAE central bank cites procedural AML lapses at the branches.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2048910/state-bank-of-pakistan-says-us-action-on-bank-in-uae-doesnt-affect-domestic-operations"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693711-private-bank-launches-probe-over-alleged-iran-transactions"
+        }
+      ],
+      "timestamp": "Dec 3, 9:01 PM",
+      "publishedAt": "2026-12-03T21:01:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Sanctions exposure at a major Pakistani lender raises compliance costs and could weigh on UAE remittance channels."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Regulators say domestic operations are unaffected; no direct governance change."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Customers in Pakistan are reported unaffected for now."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Directly relevant to banking stocks, correspondent banking and remittance flows."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Both outlets attribute allegations to the US Treasury and relay the bank's and regulators' responses."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Two outlets report matching figures and attributions; allegations remain unproven."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Sindh approves new traffic fine schedule for motorcycles, cars and other vehicles",
+      "summary": "AI summary: Sindh's cabinet has approved revised traffic penalties set separately for motorcycles, cars, public service and goods vehicles, according to Senior Minister Sharjeel Inam Memon. Unpaid e-ticket amounts will be carried onto later tickets, with motorists given up to six months to clear accumulated fines; specific amounts were not reported.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693707-sindh-approves-new-traffic-fine-schedule-for-motorcycles-cars-and-other-vehicles"
+        }
+      ],
+      "timestamp": "Dec 3, 7:25 PM",
+      "publishedAt": "2026-12-03T19:25:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Higher or restructured fines add costs for motorists, though amounts are not disclosed."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine provincial regulatory decision."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "May improve road discipline but adds a financial burden on commuters; net effect unclear."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relays a minister's announcement without critics; promotional tone is mild and not clearly partisan."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single source with no fine amounts or effective date reported."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "PM Shehbaz to visit Iran on Dec 4 for ECO summit following Russia trip",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif is due in Tehran on December 4 for the 18th ECO summit, where the Foreign Office says he will meet President Masoud Pezeshkian and press for more regional trade, transport links and energy cooperation. The trip follows his Moscow visit, where he said the first rail cargo to Russia is expected in January.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/693669-pm-shehbaz-to-visit-iran-on-dec-4-for-eco-summit-following-russia-trip"
+        }
+      ],
+      "timestamp": "Dec 3, 4:45 PM",
+      "publishedAt": "2026-12-03T16:45:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Push for regional trade and new rail links could open export routes over time."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine high-level diplomacy with no domestic institutional change."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to traders watching regional connectivity and Russia trade links."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relies on Foreign Office statements, typical for a visit announcement, without evident partisan slant."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single source relaying official plans; outcomes not yet known."
+        }
+      }
+    }
+  ]
+}
