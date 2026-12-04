@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-11-27T23:15:20+05:00",
-  "periodStart": "2026-11-21",
-  "periodEnd": "2026-11-27",
-  "periodLabel": "Nov 21 to Nov 27, 2026",
-  "totalArticles": 74,
+  "generatedAt": "2026-12-05T02:06:37+05:00",
+  "periodStart": "2026-11-27",
+  "periodEnd": "2026-12-04",
+  "periodLabel": "Nov 27 to Dec 4, 2026",
+  "totalArticles": 70,
   "stats": {
     "economic": {
-      "positive": 11,
-      "neutral": 59,
-      "negative": 4
+      "positive": 10,
+      "neutral": 50,
+      "negative": 10
     },
     "political": {
-      "positive": 10,
-      "neutral": 49,
-      "negative": 15
+      "positive": 7,
+      "neutral": 53,
+      "negative": 10
     },
     "social": {
       "positive": 17,
-      "neutral": 44,
-      "negative": 13
+      "neutral": 39,
+      "negative": 14
     }
   },
   "summary": [
-    "Miqyas logged 74 articles between Nov 21 and Nov 27, and the political category carried the week's heaviest negative weight: 15 of 74 political readings (20.3%) were negative against 10 positive (13.5%). That weight was concentrated. Every one of the 15 stories flagged for review this week was a political story rated negative, and nearly all of them trace to two linked confrontations: a dispute inside the governing coalition about creating new provinces, and an escalating standoff between Punjab authorities and the JUI-F. The economic picture ran the other way. Economic readings were 79.7% neutral, with positives (14.9%) nearly triple the negatives (5.4%), helped by government cuts to kerosene, jet fuel and light diesel oil prices on Nov 21 and a diesel price that fell below Rs350 on Nov 26 for the first time in four months, as reported. The few economic negatives were operational: a petroleum dealers' strike warning and a conveyor belt failure that disrupted coal imports at a bulk terminal.",
-    "The new provinces row was the week's dominant storyline, and it unfolded as a chain of public exchanges. On Nov 22, PPP Senator Sherry Rehman urged the government to put people's problems ahead of divisive moves, after Bilawal Bhutto-Zardari's warnings against dividing Sindh drew sharp replies from PML-N ministers. Interior Minister Mohsin Naqvi then publicly warned an unnamed minister about his criticism; PM's adviser Rana Sanaullah answered that he would not be intimidated and accused Naqvi of mishandling the debate; and by Nov 25 Prime Minister Shehbaz Sharif had told ministers to stop attacking each other in public. Information Minister Attaullah Tarar ended the week challenging Bilawal's opposition to a referendum on new provinces, while saying differences had not broken party ties; the same report notes that no referendum proposal exists. A related thread came via a Senate subcommittee, whose convener said Punjab holds about 60pc of senior federal secretariat posts and called that a constitutional violation, a claim reported without a government rebuttal.",
-    "The second cluster concerns civil liberties and the limits of state power. Under the emergency in Khyber Pakhtunkhwa, President Zardari issued ordinances on Nov 22 withdrawing most privileges of provincial lawmakers, including protection against preventive detention, and creating centrally nominated committees shielded from civil courts. In Punjab, the JUI-F petitioned the Lahore High Court alleging that party chief Maulana Fazlur Rehman had been confined to his Lahore home, which police described as a request to limit his movement; the court ordered a police report on Nov 26. The party then said senior leaders had been arrested in Khushab and, on Nov 27, that Fazl himself had been detained, which a senior police officer denied. These stories help explain the social category's 17.6% negative share, as several involved road closures, raids or curbs on assembly, and Karachi was placed on high alert ahead of planned rallies. Even so, social coverage posted the week's highest positive share at 23.0%. A former IHC judge's warning that the 26th and 27th amendments have pitted two superior courts against each other added an institutional dimension to the week.",
-    "On lean, the readings held steady despite charged material: 67 of 74 articles were rated balanced, 5 pro-government and 2 pro-opposition. Both pro-opposition ratings went to JUI-F stories built mainly on the party's own account, which reflects how those reports were sourced. Confidence is the more telling signal. Across the week 26 articles were rated high confidence, but among the 15 flagged stories only 2 were, with 12 medium and 1 low. The low rating went to the competing claims about Fazl's arrest, where the party and the police gave directly conflicting accounts with no independent verification. The week's most dramatic political claims should be read as attributed and, in several cases, still unconfirmed. One caveat on coverage: Nov 21 produced no flagged stories, so the flagged set spans Nov 22 to Nov 27."
+    "This roundup covers the seven most recent days in Miqyas's archive, 70 articles in all. Those seven days span Nov 27 to Dec 4: there is no crawl entry for Dec 2, so the window stretches across eight calendar days with one day missing rather than forming an unbroken week. Across the period, most coverage read as neutral in every category (71% economic, 76% political, 56% social), but the negatives were not spread evenly over time, and that timing tells most of the week's story.",
+    "Politics carried the heaviest load early on. Nine of the week's ten politically negative readings landed between Nov 27 and Dec 1, and every article flagged for review this week was a political or security story from those five days. The dominant thread was the dispute over JUI-F chief Maulana Fazlur Rehman: the party said he had been detained in Lahore and staged protests claiming dozens of arrests, while Lahore police and a Punjab minister denied he was ever held. Around it sat a widening argument over new provinces, with Information Minister Attaullah Tarar challenging Bilawal Bhutto-Zardari and Bilawal in turn warning of a political reaction to what he called divisive ministerial remarks, plus a Defence Minister versus Sindh government exchange over a flag reportedly removed at a Karachi rally. By Dec 3 and 4 the political mood had turned: zero negative political readings on those two days, and four positive ones, driven largely by the Election Commission announcing the first-phase schedule for Punjab local government polls and PTI saying it would take part.",
+    "Economic sentiment moved the other way. Six of the week's ten economic negatives fell on Dec 3 and 4, tied to US action against UBL's UAE branches over Iran-linked allegations (the bank said it had opened an internal probe and the State Bank said domestic operations were unaffected), concerns over Pakistan's ageing truck fleet, a PMD forecast of a warmer, drier winter, and a report that Afghan instability is delaying regional energy projects. Those same two days also brought the week's clearest economic positives, including an ADB approval of USD150m for rural water and hygiene in Sindh and talks ahead of an IMF board meeting on a roughly $1.21bn tranche, which is why the economic category ended the week evenly split at 10 positive and 10 negative. Social coverage was the most emotionally charged category in both directions (24% positive, 20% negative), with the killing of at least 11 coal miners in Kohlu, Balochistan on Nov 30 the week's gravest single event.",
+    "On Miqyas's own readings: despite a week of sharp party-political accusations, 69 of 70 articles were rated balanced in lean, because most reports carried both a claim and the rebuttal to it. The one exception was a report on PM Shehbaz Sharif saying Pakistan can overcome its debt burden through tough decisions, rated pro-government because the government's claims ran without independent checks or opposing views. AI confidence was medium on 52 articles, high on 17 and low on just one: the initial report of Fazlur Rehman's arrest, where the party and police gave directly conflicting accounts with no independent verification. That pattern is worth noting for readers: the week's most politically charged storyline was also the one where the underlying facts were least settled."
   ],
   "notableStories": [
     {
-      "headline": "Presidential ordinance withdraws most privileges of KP MPAs, including protection against preventive detention",
-      "context": "Under emergency rule in Khyber Pakhtunkhwa, five presidential ordinances stripped provincial lawmakers of most privileges, including immunity from preventive detention, and set up centrally nominated committees shielded from civil courts.",
-      "sourceName": "Dawn News",
-      "sourceUrl": "https://www.dawn.com/news/2046142/presidential-ordinance-withdraws-most-privileges-of-kp-mpas-including-protection-against-preventive-detention"
-    },
-    {
-      "headline": "PM urges ministers to avoid spat amid Sanaullah-Naqvi row over new provinces",
-      "context": "The new provinces debate escalated into public sparring between senior government figures, prompting Prime Minister Shehbaz Sharif to tell ministers to stop attacking each other.",
+      "headline": "At least 11 coal miners gunned down in Balochistan's Kohlu: police",
+      "context": "The week's deadliest incident: police said unidentified attackers killed at least 11 coal miners in Kohlu district, while a provincial official's attribution of blame remained unverified in the reports.",
       "sourceName": "Geo News",
-      "sourceUrl": "https://www.geo.tv/latest/692435-pm-takes-notice-as-ministers-trade-barbs-in-provinces-debate"
+      "sourceUrl": "https://www.geo.tv/latest/693128-11-coal-miners-killed-by-militants-in-balochistans-kohlu"
     },
     {
-      "headline": "Punjab holds over 60pc of senior federal posts, Senate body told",
-      "context": "A Senate subcommittee convener called Punjab's reported share of about 60pc of senior federal posts a constitutional violation and sought a correction plan, feeding the week's wider argument about provincial balance.",
+      "headline": "JUI-F claims scores held amid protests",
+      "context": "The centre of the week's main political storyline, with JUI-F claiming mass arrests during protests over its chief's alleged detention and Lahore police saying he was never held.",
       "sourceName": "Dawn News",
-      "sourceUrl": "https://www.dawn.com/news/2046667/punjab-holds-over-60pc-of-senior-federal-posts-senate-body-told"
-    },
-    {
-      "headline": "Lahore High Court seeks police report on Maulana Fazl's confinement",
-      "context": "The court ordered Lahore's police chief to respond to the JUI-F's claim that its chief was being held at his residence, a dispute that later produced conflicting accounts of an arrest.",
-      "sourceName": "Dawn News",
-      "sourceUrl": "https://www.dawn.com/news/2047148/lahore-high-court-seeks-police-report-on-maulana-fazls-confinement"
+      "sourceUrl": "https://www.dawn.com/news/2047559/jui-f-claims-scores-held-amid-protests"
     },
     {
       "headline": "26th, 27th Amendments sparked judicial conflict: ex-IHC judge",
-      "context": "Former IHC judge Mohsin Akhtar Kayani said the two constitutional amendments have set superior courts against each other and urged parliament to resolve it, while also criticising PECA notices to media.",
+      "context": "A former Islamabad High Court judge argued that recent constitutional amendments have set two superior courts against each other and criticised PECA notices issued to media, a view reported from a single seminar speech.",
       "sourceName": "Dawn News",
       "sourceUrl": "https://www.dawn.com/news/2047372/26th-27th-amendments-sparked-judicial-conflict-ex-ihc-judge"
+    },
+    {
+      "headline": "New provinces: Bilawal warns of political fallout from ministers' 'divisive' remarks",
+      "context": "The new-provinces debate became a fault line inside the ruling arrangement, with the PPP chairman warning of a political reaction and saying any decision needs consensus.",
+      "sourceName": "Geo News",
+      "sourceUrl": "https://www.geo.tv/latest/693238-new-provinces-bilawal-warns-of-political-fallout-from-ministers-divisive-remarks"
+    },
+    {
+      "headline": "AJK PM extends olive branch to protesters in Rawalakot",
+      "context": "AJK's prime minister offered talks to Rawalakot protesters within legal limits, a sign of ongoing unrest in the region, though the report carried no response from the protesters themselves.",
+      "sourceName": "Dawn News",
+      "sourceUrl": "https://www.dawn.com/news/2047568/ajk-pm-extends-olive-branch-to-protesters-in-rawalakot"
     }
   ]
 }
