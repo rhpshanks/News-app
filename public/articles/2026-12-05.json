@@ -1,0 +1,143 @@
+{
+  "generatedAt": "2026-12-05T16:45:00+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Despite PTI chief's claim, Ali Zafar says party yet to decide on contesting Punjab LG polls",
+      "summary": "AI summary: PTI Senator Ali Zafar said the party has not yet decided whether to take part in Punjab's local government elections, citing Imran Khan's earlier boycott call and a pending legal challenge to the provincial LG law, which contradicts party chairman Gohar Ali Khan's recent pledge of full participation. The ECP has scheduled first-phase nominations for December 14-18, with results due in February 2027.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/693950-despite-pti-chiefs-claim-ali-zafar-says-party-yet-to-decide-on-contesting-punjab-lg-polls" }
+      ],
+      "timestamp": "Dec 5, 4:28 PM",
+      "publishedAt": "2026-12-05T16:28:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "No direct bearing on prices, jobs or business activity." },
+        "political": { "value": "negative", "reason": "Mixed signals from a major party and a possible boycott cloud the credibility of upcoming local polls." },
+        "social": { "value": "neutral", "reason": "No immediate effect on daily life; local service delivery depends on how the polls proceed." },
+        "market": { "value": "low", "reason": "Local election positioning is of little direct relevance to investors." },
+        "lean": { "value": "balanced", "reason": "Rests mostly on one party figure's remarks but reports them plainly without endorsing either side." },
+        "confidence": { "value": "medium", "reason": "Full article read, but single-outlet and claims about other parties carry no response." }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Pakistan's UN envoy seeks developing countries' greater say in global institutions",
+      "summary": "AI summary: Speaking at a China-organised event in New York, Pakistan's UN ambassador Syed Haider Shah urged reform of global institutions so developing nations get more voting power and representation, backing extra non-permanent Security Council seats while opposing new permanent ones. He also pressed for debt relief, stronger development banks and more predictable climate finance.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2049208/pakistans-un-envoy-seeks-developing-countries-greater-say-in-global-institutions" }
+      ],
+      "timestamp": "Dec 5, 3:02 PM",
+      "publishedAt": "2026-12-05T15:02:38+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "Policy advocacy on debt and climate finance with no immediate economic effect." },
+        "political": { "value": "neutral", "reason": "Restates Pakistan's established diplomatic position; no domestic governance impact." },
+        "social": { "value": "neutral", "reason": "No direct effect on public wellbeing." },
+        "market": { "value": "low", "reason": "Speech-level diplomacy with no market-moving content." },
+        "lean": { "value": "balanced", "reason": "Straight report of the envoy's remarks without editorial endorsement." },
+        "confidence": { "value": "high", "reason": "Full article read; it reports on-the-record public remarks." }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US military says",
+      "summary": "AI summary: A US Air Force F-16 pilot ejected near Oman's coast and was rescued in good condition, according to US Central Command, which said the cause is under investigation. Iran's military command claimed the jet was hit by friendly fire from another US aircraft, a claim the report carries without verification amid the ongoing US-Israel war with Iran.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2049187/pilot-in-good-condition-after-f-16-goes-down-near-strait-of-hormuz-us-military-says" }
+      ],
+      "timestamp": "Dec 5, 2:08 PM",
+      "publishedAt": "2026-12-05T14:08:41+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "negative", "reason": "Continued military incidents near Hormuz add to oil and shipping risk for import-dependent Pakistan." },
+        "political": { "value": "neutral", "reason": "Foreign conflict incident with no direct effect on Pakistan's institutions." },
+        "social": { "value": "neutral", "reason": "No reported casualties; limited direct effect on daily life in Pakistan." },
+        "market": { "value": "medium", "reason": "Gulf security developments can move oil prices and regional risk sentiment." },
+        "lean": { "value": "balanced", "reason": "Carries both the US account and Iran's counterclaim, each attributed." },
+        "confidence": { "value": "medium", "reason": "Cause unconfirmed, key details rest on anonymous sourcing and competing claims." }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Five martyred in attack on Reko Diq project, three terrorists killed in clearance operation",
+      "summary": "AI summary: Balochistan's government said militants attacked the Barrick-operated Reko Diq copper-gold camp in Chagai, killing one security official and four civilians, with three attackers killed, over 950 people including foreigners secured, and about two dozen hostages still held as the operation continued. Officials blamed what they call Indian-backed militants, while an AFP-cited report said a Baloch separatist group released hostage footage; the attack is seen as a possible setback for mining investment.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/693927-security-personnel-martyred-three-terrorists-killed-in-attack-on-reko-diq-project" },
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2049174/at-least-5-people-including-security-official-martyred-in-terrorist-attack-on-reko-diq-mining-camp-clearance-operation-underway-govt" },
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40452195/security-forces-secure-over-950-people-after-reko-diq-attack-pm-shehbaz" }
+      ],
+      "timestamp": "Dec 5, 12:49 PM",
+      "publishedAt": "2026-12-05T12:49:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": { "value": "negative", "reason": "An attack on Pakistan's flagship mining project threatens foreign investment confidence and its development timeline." },
+        "political": { "value": "negative", "reason": "A major hostage attack underscores ongoing instability and security strain in Balochistan." },
+        "social": { "value": "negative", "reason": "Deaths, injuries and hostages still held, regardless of the official framing of the operation." },
+        "market": { "value": "high", "reason": "Directly relevant to mining investors, Barrick and Pakistan's investment outlook." },
+        "lean": { "value": "balanced", "reason": "Relies heavily on official sources, but claims are attributed and one outlet adds the separatist footage and investment-risk angle." },
+        "confidence": { "value": "high", "reason": "Three outlets agree on the core facts, though casualty and attribution figures are official claims not independently verified." }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Dar in Qatar for Doha Forum, meets Egypt and Kuwait foreign ministers on sidelines",
+      "summary": "AI summary: Deputy Prime Minister and Foreign Minister Ishaq Dar arrived in Doha for the 24th Doha Forum at Qatar's invitation, and, according to the Foreign Office, met his Egyptian and Kuwaiti counterparts on the sidelines. The FO said he would present Pakistan's views on regional and global developments and seek closer ties with Qatar in trade, investment and energy.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/693919-dpm-dar-to-stress-importance-of-dialogue-as-he-heads-to-qatar-for-doha-forum" },
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40452199/dpm-ishaq-dar-arrives-in-doha-to-attend-24th-doha-forum" },
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2049185/dar-in-qatar-for-doha-forum-meets-egypt-and-kuwait-foreign-ministers-on-sidelines" }
+      ],
+      "timestamp": "Dec 5, 11:25 AM",
+      "publishedAt": "2026-12-05T11:25:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "Stated trade and investment aims, but no concrete agreements reported yet." },
+        "political": { "value": "positive", "reason": "Active high-level diplomacy modestly supports Pakistan's external relationships." },
+        "social": { "value": "neutral", "reason": "No direct effect on daily life." },
+        "market": { "value": "low", "reason": "No deals or financial commitments announced." },
+        "lean": { "value": "balanced", "reason": "Official readouts reported plainly; promotional tone reflects the FO source rather than editorial slant." },
+        "confidence": { "value": "high", "reason": "Three outlets report matching details from the same official statement." }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Karachi receives first winter showers as drizzle reported across several areas",
+      "summary": "AI summary: Karachi saw its first winter drizzle and light rain across many neighbourhoods on Saturday morning, which the Met Office linked to a western weather system, with a low of 16.5C. More isolated drizzle was possible during the day, followed by dry weather and foggy mornings over the next few days.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/693911-karachi-receives-first-winter-showers-as-drizzle-reported-across-several-areas" },
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40452204/more-drizzle-likely-in-karachi-after-light-rain-turns-weather-pleasant" }
+      ],
+      "timestamp": "Dec 5, 8:51 AM",
+      "publishedAt": "2026-12-05T08:51:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "Light rain with no reported disruption to business activity." },
+        "political": { "value": "neutral", "reason": "Weather update with no governance implications." },
+        "social": { "value": "positive", "reason": "Pleasant cooler weather with no reported harm or disruption." },
+        "market": { "value": "low", "reason": "Not relevant to market decisions." },
+        "lean": { "value": "balanced", "reason": "Neutral, forecast-based reporting." },
+        "confidence": { "value": "high", "reason": "Two outlets report matching Met Office observations and forecasts." }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Pakistan, Russia's ITMO sign MoU to enroll 1,000 Pakistani students",
+      "summary": "AI summary: During the prime minister's visit to St Petersburg, Pakistan signed an agreement with Russia's ITMO University to enrol 1,000 Pakistani students, mainly in AI and related fields, with the government paying their costs. Students are to be picked on merit within 50 days, with priority for those from families unable to afford higher education.",
+      "sources": [
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40452172/pakistan-russias-itmo-sign-mou-to-enroll-1000-pakistani-students" }
+      ],
+      "timestamp": "Dec 5, 5:10 AM",
+      "publishedAt": "2026-12-05T05:10:48+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "positive", "reason": "Builds AI and technical skills, though at public cost and with long-term payoff." },
+        "political": { "value": "positive", "reason": "Signals strengthening Pakistan-Russia cooperation." },
+        "social": { "value": "positive", "reason": "Funded higher-education opportunities aimed partly at lower-income students." },
+        "market": { "value": "low", "reason": "Education MoU with little near-term market relevance." },
+        "lean": { "value": "balanced", "reason": "Reports official announcements factually without added praise or criticism." },
+        "confidence": { "value": "medium", "reason": "Full article read but single-outlet and based on official statements; an MoU is not yet implementation." }
+      }
+    }
+  ]
+}
