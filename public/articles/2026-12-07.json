@@ -1,0 +1,377 @@
+{
+  "generatedAt": "2026-12-07T00:18:21+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack",
+      "summary": "AI summary: Pakistan's Foreign Secretary offered condolences to Australian and South African diplomats after the Reko Diq camp attack, with the Foreign Office putting the dead at five Pakistanis, one Australian and two South Africans and blaming an India-linked group, while the BLF claimed responsibility and Barrick suspended operations at the site.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049413/pakistan-conveys-deepest-condolences-over-deaths-of-3-foreigners-in-reko-diq-camp-attack"
+        }
+      ],
+      "timestamp": "Dec 6, 11:41 PM",
+      "publishedAt": "2026-12-06T23:41:45+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Barrick's suspension of Reko Diq operations hits a flagship foreign mining investment."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine diplomatic outreach; no direct change to domestic governance."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Eight workers killed, including foreign nationals, signalling serious security risk in Chagai."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Directly relevant to investors tracking Reko Diq and foreign investment risk in Balochistan."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the Foreign Office line alongside the BLF claim and foreign government statements."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Casualty and suspension details are attributed to named official and company sources."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Sit-ins in AJK's Poonch end after 6 months",
+      "summary": "AI summary: The proscribed Joint Awami Action Committee called off its six-month sit-ins across Poonch, saying its demands were accepted, though neither side has disclosed what was agreed; AJK's prime minister welcomed the move while the local commissioner dismissed the protest as illegitimate.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049439/sit-ins-in-ajks-poonch-end-after-6-months"
+        }
+      ],
+      "timestamp": "Dec 6, 11:09 PM",
+      "publishedAt": "2026-12-06T23:09:31+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Ending prolonged sit-ins should ease disruption to local commerce in Poonch."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "De-escalation between protesters and AJK authorities reduces near-term unrest."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Return to normal daily life in Rawalakot and nearby areas after six months."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Localised development with little bearing on national markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Quotes the protest leader, the AJK PM and a local official with differing views."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Terms of the settlement are undisclosed and the protesters may resume if commitments lapse."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "FM Dar urges Germany, EU to act against terrorist groups, sponsors after Reko Diq attack",
+      "summary": "AI summary: At a joint press briefing with Germany's foreign minister, Ishaq Dar accused India of backing the Reko Diq attack, sought German and EU action against militant groups and their sponsors, and raised the Indus Waters Treaty, student numbers and a proposed skilled-labour agreement.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452312/fm-dar-urges-germany-eu-to-act-against-terrorist-groups-sponsors-after-reko-diq-attack"
+        }
+      ],
+      "timestamp": "Dec 6, 10:18 PM",
+      "publishedAt": "2026-12-06T22:18:43+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Labour-mobility talk is preliminary; no concrete economic commitment announced."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Diplomatic engagement with no immediate effect on domestic governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Student and labour mobility points are proposals, not yet affecting daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "EU relations and counterterrorism posture matter for trade and investor sentiment."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Official statements reported as claims; framing does not favour a domestic party."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet; the India sponsorship claim is unverified and no Indian response is included."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security",
+      "summary": "AI summary: Field Marshal Asim Munir met visiting German Foreign Minister Johann Wadephul and both sides, per ISPR, pledged closer defence and security ties, while Ishaq Dar separately sought Berlin's backing for renewal of Pakistan's GSP+ trade status ahead of its 2027 expiry.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049420/cdf-meets-german-fm-pledges-to-strengthen-bilateral-cooperation-in-defence-security"
+        }
+      ],
+      "timestamp": "Dec 6, 9:43 PM",
+      "publishedAt": "2026-12-06T21:43:33+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "GSP+ support was requested, not secured, so no immediate economic change."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Strengthened ties with a major EU state support Pakistan's external standing."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on public wellbeing reported."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "GSP+ renewal is significant for exporters, particularly textiles."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Largely official-sourced but adds EU background on GSP+ concerns."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Defence readout relies on an ISPR statement; single outlet."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "PM Shehbaz reviews wheat stocks, supply and demand situation",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif chaired a review of wheat supplies, where officials said stocks cover national needs, and he directed federal and provincial authorities to coordinate on flour price stability and act firmly against hoarders.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452316/pm-shehbaz-reviews-wheat-stocks-supply-and-demand-situation"
+        }
+      ],
+      "timestamp": "Dec 6, 7:26 PM",
+      "publishedAt": "2026-12-06T19:26:12+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Reported sufficient stocks and anti-hoarding steps aim to keep staple prices stable."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine administrative meeting with no institutional change."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Stable wheat and flour supply directly supports household food security."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to commodity traders, millers and food-price expectations."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight readout of a government meeting without promotional framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on an official readout with no stock volumes or price figures given."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Parliament's joint session on Dec 8 expected to extend governor's rule in KP",
+      "summary": "AI summary: President Zardari has summoned a joint sitting of parliament for December 8, where, according to parliamentary sources, a resolution is expected to extend governor's rule in Khyber Pakhtunkhwa by two months from December 11; the emergency was first imposed on October 11.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694075-president-zardari-summons-joint-parliament-session-on-dec-8"
+        }
+      ],
+      "timestamp": "Dec 6, 6:26 PM",
+      "publishedAt": "2026-12-06T18:26:27+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic measure announced."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Prolonging governor's rule and emergency in a province signals continued suspension of normal provincial governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate change for residents beyond the existing emergency."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Procedural parliamentary news with limited market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Procedural report; relies on official and unnamed sources and quotes no opposition view, but does not argue for a side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Agenda details come from unnamed sources and the vote has not yet happened."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Indian spy agency RAW 'directly' involved in Reko Diq mine attack, says Naqvi",
+      "summary": "AI summary: Interior Minister Mohsin Naqvi, joined by Balochistan's chief minister, said India's RAW was behind the Reko Diq camp attack, citing intercepted communications and an alleged militant meeting in Kandahar that were not publicly shown; officials gave a death toll of eight to nine and said all seven attackers were killed.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694054-indian-spy-agency-raw-directly-involved-in-reko-diq-mine-attack-says-naqvi"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452313/security-czar-says-raw-masterminded-reko-diq-attack-cites-intercepted-communications"
+        },
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp"
+        }
+      ],
+      "timestamp": "Dec 6, 4:08 PM",
+      "publishedAt": "2026-12-06T16:08:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Attack on a flagship mining project and rising regional tension weigh on investment."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Accusations against India escalate bilateral tension and highlight insecurity in Balochistan."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Workers killed and taken hostage; ongoing militant threat to civilians in the province."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Material to investors in Reko Diq, mining and Pakistan's broader risk profile."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "All three outlets report official claims as attributed statements; framing does not favour a domestic party."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Three outlets confirm the statements, but the RAW evidence is unshown and casualty counts differ."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "HEC offers 160 semester exchange scholarships for Pakistani students abroad",
+      "summary": "AI summary: The Higher Education Commission opened applications for 160 one-semester undergraduate exchange scholarships abroad, 100 for global destinations and 60 for Central Asia, covering fees, stipend and airfare, with a December 31 deadline.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694049-hec-offers-160-semester-exchange-scholarships-for-pakistani-students-abroad"
+        }
+      ],
+      "timestamp": "Dec 6, 3:37 PM",
+      "publishedAt": "2026-12-06T15:37:41+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Small-scale programme with minimal economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine education announcement."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Expands international study opportunities for undergraduates."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not relevant to markets or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Informational wire report of an HEC announcement."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Concrete, verifiable programme details attributed to HEC."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "US, China, other countries condemn Reko Diq terrorist attack",
+      "summary": "AI summary: The US, China, Australia, Saudi Arabia, Turkiye, Canada, the UK and others condemned the attack on Reko Diq workers and voiced solidarity with Pakistan; Pakistani officials reported eight dead including three foreigners, over 1,000 workers evacuated and all seven attackers killed, and Barrick halted operations.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452306/us-china-other-countries-condemn-reko-diq-terrorist-attack"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694041-intl-community-denounces-deadly-attack-on-reko-diq-mine-offers-pakistan-support-against-terrorism"
+        }
+      ],
+      "timestamp": "Dec 6, 1:34 PM",
+      "publishedAt": "2026-12-06T13:34:12+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Operations at a major foreign-backed mine are suspended after the attack."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "International solidarity, but no change to domestic institutions."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Deadly attack on workers underlines security risks for people in the area."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Foreign investor sentiment toward Pakistan's mining sector is directly affected."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Quotes multiple foreign governments; casualty figures attributed to officials."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Two outlets report matching statements from named governments."
+        }
+      }
+    }
+  ]
+}
