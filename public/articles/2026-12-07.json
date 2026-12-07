@@ -1,8 +1,368 @@
 {
-  "generatedAt": "2026-12-07T00:18:21+05:00",
+  "generatedAt": "2026-12-07T10:53:54+05:00",
   "articles": [
     {
       "id": 1,
+      "headline": "China showcases stealth fighters, drones at biggest air show as US officers look on",
+      "summary": "AI summary: China opened its largest air show in Zhuhai, putting newer stealth jets and drones on display, with a US Air Force general reported among the visitors; analysts quoted by Reuters see it mainly as strategic signalling rather than a sales event.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049619/china-showcases-stealth-fighters-drones-at-biggest-air-show-as-us-officers-look-on"
+        }
+      ],
+      "timestamp": "Dec 7, 10:27 AM",
+      "publishedAt": "2026-12-07T10:27:57+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Foreign defence expo with no direct bearing on Pakistan's jobs or prices."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Regional military signalling, no direct effect on Pakistan's institutions."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life in Pakistan."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited relevance to Pakistani markets beyond defence-sector interest."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Foreign story with no domestic government or opposition angle."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single wire report; leans on Chinese official and state-media voices with some analyst caveats."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Airports being modernised to facilitate passengers: PAA",
+      "summary": "AI summary: Marking International Civil Aviation Day, the Pakistan Airports Authority said it is upgrading airports, citing rebuilt runways at Lahore, Karachi, Faisalabad and Quetta and planned terminal and runway expansions at Skardu and D.G. Khan by 2027.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049553/airports-being-modernised-to-facilitate-passengers-paa"
+        }
+      ],
+      "timestamp": "Dec 7, 9:33 AM",
+      "publishedAt": "2026-12-07T09:33:42+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Airport capacity upgrades can support travel, trade and tourism."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine agency update, no effect on governance stability."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Better airport facilities would ease passenger travel if delivered."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to aviation, construction and tourism businesses."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Piece relays only the state agency's own claims with no independent check or critical voice."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single source; figures and timelines are unverified agency claims."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Eisenkot announces new Israeli govt, set to unseat Netanyahu",
+      "summary": "AI summary: Former Israeli army chief Gadi Eisenkot told the president he has assembled a new, likely minority government that would replace Netanyahu pending a confidence vote, promising action on settler violence and cooperation with the US Gaza plan.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049521/eisenkot-announces-new-israeli-govt-set-to-unseat-netanyahu"
+        }
+      ],
+      "timestamp": "Dec 7, 7:57 AM",
+      "publishedAt": "2026-12-07T07:57:11+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Foreign political change with no immediate effect on Pakistan's economy."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No direct effect on Pakistan's institutions."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life in Pakistan."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Indirect relevance via Middle East risk sentiment only."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Wire report noting the coalition's fragility and rival positions; no Pakistani domestic angle."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single wire report; coalition partners and the confidence vote outcome remain unclear."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "US, Pakistan to resume dialogue after a decade",
+      "summary": "AI summary: Pakistan and the US are set to restart in-person political talks in Islamabad on December 10, led by a senior State Department official and Pakistan's foreign secretary, with regional security, economic ties and Reko Diq expected on the agenda.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049530/us-pakistan-to-resume-dialogue-after-a-decade"
+        }
+      ],
+      "timestamp": "Dec 7, 7:41 AM",
+      "publishedAt": "2026-12-07T07:41:42+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Renewed engagement could support investment and economic cooperation."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Structured diplomatic channel strengthens foreign-policy stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to investors watching US ties and Reko Diq."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Framing is favourable to Pakistan's diplomatic standing but does not favour a domestic party."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single correspondent report; several assessments are the author's own without named sources."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Provinces urged to pass lower wheat release prices on to consumers",
+      "summary": "AI summary: At a wheat import steering committee meeting, Deputy PM Ishaq Dar was told stocks are adequate and prices steady or easing, and he asked provinces to pass lower official release prices on to consumers and to stagger imports ahead of each province's harvest.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452380/provinces-urged-to-pass-lower-wheat-release-prices-on-to-consumers"
+        }
+      ],
+      "timestamp": "Dec 7, 4:43 AM",
+      "publishedAt": "2026-12-07T04:43:28+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Stable stocks and lower release prices could ease flour costs."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine federal-provincial coordination."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Cheaper wheat and flour would help household budgets if passed on."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to flour millers, grain traders and food inflation outlook."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight account of an official meeting; no partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet relaying officials' own assessment of stocks and prices."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Germany calls for close cooperation to defuse global conflicts",
+      "summary": "AI summary: Visiting German Foreign Minister Johann Wadephul urged closer work with Pakistan on easing international conflicts including the US-Iran war and praised its mediation, while Ishaq Dar pressed for joint action against militant groups after the Reko Diq attack.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452381/germany-calls-for-close-cooperation-to-defuse-global-conflicts"
+        }
+      ],
+      "timestamp": "Dec 7, 4:43 AM",
+      "publishedAt": "2026-12-07T04:43:28+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Diplomatic talks with no immediate economic measures."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Strengthened ties with a major EU partner support diplomatic standing."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited direct market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports both ministers' positions, including Germany's preference for dialogue over force."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet; India-related allegations are attributed to Dar and unverified."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Naqvi says RAW orchestrated attack",
+      "summary": "AI summary: At a joint presser with Balochistan's chief minister, Interior Minister Mohsin Naqvi blamed India's RAW for the Reko Diq camp attack, citing intercepts, and officials said seven attackers and nine others died while about 1,700 people on site were rescued; India's response is not included.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452375/naqvi-says-raw-orchestrated-attack"
+        }
+      ],
+      "timestamp": "Dec 7, 4:43 AM",
+      "publishedAt": "2026-12-07T04:43:28+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Attack on a flagship mining project raises investment risk."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Allegations against India escalate bilateral tension amid insecurity in Balochistan."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Lives lost and a large hostage situation reflect ongoing militant threat."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Material to Reko Diq investors and Pakistan's risk profile."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Official claims are presented as attributed statements; no domestic party is favoured."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Casualty and rescue figures come from officials; the RAW evidence has not been made public."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Refusal to serve in Balochistan could cost police officers their jobs: Naqvi",
+      "summary": "AI summary: Mohsin Naqvi warned that police officers who refuse their Balochistan postings should resign or risk dismissal, after police sources said 12 of 16 officers assigned there following the July Mangi Dam attack have not reported, some relying on court stays.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452356/refusal-to-serve-in-balochistan-could-cost-police-officers-their-jobs-naqvi"
+        }
+      ],
+      "timestamp": "Dec 7, 4:43 AM",
+      "publishedAt": "2026-12-07T04:43:27+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct effect on prices or business activity."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Officers defying postings points to institutional strain in security governance."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Police staffing gaps in a volatile province affect public safety."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited direct relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Minister's warning is reported alongside police-source details on the officers' position."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet; officer figures come from unnamed police sources."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Pakistan calls for accountability, religious freedom on Babri Masjid demolition anniversary",
+      "summary": "AI summary: On the 34th anniversary of the Babri Masjid demolition, Pakistan's Foreign Office called on India to protect mosques and Muslim heritage and urged UN and rights bodies to address minorities' situation, citing recent mosque demolitions in India; no Indian response is reported.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694091-pakistan-urges-global-action-to-protect-minorities-in-india-on-babri-masjid-demolition-anniversary"
+        }
+      ],
+      "timestamp": "Dec 7, 1:45 AM",
+      "publishedAt": "2026-12-07T01:45:09+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Diplomatic statement with no economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine foreign-policy statement; no effect on domestic institutions."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life in Pakistan."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not relevant to market decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relays the state's statement on India; does not favour a domestic party."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single source built mostly on an official statement without India's side."
+        }
+      }
+    },
+    {
+      "id": 10,
       "headline": "Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack",
       "summary": "AI summary: Pakistan's Foreign Secretary offered condolences to Australian and South African diplomats after the Reko Diq camp attack, with the Foreign Office putting the dead at five Pakistanis, one Australian and two South Africans and blaming an India-linked group, while the BLF claimed responsibility and Barrick suspended operations at the site.",
       "sources": [
@@ -42,7 +402,7 @@
       }
     },
     {
-      "id": 2,
+      "id": 11,
       "headline": "Sit-ins in AJK's Poonch end after 6 months",
       "summary": "AI summary: The proscribed Joint Awami Action Committee called off its six-month sit-ins across Poonch, saying its demands were accepted, though neither side has disclosed what was agreed; AJK's prime minister welcomed the move while the local commissioner dismissed the protest as illegitimate.",
       "sources": [
@@ -82,7 +442,7 @@
       }
     },
     {
-      "id": 3,
+      "id": 12,
       "headline": "FM Dar urges Germany, EU to act against terrorist groups, sponsors after Reko Diq attack",
       "summary": "AI summary: At a joint press briefing with Germany's foreign minister, Ishaq Dar accused India of backing the Reko Diq attack, sought German and EU action against militant groups and their sponsors, and raised the Indus Waters Treaty, student numbers and a proposed skilled-labour agreement.",
       "sources": [
@@ -122,7 +482,7 @@
       }
     },
     {
-      "id": 4,
+      "id": 13,
       "headline": "CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security",
       "summary": "AI summary: Field Marshal Asim Munir met visiting German Foreign Minister Johann Wadephul and both sides, per ISPR, pledged closer defence and security ties, while Ishaq Dar separately sought Berlin's backing for renewal of Pakistan's GSP+ trade status ahead of its 2027 expiry.",
       "sources": [
@@ -162,7 +522,7 @@
       }
     },
     {
-      "id": 5,
+      "id": 14,
       "headline": "PM Shehbaz reviews wheat stocks, supply and demand situation",
       "summary": "AI summary: Prime Minister Shehbaz Sharif chaired a review of wheat supplies, where officials said stocks cover national needs, and he directed federal and provincial authorities to coordinate on flour price stability and act firmly against hoarders.",
       "sources": [
@@ -202,7 +562,7 @@
       }
     },
     {
-      "id": 6,
+      "id": 15,
       "headline": "Parliament's joint session on Dec 8 expected to extend governor's rule in KP",
       "summary": "AI summary: President Zardari has summoned a joint sitting of parliament for December 8, where, according to parliamentary sources, a resolution is expected to extend governor's rule in Khyber Pakhtunkhwa by two months from December 11; the emergency was first imposed on October 11.",
       "sources": [
@@ -242,7 +602,7 @@
       }
     },
     {
-      "id": 7,
+      "id": 16,
       "headline": "Indian spy agency RAW 'directly' involved in Reko Diq mine attack, says Naqvi",
       "summary": "AI summary: Interior Minister Mohsin Naqvi, joined by Balochistan's chief minister, said India's RAW was behind the Reko Diq camp attack, citing intercepted communications and an alleged militant meeting in Kandahar that were not publicly shown; officials gave a death toll of eight to nine and said all seven attackers were killed.",
       "sources": [
@@ -290,7 +650,7 @@
       }
     },
     {
-      "id": 8,
+      "id": 17,
       "headline": "HEC offers 160 semester exchange scholarships for Pakistani students abroad",
       "summary": "AI summary: The Higher Education Commission opened applications for 160 one-semester undergraduate exchange scholarships abroad, 100 for global destinations and 60 for Central Asia, covering fees, stipend and airfare, with a December 31 deadline.",
       "sources": [
@@ -330,7 +690,7 @@
       }
     },
     {
-      "id": 9,
+      "id": 18,
       "headline": "US, China, other countries condemn Reko Diq terrorist attack",
       "summary": "AI summary: The US, China, Australia, Saudi Arabia, Turkiye, Canada, the UK and others condemned the attack on Reko Diq workers and voiced solidarity with Pakistan; Pakistani officials reported eight dead including three foreigners, over 1,000 workers evacuated and all seven attackers killed, and Barrick halted operations.",
       "sources": [
