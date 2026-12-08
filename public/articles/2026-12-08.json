@@ -1,0 +1,413 @@
+{
+  "generatedAt": "2026-12-08T13:00:49+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Cabinet greenlights extension of KP governor's rule ahead of parliament's joint session",
+      "summary": "AI summary: The federal cabinet approved extending governor's rule in Khyber Pakhtunkhwa under Article 234, with a resolution for a two-month extension due before a joint sitting of parliament the same day; the rule was first imposed on October 11 over law-and-order concerns.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694263-cabinet-greenlights-extension-of-kp-governors-rule-ahead-of-parliaments-joint-session"
+        }
+      ],
+      "timestamp": "Dec 8, 12:45 PM",
+      "publishedAt": "2026-12-08T12:45:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic measure; prolonged uncertainty in KP may weigh on provincial activity at the margin."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Prolonging suspension of an elected provincial government deepens federal-provincial and government-opposition friction."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Daily life effects depend on whether the stated law-and-order aims are met, which the report does not assess."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Political risk in a major province is relevant to investors watching governance stability."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the cabinet decision procedurally and notes earlier PTI opposition, though no PTI reaction to the extension is included."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read but marked as developing and single-source."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "PM Shehbaz, his Australian counterpart discuss Reko Diq attack, security of foreign nationals",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif called Australian counterpart Anthony Albanese to offer condolences over an Australian national killed in the Reko Diq camp attack and briefed him on the SSG rescue of over 1,000 workers; Albanese thanked Pakistan for its efforts.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452613/pm-shehbaz-his-australian-counterpart-discuss-reko-diq-attack-security-of-foreign-nationals"
+        }
+      ],
+      "timestamp": "Dec 8, 12:34 PM",
+      "publishedAt": "2026-12-08T12:34:40+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Diplomatic outreach may help reassure foreign partners in the mining project, but no economic decision is reported."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Direct leader-level contact helps manage bilateral fallout after the attack."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Story stems from a deadly attack that killed workers including foreign nationals."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Security of foreign staff at Reko Diq is material to mining-sector investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Largely relays the PM Office readout without commentary either way."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but account rests on an official readout."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "9 dead, 6 injured as vehicle carrying wedding party plunges into ravine in KP's Lower Kohistan",
+      "summary": "AI summary: A coach carrying wedding guests from Gilgit to Kohat fell off the Karakoram Highway into a ravine in Lower Kohistan, killing nine and seriously injuring six, according to the local DPO; the bride and groom were in another vehicle and unhurt.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049841/9-dead-6-injured-as-vehicle-carrying-wedding-party-plunges-into-ravine-in-kps-lower-kohistan"
+        }
+      ],
+      "timestamp": "Dec 8, 12:17 PM",
+      "publishedAt": "2026-12-08T12:17:09+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A local tragedy with no wider economic effect reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No governance or institutional dimension beyond routine condolences."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Heavy loss of life highlights persistent road-safety risks on the Karakoram Highway."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to markets or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Factual accident report sourced to police and rescue officials."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read with casualty figures confirmed by the district police chief."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Phased parliamentary roadmap for new provinces or units on the cards",
+      "summary": "AI summary: Citing unnamed sources, a report says a phased plan for creating new provinces or administrative units is being discussed, starting with a referendum, then provincial assembly resolutions, and finally a constitutional amendment needing two-thirds support in parliament.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694256-phased-parliamentary-roadmap-for-new-provinces-or-units-on-the-cards"
+        }
+      ],
+      "timestamp": "Dec 8, 11:43 AM",
+      "publishedAt": "2026-12-08T11:43:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Too early-stage to affect jobs, prices or business activity."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A proposal under discussion only; its stability effect depends on whether and how it proceeds."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Speculative constitutional discussion with little near-term market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Describes a process without favouring any side, though no official or opposing views are included."
+        },
+        "confidence": {
+          "value": "low",
+          "reason": "Rests entirely on anonymous sources with no official confirmation."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Pakistan urges dialogue to resolve Iran nuclear issue, warns against escalation",
+      "summary": "AI summary: At a UN Security Council briefing, Pakistan's envoy Syed Haider Shah called for restraint and a negotiated settlement on Iran's nuclear file, said compliance questions belong with the IAEA, and pointed to the Pakistan-brokered US-Iran Islamabad MoU as evidence diplomacy can work.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694248-pakistan-urges-dialogue-to-resolve-iran-nuclear-issue-warns-against-escalation"
+        }
+      ],
+      "timestamp": "Dec 8, 10:59 AM",
+      "publishedAt": "2026-12-08T10:59:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A diplomatic statement with no direct economic measure, though regional de-escalation would ease energy-price risk."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Signals an active, stabilising diplomatic posture on a neighbouring crisis."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on public wellbeing at home."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Iran tensions bear on regional oil prices and risk sentiment."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the envoy's position with attribution; no domestic partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read; single-source report of an official statement."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "'Slow internet' from today as cable maintenance begins",
+      "summary": "AI summary: Transworld Associates customers may face slower internet, especially evenings, from December 8 to 19 while its TW-1 submarine cable is repaired; the company says extra capacity has been arranged and traffic shifted to the SMW5 system, per TWA and the PTA.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049781/slow-internet-from-today-as-cable-maintenance-begins"
+        }
+      ],
+      "timestamp": "Dec 8, 9:59 AM",
+      "publishedAt": "2026-12-08T09:59:10+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Slower connectivity for nearly two weeks can hamper online businesses, freelancers and digital services."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A technical maintenance issue with no governance dimension."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Disrupts everyday streaming, social media and remote work for many users."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to telecom, IT and online-commerce operators."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Sourced to TWA and the PTA, with no partisan angle."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read with details confirmed by both the operator and the regulator."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "UN Security Council condemns Reko Diq attack as 'heinous and cowardly'",
+      "summary": "AI summary: The UN Security Council condemned the December 4-5 attack on the Reko Diq mining camp in Chagai, which its statement says killed nine people including Australian and South African nationals and injured 17, and urged states to cooperate with Pakistan to hold those responsible accountable; Pakistani officials have separately blamed India's RAW, a claim not independently confirmed.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694244-unsc-condemns-reko-diq-terrorist-attack-calls-for-perpetrators-to-be-held-accountable"
+        },
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049835/un-security-council-condemns-reko-diq-attack-as-heinous-and-cowardly"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452608/un-security-council-condemns-reko-diq-terrorist-attack"
+        }
+      ],
+      "timestamp": "Dec 8, 9:20 AM",
+      "publishedAt": "2026-12-08T09:20:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "The attack on a flagship mining project raises security costs and may slow foreign investment in Balochistan."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "International backing from the Security Council strengthens Pakistan's diplomatic position after the attack."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Nine deaths and 17 injuries reflect continuing insecurity in Balochistan."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Reko Diq is a major foreign-investment project, so security there is closely watched by investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "All three outlets attribute claims to the Council statement or Pakistani officials; the RAW allegation is reported as Pakistan's claim."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Three independent outlets report matching details from the same Council statement, though one gives an inconsistent death count."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "FCC eyes provincial expansion by mid-2027 as caseload mounts",
+      "summary": "AI summary: The Federal Constitutional Court plans permanent registries in all four provincial capitals by June 2027 to ease a backlog of about 25,000 cases, according to unnamed Law Ministry officials, who say sites are chosen and a plot is reserved for the court's own building.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2049772/fcc-eyes-provincial-expansion-by-mid-2027-as-caseload-mounts"
+        }
+      ],
+      "timestamp": "Dec 8, 7:31 AM",
+      "publishedAt": "2026-12-08T07:31:04+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Infrastructure spending is modest; faster case disposal could marginally help business disputes over time."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Expands institutional reach, but the report also notes an unresolved jurisdiction dispute with the Supreme Court."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Provincial registries would spare litigants costly travel to Islamabad."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited direct relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Presents the plan as an administrative development without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but sourced to unnamed ministry officials without comment from the court."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Attack on Reko Diq project: PM visits HCs of Australia, South Africa to offer condolences",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif, with Ishaq Dar and Attaullah Tarar, visited the Australian and South African high commissions to condole the deaths of three foreign nationals in the Reko Diq attack; per Reuters, officials said a car bomb was used and the Baloch Liberation Front claimed responsibility.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452533/attack-on-reko-diq-project-pm-visits-hcs-of-australia-south-africa-to-offer-condolences"
+        }
+      ],
+      "timestamp": "Dec 8, 5:20 AM",
+      "publishedAt": "2026-12-08T05:20:04+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "The report notes the company suspended operations, a setback for a key mining investment."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Condolence diplomacy manages relations but does not change the underlying security situation."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Reflects loss of life and hostage-taking during the attack, per officials."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Suspension of operations at Reko Diq is directly relevant to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Combines official accounts with Reuters reporting and foreign reactions, with claims attributed."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read; casualty details vary across reports of the same attack."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "LHC restrains deportation of Afghan medical students till 14th",
+      "summary": "AI summary: The Lahore High Court extended until December 14 its interim bar on deporting Afghan medical students who challenged PMDC notices ordering them to leave, after a law officer sought time to present the federal cabinet's Afghanistan policy.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452525/lhc-restrains-deportation-of-afghan-medical-students-till-14th"
+        }
+      ],
+      "timestamp": "Dec 8, 5:12 AM",
+      "publishedAt": "2026-12-08T05:12:15+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No meaningful economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine judicial adjournment; courts reviewing executive action is part of normal process."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Temporarily protects the students from removal while their case is heard."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not relevant to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports both the petitioners' arguments and the state's request for time."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read; interim proceedings only, no final ruling."
+        }
+      }
+    }
+  ]
+}
