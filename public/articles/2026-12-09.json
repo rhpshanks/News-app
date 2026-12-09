@@ -1,0 +1,449 @@
+{
+  "generatedAt": "2026-12-09T13:59:57+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Asian Development Bank keeps Pakistan’s growth forecast unchanged at 3.7pc",
+      "summary": "AI summary: The ADB's December outlook holds Pakistan's 2026 growth projection at 3.7 percent, the same as in September, while warning that an AI investment slowdown and elevated energy and food prices are the main regional risks.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050072/asian-development-bank-keeps-pakistans-growth-forecast-unchanged-at-37pc"
+        }
+      ],
+      "timestamp": "Dec 9, 12:25 PM",
+      "publishedAt": "2026-12-09T12:25:19+05:00",
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "An unchanged, modest growth forecast signals neither improvement nor deterioration for jobs and business."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A multilateral economic outlook with no direct bearing on governance stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Slow easing of inflation is flagged regionally, but no new direct effect on daily life is reported."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Growth projections from a major lender directly inform investor and business planning."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight reporting of ADB figures without partisan framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; figures are attributed directly to the ADB report."
+        }
+      },
+      "flaggedForReview": false
+    },
+    {
+      "id": 2,
+      "headline": "Hibatullah ‘unable or unwilling’ to confront TTP",
+      "summary": "AI summary: A UN Security Council monitoring team report says Afghan Taliban backing for the TTP has pushed relations with Pakistan into military confrontation, estimating 6,000 to 7,000 TTP fighters and noting attacks on Pakistan at their highest level since May 2022.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050019/hibatullah-unable-or-unwilling-to-confront-ttp"
+        }
+      ],
+      "timestamp": "Dec 9, 12:05 PM",
+      "publishedAt": "2026-12-09T12:05:32+05:00",
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Sustained militancy and disrupted Pak-Afghan border trade weigh on economic activity in border regions."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "The report describes an entrenched militant threat and failed mediation, a strain on regional and internal stability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Attacks at a multi-year high point to continued risk to public safety."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Security outlook and border trade disruption are relevant context for investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Attributes findings to the UN report; no direct Taliban response is included, but the framing is not partisan domestically."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it relays one report's findings without a Taliban rebuttal."
+        }
+      },
+      "flaggedForReview": true
+    },
+    {
+      "id": 3,
+      "headline": "Naqvi, Bugti visit hospital to meet injured Reko Diq attack victims",
+      "summary": "AI summary: Interior Minister Mohsin Naqvi and Balochistan Chief Minister Sarfraz Bugti visited people wounded in the Reko Diq attack in Chagai, which killed nine people including foreign nationals; the prime minister has alleged Afghanistan-backed militants and Indian involvement, a claim the article reports without an Indian response.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050065/naqvi-bugti-visit-hospital-to-meet-injured-reko-diq-attack-victims"
+        }
+      ],
+      "timestamp": "Dec 9, 11:29 AM",
+      "publishedAt": "2026-12-09T11:29:21+05:00",
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "An attack at a flagship mining project with foreign casualties can deter foreign investment."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "An official hospital visit; government allegations are reported as claims, with no institutional shift."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Nine deaths and 17 injuries reflect serious harm and ongoing insecurity in Balochistan."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Reko Diq is a major foreign-backed mining venture, so its security is directly relevant to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Government statements and allegations are attributed rather than asserted as fact."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read; casualty figures and allegations come from official statements."
+        }
+      },
+      "flaggedForReview": false
+    },
+    {
+      "id": 4,
+      "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark",
+      "summary": "AI summary: A Houthi projectile struck a tower in Riyadh early Wednesday, injuring 13 people per Saudi Civil Defence, in what is described as the sixth hit on a tall building in the city since November amid wider regional escalation.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050062/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-riyadh-landmark"
+        }
+      ],
+      "timestamp": "Dec 9, 10:45 AM",
+      "publishedAt": "2026-12-09T10:45:36+05:00",
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Gulf escalation risks oil prices and the remittance-linked economy Pakistan relies on."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A foreign security incident with no direct effect on Pakistan's governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Harm is outside Pakistan; possible indirect concern for Pakistani workers in the Gulf is not reported."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Regional conflict affects energy markets and Gulf-linked business sentiment."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Wire report attributing claims to Saudi authorities and the coalition, with on-site verification."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full Reuters-sourced article with official figures and independent reporter observation."
+        }
+      },
+      "flaggedForReview": false
+    },
+    {
+      "id": 5,
+      "headline": "PM tells coalition partners: Forces kill ‘mastermind’ of Reko Diq attack",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif told ruling-coalition lawmakers that security forces killed 37 militants, including Sudais Baloch, whom he called the mastermind of the Reko Diq attack and linked to India's RAW; these are the government's claims and are not independently verified in the report.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452722/pm-tells-coalition-partners-forces-kill-mastermind-of-reko-diq-attack"
+        }
+      ],
+      "timestamp": "Dec 9, 5:30 AM",
+      "publishedAt": "2026-12-09T05:30:34+05:00",
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Claimed security action may reassure investors at Reko Diq, but no economic measure is announced."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A government briefing to its coalition partners with no change in institutional arrangements."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "A large reported death toll from an armed operation reflects ongoing violence in Balochistan, regardless of the security-success framing."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Security at Reko Diq is relevant to the mining project's investors."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "The report relays the prime minister's claims and praise for the forces without any independent or opposing account."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it rests entirely on the prime minister's own statements."
+        }
+      },
+      "flaggedForReview": false
+    },
+    {
+      "id": 6,
+      "headline": "Parliament extends KP Governor’s rule",
+      "summary": "AI summary: A joint sitting of parliament adopted a resolution extending governor's rule in Khyber Pakhtunkhwa by two months to February 11, 2027, with PPP support and amid PTI protests that the move is unconstitutional; the law minister cited a constitutional breakdown and militancy figures.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452723/parliament-extends-kp-governors-rule"
+        }
+      ],
+      "timestamp": "Dec 9, 4:57 AM",
+      "publishedAt": "2026-12-09T04:57:22+05:00",
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic measure; prolonged uncertainty in KP is a background concern."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Extending suspension of an elected provincial government amid a constitutionality dispute strains governance stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Daily life effects are not reported directly; justification rests on security concerns."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited direct relevance to markets or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports both the government's justification and PTI's objections."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read with both sides quoted, consistent with Geo's coverage of the same sitting."
+        }
+      },
+      "flaggedForReview": true
+    },
+    {
+      "id": 7,
+      "headline": "Sugar shortages: Maryam proposes joint moot of federal, provincial govts",
+      "summary": "AI summary: Punjab Chief Minister Maryam Nawaz Sharif called for an urgent joint federal-provincial meeting to agree a strategy within 72 hours on a sugar glut that is leaving cane growers unable to get fair prices, with surplus exports a stated priority.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452711/sugar-shortages-maryam-proposes-joint-moot-of-federal-provincial-govts"
+        }
+      ],
+      "timestamp": "Dec 9, 4:57 AM",
+      "publishedAt": "2026-12-09T04:57:22+05:00",
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Surplus stocks and depressed cane prices hurt grower incomes and the sugar value chain."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "A call for federal-provincial coordination supports cooperative governance."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Growers unable to recover production costs face income hardship."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Sugar export policy and prices matter directly to millers, growers and commodity traders."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the chief minister's proposal descriptively without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it presents one official's view of the crisis."
+        }
+      },
+      "flaggedForReview": false
+    },
+    {
+      "id": 8,
+      "headline": "Raja Nasir blasts PPP over support for KP governor's rule extension",
+      "summary": "AI summary: Senate Opposition Leader Allama Raja Nasir Abbas called the two-month extension of governor's rule in Khyber Pakhtunkhwa a wrong decision and blamed the PPP for backing it, while saying he remains open to meeting Bilawal Bhutto-Zardari.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694357-raja-nasir-blasts-ppp-over-support-for-kp-governors-rule-extension"
+        }
+      ],
+      "timestamp": "Dec 9, 4:02 AM",
+      "publishedAt": "2026-12-09T04:02:59+05:00",
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Political statement with no economic measure attached."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Opposition anger over the extension signals deepening political friction."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on public wellbeing reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "An interview with an opposition figure; one-sided by format, with no PPP rebuttal, but not editorially slanted."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read; it reflects a single politician's interview."
+        }
+      },
+      "flaggedForReview": true
+    },
+    {
+      "id": 9,
+      "headline": "Bilawal reiterates offer to end governor's rule if opposition takes responsibility for KP security",
+      "summary": "AI summary: At the joint sitting, PPP chairman Bilawal Bhutto Zardari repeated that he would back withdrawing governor's rule in Khyber Pakhtunkhwa if the opposition takes responsibility for security, while PTI's Barrister Gohar opposed the imposition and urged lawmakers not to act as a rubber stamp.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694340-bilawal-reiterates-offer-to-end-governors-rule-if-opposition-takes-responsibility-for-kp-security"
+        }
+      ],
+      "timestamp": "Dec 8, 9:25 PM",
+      "publishedAt": "2026-12-08T21:25:39+05:00",
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No economic measure involved."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A conditional offer of dialogue sits alongside continued disagreement, leaving the standoff unchanged."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Quotes both Bilawal and PTI's Gohar on the issue."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read with both sides represented."
+        }
+      },
+      "flaggedForReview": false
+    },
+    {
+      "id": 10,
+      "headline": "Pakistan warns India against turning shared rivers into a weapon",
+      "summary": "AI summary: At a UN water conference in Abu Dhabi, Climate Change Minister Musadik Malik argued that India's refusal to honour the Indus Waters Treaty threatens Pakistan's water security, and urged rules against unilateral suspension of cross-border water treaties; no Indian response is reported.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694331-pakistan-warns-india-against-turning-shared-rivers-into-a-weapon-says-musadik-malik"
+        }
+      ],
+      "timestamp": "Dec 8, 8:33 PM",
+      "publishedAt": "2026-12-08T20:33:38+05:00",
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Diplomatic advocacy with no immediate economic change, though water security underpins agriculture."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "An international diplomatic statement with no domestic governance effect."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Highlights long-standing water and flood risks but reports no new change in conditions."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Water security is relevant to agriculture-linked businesses over the long term."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Presents the minister's position at an international forum; domestic partisan framing is absent."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read; it reflects one side of a bilateral dispute."
+        }
+      },
+      "flaggedForReview": false
+    },
+    {
+      "id": 11,
+      "headline": "Four soldiers martyred, 11 terrorists killed along Pak-Afghan border in Kurram: ISPR",
+      "summary": "AI summary: The military's media wing ISPR said four soldiers and 11 militants, including a commander carrying a Rs15 million bounty, were killed in a prolonged firefight along the Afghan border in Kurram; both outlets rely solely on the ISPR statement.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694305-four-soldiers-martyred-11-terrorists-killed-in-kurram-ispr"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452713/11-terrorists-killed-four-soldiers-martyred-in-kurram"
+        }
+      ],
+      "timestamp": "Dec 8, 6:28 PM",
+      "publishedAt": "2026-12-08T18:28:00+05:00",
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic effect reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A military operation report with no change to governance arrangements."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Deaths and an ongoing operation reflect continued insecurity in Kurram, despite the security-success framing."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited direct market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Both outlets attribute claims to ISPR without added partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Corroborated by two outlets, but both depend on the same single military statement."
+        }
+      },
+      "flaggedForReview": false
+    }
+  ]
+}
