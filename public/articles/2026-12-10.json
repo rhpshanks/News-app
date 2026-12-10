@@ -1,0 +1,377 @@
+{
+  "generatedAt": "2026-12-10T10:55:06+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Nipah virus death toll in southern India rises to 5, states step up surveillance",
+      "summary": "AI summary: A fifth person has died in a Nipah outbreak centred on two Telangana districts, reportedly traced to contaminated palm wine at a gathering, and neighbouring Indian states have raised surveillance though they report no cases yet. Hundreds of people are under home quarantine or hospital isolation, according to a state health bulletin.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050299/nipah-virus-death-toll-in-southern-india-rises-to-5-states-step-up-surveillance"
+        }
+      ],
+      "timestamp": "Dec 10, 10:39 AM",
+      "publishedAt": "2026-12-10T10:39:05+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A regional health outbreak in India with no stated trade or price effect on Pakistan."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No bearing on Pakistan's governance or institutions."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Deaths and mass quarantine in a neighbouring country signal a public health risk in the region."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little direct relevance to Pakistani investors or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Factual wire report relying on an official health bulletin, no slanted framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full Reuters-sourced article with specific official figures."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "US House votes to avert shutdown as Senate fails to advance its own package",
+      "summary": "AI summary: The US House passed a stopgap bill extending federal funding to March 19 ahead of a Friday deadline, while a broader Senate Republican package fell short of the 60 votes needed. Democrats are pressing for limits on Iran war funding, and a deal was described as close by one senator.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050294/us-house-votes-to-avert-shutdown-as-senate-fails-to-advance-its-own-package"
+        }
+      ],
+      "timestamp": "Dec 10, 10:11 AM",
+      "publishedAt": "2026-12-10T10:11:39+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Averting a US shutdown limits global disruption, but direct effect on Pakistan's economy is indirect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Concerns US domestic politics, not Pakistan's institutional stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life in Pakistan."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "US fiscal risk and Iran war funding debates can move global markets and energy prices."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Quotes both the Republican leader and a Democratic senator and reports each side's conditions."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full Reuters-sourced article with recorded vote tallies."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Returns on T-bills increase",
+      "summary": "AI summary: Cut-off yields at the State Bank's T-bill auction rose as high as 12.64%, above the 12% policy rate, which market observers read as signalling a possible rate hike at the December 14 policy meeting. The government raised about Rs998bn, mostly in short-dated paper, against a backdrop of roughly 10% inflation and an upgraded ADB inflation forecast.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050226/returns-on-t-bills-increase"
+        }
+      ],
+      "timestamp": "Dec 10, 7:45 AM",
+      "publishedAt": "2026-12-10T07:45:30+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Rising yields and an expected rate hike raise borrowing costs for government and business."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine monetary operation with no governance dimension."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Inflation running near 10%, above the SBP target, keeps pressure on household budgets."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Directly relevant to rate expectations, bond pricing and corporate financing."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Market reporting without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Auction figures are specific, but the rate-hike reading rests on unnamed observers."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "PM thanks Bilawal for appreciating govt's performance",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif phoned PPP chairman Bilawal Bhutto Zardari to thank him for praising the government's performance in his address to the joint sitting of Parliament. The brief report carries no further detail.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452911/pm-thanks-bilawal-for-appreciating-govts-performance"
+        }
+      ],
+      "timestamp": "Dec 10, 5:01 AM",
+      "publishedAt": "2026-12-10T05:01:44+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No economic measure or figure involved."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Signals cohesion between the PM and a key coalition partner."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on public wellbeing."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Courtesy call with no policy content for markets."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Relays only the PM's gratitude for praise of government performance, with no other perspective."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Very short report with no detail beyond the call itself."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Two Afghan drones neutralised",
+      "summary": "AI summary: Afghanistan claimed its airstrikes in Balochistan killed or wounded 24 Pakistani personnel in retaliation for Pakistani strikes after the Reko Diq mining project attack, a claim Pakistani authorities rejected as baseless; a Pakistani official said two drones that reached Nushki were neutralised. Kabul denies the attackers came from Afghan soil, while the Information Minister said Pakistan acts when it has evidence.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452914/two-afghan-drones-neutralised"
+        }
+      ],
+      "timestamp": "Dec 10, 5:01 AM",
+      "publishedAt": "2026-12-10T05:01:44+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Cross-border hostilities add security risk around a major foreign-backed mining investment."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Escalating Pakistan-Afghanistan military exchanges threaten regional and border stability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Strikes, casualties claims and grief of attack victims' families point to harm in Balochistan."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to risk assessment for Reko Diq and Balochistan investment."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Presents both Afghan claims and Pakistani rebuttal, attributed to each side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Competing casualty claims are unverified and come from opposing official sources."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Sanaullah says Sohail Afridi neither detained nor arrested, remains in touch with family",
+      "summary": "AI summary: PM's adviser Rana Sanaullah said KP Chief Minister Sohail Afridi is not detained or arrested and stays in contact with his family, a claim PTI's Ali Muhammad Khan disputed on the same programme. Afridi has been in what is described as preventive custody since October amid governor's rule in KP, which Parliament extended by two months on December 8.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694497-sanaullah-says-sohail-afridi-neither-detained-nor-arrested-remains-in-touch-with-family"
+        }
+      ],
+      "timestamp": "Dec 10, 1:51 AM",
+      "publishedAt": "2026-12-10T01:51:26+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic measure discussed."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "An elected provincial chief executive in custody under extended governor's rule reflects serious institutional strain."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Political dispute with limited direct market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Carries both the government adviser's account and the PTI leader's rebuttal."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single source; the core facts about Afridi's status remain contested."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Initial probe points to Afghanistan-based terrorists' involvement in Reko Diq attack, PM tells US diplomat",
+      "summary": "AI summary: Meeting US Under Secretary Allison Hooker in Islamabad, PM Shehbaz Sharif said preliminary investigations into the Reko Diq attack point to militants operating from Afghan territory, and sought deeper counterterrorism cooperation ahead of bilateral consultations. The government says the attack killed nine people including foreign nationals; trade, energy and IT cooperation were also discussed, and Hooker separately met the army chief, per ISPR.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694451-initial-probe-points-to-afghanistan-based-terrorists-involvement-in-reko-diq-attack-pm-tells-us-diplomat"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452921/bilateral-talks-set-for-today-pm-state-dept-official-discuss-counterterrorism"
+        }
+      ],
+      "timestamp": "Dec 9, 8:03 PM",
+      "publishedAt": "2026-12-09T20:03:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Talk of US trade and investment ties is offset by the attack on a flagship mining project."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Diplomatic engagement is stabilising, but attribution of the attack to Afghan-based groups raises tensions."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "The government reports nine people killed in the attack, a significant security toll."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Reko Diq security and US economic ties matter to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Both outlets relay official statements as attributed claims without editorial slant."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Corroborated by two outlets, but the attack attribution rests solely on government and ISPR statements."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Singer Naseebo Lal's husband, son arrested after two wounded in Lahore firing",
+      "summary": "AI summary: Lahore police arrested two suspects, reported to be singer Naseebo Lal's husband and son, after a shooting in Shahdara Town that wounded two people following an alleged harassment dispute. A case has been registered and police say the investigation is continuing.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694443-police-arrest-singer-naseebo-lals-husband-son-over-firing-incident-in-lahore"
+        }
+      ],
+      "timestamp": "Dec 9, 7:23 PM",
+      "publishedAt": "2026-12-09T19:23:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A local crime incident with no economic dimension."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No governance or institutional implications."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Street violence leaving one victim in critical condition affects public safety."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not relevant to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight police-sourced crime report without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Relies only on police and FIR details, with no response from the accused."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Naqvi urges political parties to agree on 'system reset', new provinces",
+      "summary": "AI summary: Interior Minister Mohsin Naqvi, at an Islamabad High Court Bar Association dialogue, urged parties to build consensus on new provinces or administrative units and argued Islamabad's taxpaying residents deserve an NFC Award share. Parliamentary Affairs Minister Tariq Fazal Chaudhry said the PM had agreed to make Islamabad an administrative unit and backed a referendum if the Constitution allows.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694429-naqvi-urges-political-parties-to-agree-on-system-reset-new-provinces"
+        },
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050250/interior-minister-naqvi-seeks-nfc-share-for-islamabad"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40452919/new-administrative-units-naqvi-urges-political-consensus"
+        }
+      ],
+      "timestamp": "Dec 9, 5:46 PM",
+      "publishedAt": "2026-12-09T17:46:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "An NFC share for Islamabad would shift fiscal transfers, but nothing is decided yet."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A proposal for structural reform that remains contested even within the ruling coalition."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Aims at better local services, but no change for citizens yet."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Long-term structural debate with little immediate market impact."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the minister's remarks as attributed statements; Geo notes differing coalition views."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Three outlets independently report matching details of the same event."
+        }
+      }
+    }
+  ]
+}
