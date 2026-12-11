@@ -1,0 +1,215 @@
+{
+  "generatedAt": "2026-12-11T11:10:00+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Pakistan, US express concerns over Afghanistan-based militants during first political talks in a decade",
+      "summary": "AI summary: Pakistani and US officials held their first in-person political consultations in about ten years in Islamabad, raising joint concern over militant groups based in Afghanistan and discussing trade, energy, minerals and technology ties, according to a Foreign Office statement.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/694657-pakistan-us-express-concerns-over-afghanistan-based-militants-during-first-political-talks-in-a-decade" }
+      ],
+      "timestamp": "Dec 11, 10:38 AM",
+      "publishedAt": "2026-12-11T10:38:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "positive", "reason": "Talks covered trade, investment, energy and critical minerals, signalling possible new economic links." },
+        "political": { "value": "positive", "reason": "Resumed high-level diplomatic channel with the US supports external stability." },
+        "social": { "value": "neutral", "reason": "Mentions student exchanges and counterterrorism, but no immediate effect on daily life." },
+        "market": { "value": "medium", "reason": "Signals on US trade and investment interest are relevant to investors, though no concrete deals were announced." },
+        "lean": { "value": "balanced", "reason": "Report relays an official statement without strongly partisan framing." },
+        "confidence": { "value": "medium", "reason": "Full article read, but it rests on a single Foreign Office statement with no US-side quotes." }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Eisenkot ousts Netanyahu as PM, promising 'new chapter' for Israel",
+      "summary": "AI summary: Israel's parliament narrowly approved a new coalition led by former army chief Gadi Eisenkot, replacing Benjamin Netanyahu, who vowed to fight to bring the government down; Eisenkot pledged an inquiry into the October 7 failures and a reset of Israel's international standing.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2050515/eisenkot-ousts-netanyahu-as-pm-promising-new-chapter-for-israel" }
+      ],
+      "timestamp": "Dec 11, 8:08 AM",
+      "publishedAt": "2026-12-11T08:08:25+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "No direct effect on Pakistan's jobs, prices or business activity." },
+        "political": { "value": "neutral", "reason": "Foreign government change with no direct bearing on Pakistan's institutional stability." },
+        "social": { "value": "neutral", "reason": "Little immediate effect on daily life in Pakistan." },
+        "market": { "value": "low", "reason": "Limited relevance to Pakistani investors beyond general regional sentiment." },
+        "lean": { "value": "balanced", "reason": "Wire report includes both Eisenkot's pledges and Netanyahu's opposition and heckling." },
+        "confidence": { "value": "high", "reason": "Full article read, wire-sourced, with vote figures and multiple named voices." }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Senate panel calls for uniform sales tax rates across provinces",
+      "summary": "AI summary: The Senate finance committee urged that sales tax rates and procedures be harmonised across provinces, set up a three-member subcommittee on FBR issues, and heard central bank and NCCIA briefings on payments linked to online betting.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2050493/senate-panel-calls-for-uniform-sales-tax-rates-across-provinces" }
+      ],
+      "timestamp": "Dec 11, 7:31 AM",
+      "publishedAt": "2026-12-11T07:31:29+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "positive", "reason": "Uniform sales tax rules could reduce compliance costs for businesses operating across provinces." },
+        "political": { "value": "neutral", "reason": "Routine parliamentary oversight with no institutional friction reported." },
+        "social": { "value": "neutral", "reason": "Betting-transaction scrutiny is noted, but no immediate change for the public." },
+        "market": { "value": "medium", "reason": "Tax harmonisation and FBR powers over bank accounts matter to businesses." },
+        "lean": { "value": "balanced", "reason": "Straight committee report; no partisan framing, though no business or provincial voices." },
+        "confidence": { "value": "high", "reason": "Full article read with named officials and specific outcomes." }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Pakistan close to tariff, trade agreement with US: Aurangzeb",
+      "summary": "AI summary: Finance Minister Muhammad Aurangzeb said Pakistan is nearing a tariff arrangement and broader trade deal with the US, without giving terms, and separately launched an SECP investor app as the stock market investor base grew to about 705,000 accounts.",
+      "sources": [
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2050494/pakistan-close-to-tariff-trade-agreement-with-us-aurangzeb" }
+      ],
+      "timestamp": "Dec 11, 7:19 AM",
+      "publishedAt": "2026-12-11T07:19:54+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "positive", "reason": "A US tariff deal and wider retail investor participation could support exports and capital markets." },
+        "political": { "value": "neutral", "reason": "Policy statement with no governance strain or institutional effect." },
+        "social": { "value": "neutral", "reason": "No immediate effect on daily life." },
+        "market": { "value": "high", "reason": "Trade terms with the US and stock market participation are directly relevant to investors." },
+        "lean": { "value": "pro-government", "reason": "Every voice is an official one; the minister's claim goes unchallenged and no deal terms or independent views are given." },
+        "confidence": { "value": "medium", "reason": "Full article read, but the central claim is a single official's unverified forecast." }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Pakistan reserves the right to self-defence against cross-border terrorism from Afghanistan, envoy tells UNSC",
+      "summary": "AI summary: Pakistan's UN envoy Syed Haider Shah told the Security Council that Pakistan reserves the right to self-defence against attacks launched from Afghanistan, citing more than 4,700 Pakistanis killed over three years, and urged the Taliban to take verifiable action against militant groups; no Taliban response was reported.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/694652-pakistan-urges-taliban-to-take-verifiable-action-against-militant-groups" },
+        { "name": "Dawn News", "url": "https://www.dawn.com/news/2050525/pakistan-reserves-the-right-to-self-defence-against-cross-border-terrorism-from-afghanistan-envoy-tells-unsc" }
+      ],
+      "timestamp": "Dec 11, 7:19 AM",
+      "publishedAt": "2026-12-11T07:19:10+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": { "value": "negative", "reason": "Persistent cross-border militancy and threatened escalation weigh on investment, including the Reko Diq project." },
+        "political": { "value": "negative", "reason": "Explicit self-defence warning signals rising Pakistan-Afghanistan tension and regional instability." },
+        "social": { "value": "negative", "reason": "Envoy's figures point to heavy, continuing loss of life from militant attacks." },
+        "market": { "value": "medium", "reason": "Security risk around mining and border regions affects investor sentiment." },
+        "lean": { "value": "balanced", "reason": "Both outlets attribute claims to the envoy rather than asserting them, though neither carries a Taliban rebuttal." },
+        "confidence": { "value": "high", "reason": "Two independent outlets report matching figures and statements from full articles." }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Foreign diplomats gathering: PM outlines efforts to strengthen HR protections",
+      "summary": "AI summary: On Human Rights Day, Prime Minister Shehbaz Sharif briefed foreign envoys in Islamabad on measures against violence toward women, child marriage laws passed in three provinces, and minority rights, according to a PMO statement; the EU ambassador welcomed the briefing.",
+      "sources": [
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40453092/foreign-diplomats-gathering-pm-outlines-efforts-to-strengthen-hr-protections" }
+      ],
+      "timestamp": "Dec 11, 5:21 AM",
+      "publishedAt": "2026-12-11T05:21:32+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "No direct economic measures announced." },
+        "political": { "value": "positive", "reason": "Diplomatic engagement on rights commitments supports international standing." },
+        "social": { "value": "positive", "reason": "Child marriage laws and a policy on violence against women aim to improve protection." },
+        "market": { "value": "low", "reason": "Little direct relevance to investors." },
+        "lean": { "value": "balanced", "reason": "Excerpt relays an official statement; too short to judge one-sided framing with confidence." },
+        "confidence": { "value": "medium", "reason": "Based on the RSS excerpt only; article page returned 403." }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Bilawal, Hamza discuss political situation",
+      "summary": "AI summary: PPP Chairman Bilawal Bhutto Zardari and PML-N's Hamza Shehbaz met in Lahore with senior colleagues to discuss the political situation, with both stressing inter-party coordination and the Charter of Democracy.",
+      "sources": [
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40453074/bilawal-hamza-discuss-political-situation" }
+      ],
+      "timestamp": "Dec 11, 5:21 AM",
+      "publishedAt": "2026-12-11T05:21:32+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "No economic decisions reported." },
+        "political": { "value": "positive", "reason": "Inter-party coordination talk suggests a cooperative political climate." },
+        "social": { "value": "neutral", "reason": "No direct effect on daily life." },
+        "market": { "value": "low", "reason": "Courtesy-level political meeting with limited market relevance." },
+        "lean": { "value": "balanced", "reason": "Short neutral account of a meeting; no evident framing for either side." },
+        "confidence": { "value": "medium", "reason": "Based on the RSS excerpt only; article page returned 403." }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Attack at Reko Diq: Aseefa offers condolences at Australian HC",
+      "summary": "AI summary: First Lady Aseefa Bhutto Zardari visited the Australian High Commission to offer condolences for Australian national Shane Hudson, killed in the Reko Diq attack; the High Commissioner said Australia stands with Pakistan and expects a transparent, impartial investigation.",
+      "sources": [
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40453075/attack-at-reko-diq-aseefa-offers-condolences-at-australian-hc" }
+      ],
+      "timestamp": "Dec 11, 5:21 AM",
+      "publishedAt": "2026-12-11T05:21:32+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "negative", "reason": "Foreign casualties at a flagship mining project may unsettle foreign investors." },
+        "political": { "value": "neutral", "reason": "Diplomatic courtesy visit; Australia's call for an impartial probe adds mild pressure but no strain." },
+        "social": { "value": "negative", "reason": "Follows a deadly attack, reflecting ongoing security harm." },
+        "market": { "value": "medium", "reason": "Security at Reko Diq is relevant to mining and foreign investment interest." },
+        "lean": { "value": "balanced", "reason": "Factual account of a condolence visit, including the envoy's call for an investigation." },
+        "confidence": { "value": "medium", "reason": "Based on the RSS excerpt only; article page returned 403." }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Lahore begins preparations for 2027 LG elections",
+      "summary": "AI summary: Lahore's deputy commissioner was sworn in as district returning officer and in turn swore in returning officers for the city's nine town corporations, ahead of Punjab local polls whose first phase the Election Commission has set for February 7, 2027, the first since 2015.",
+      "sources": [
+        { "name": "Business Recorder", "url": "https://www.brecorder.com/news/40453055/lahore-begins-preparations-for-2027-lg-elections" }
+      ],
+      "timestamp": "Dec 11, 5:21 AM",
+      "publishedAt": "2026-12-11T05:21:32+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "neutral", "reason": "Election logistics have no direct economic effect." },
+        "political": { "value": "positive", "reason": "Restoring local government after more than a decade strengthens governance structures." },
+        "social": { "value": "positive", "reason": "Elected local bodies could improve local service delivery." },
+        "market": { "value": "low", "reason": "Limited relevance to investors." },
+        "lean": { "value": "balanced", "reason": "Administrative report noting several parties mobilising candidates." },
+        "confidence": { "value": "medium", "reason": "Based on the RSS excerpt only; article page returned 403." }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "Pakistan says water scarcity major regional challenge",
+      "summary": "AI summary: Climate Change Minister Musadik Malik, speaking at the UN Water Conference in Abu Dhabi, said Pakistan seeks investment and UAE expertise in water management and green technology, and called for shared-river disputes to be settled through negotiation rather than unilateral steps.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/694651-pakistan-says-water-scarcity-major-regional-challenge" }
+      ],
+      "timestamp": "Dec 11, 4:48 AM",
+      "publishedAt": "2026-12-11T04:48:21+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": { "value": "positive", "reason": "Seeking water and green-tech investment could support agriculture, which faces irrigation shortfalls." },
+        "political": { "value": "neutral", "reason": "Diplomatic outreach with a measured call for negotiation on shared rivers." },
+        "social": { "value": "negative", "reason": "Cited irrigation shortfalls and water losses point to real pressure on farmers and supply." },
+        "market": { "value": "medium", "reason": "Water infrastructure financing and agriculture outlook matter to related sectors." },
+        "lean": { "value": "balanced", "reason": "Minister's views attributed to him, with supporting figures from separate sources." },
+        "confidence": { "value": "medium", "reason": "Full article read, but mainly one official's account; no Indian response included." }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Pakistan charges India with weaponising water, backing militant groups at UN conference",
+      "summary": "AI summary: In a right of reply at the UN Water Conference, a Pakistani diplomat rejected India's suspension of the Indus Waters Treaty as unlawful under its terms, and a Foreign Office official accused India of backing militant groups; India's position is described but not quoted.",
+      "sources": [
+        { "name": "Geo News", "url": "https://www.geo.tv/latest/694612-pakistan-charges-india-with-weaponising-water-backing-militant-groups-at-un-conference" }
+      ],
+      "timestamp": "Dec 10, 10:06 PM",
+      "publishedAt": "2026-12-10T22:06:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": { "value": "negative", "reason": "Treaty uncertainty threatens water security for agriculture-dependent livelihoods." },
+        "political": { "value": "negative", "reason": "Sharpening India-Pakistan dispute over water and militancy raises regional tension." },
+        "social": { "value": "negative", "reason": "Water insecurity and militancy claims bear on safety and daily life for millions." },
+        "market": { "value": "medium", "reason": "Water supply risk affects agriculture and related sectors." },
+        "lean": { "value": "balanced", "reason": "One-sided national framing against India, but not favouring a domestic government or opposition." },
+        "confidence": { "value": "medium", "reason": "Full article read, but allegations rest on Pakistani officials with no Indian reply." }
+      }
+    }
+  ]
+}
