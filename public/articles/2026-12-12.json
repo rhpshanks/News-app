@@ -1,0 +1,377 @@
+{
+  "generatedAt": "2026-12-12T15:58:00+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "KP announces winter vacation for educational institutions",
+      "summary": "AI summary: Khyber Pakhtunkhwa's education department has notified winter breaks for public and private schools, with plain districts closing for the first half of January and hilly northern districts closing from mid-December until the end of February.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694815-kp-announces-winter-vacation-for-educational-institutions"
+        }
+      ],
+      "timestamp": "Dec 12, 3:28 PM",
+      "publishedAt": "2026-12-12T15:28:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A routine seasonal closure with no meaningful effect on jobs or prices."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Standard administrative notification, no bearing on governance stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Expected seasonal schedule; gives families advance notice but changes little day to day."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to investors or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Plain factual report drawn from an official notification."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; straightforward notification with specific dates."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Khawaja Asif expressed his 'weakness', says Murad on minister's claim of PPP blackmailing govt",
+      "summary": "AI summary: Sindh Chief Minister Murad Ali Shah rebuffed Defence Minister Khawaja Asif's claim that the PPP had pressured the PML-N into breaking National Assembly quorum to block an MQM-P notice, while also launching Sindh's week-long polio drive and asking the MQM-P not to let its Karachi rallies disrupt it.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050753/khawaja-asif-expressed-his-weakness-says-murad-on-ministers-claim-of-ppp-blackmailing-govt"
+        }
+      ],
+      "timestamp": "Dec 12, 2:45 PM",
+      "publishedAt": "2026-12-12T14:45:10+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Political exchange with no direct effect on prices, jobs or business activity."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Public friction between PPP and PML-N figures over parliamentary tactics, plus PPP-MQM-P tensions, points to strain within the governing arrangement."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Mostly political rhetoric; the polio campaign detail is positive but incidental to the story."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited direct relevance to markets beyond general coalition-stability sentiment."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Piece leans on Murad's rebuttal without a response from Asif, but both are from parties tied to the governing setup, so it does not clearly favour government or opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, single source, and Asif's claims are reported secondhand."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Pakistan plans to expand national shipping fleet to save $3-4bn annually: PM Shehbaz",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif told a maritime security workshop in Lahore that the government is building up the Pakistan National Shipping Corporation so more trade moves under the national flag, which he said could save $3-4 billion a year, and pointed to port upgrades and disruption in Hormuz and the Red Sea.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453292/pakistan-plans-to-expand-national-shipping-fleet-to-save-3-4bn-annually-pm-shehbaz"
+        }
+      ],
+      "timestamp": "Dec 12, 2:31 PM",
+      "publishedAt": "2026-12-12T14:31:24+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "A larger national fleet could cut freight payments abroad, though the $3-4bn saving is the PM's own estimate."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Policy statement of intent, no direct change to governance stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Little immediate effect on daily life."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Directly relevant to shipping, trade, logistics and the external account."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the PM's remarks as a stated plan without obvious editorializing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; savings figure is an unverified official claim."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "'No more agent mafia': Overseas Nadra, passport desks to shift routine services online from Jan 1",
+      "summary": "AI summary: Interior Minister Mohsin Naqvi says that from January 1, 2027, NADRA and passport offices abroad will stop routine work and move ID card, passport and visa services onto the PakID platform, keeping counters only for emergencies and two designated categories, citing agents, unofficial fees and long appointment waits.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694799-overseas-pakistanis-to-get-passport-visa-services-online-at-one-click-from-jan-1"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453291/nadra-passport-services-for-overseas-pakistanis-to-move-online-from-jan-1"
+        },
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050758/no-more-agent-mafia-overseas-nadra-passport-desks-to-shift-routine-services-online-from-jan-1"
+        }
+      ],
+      "timestamp": "Dec 12, 12:29 PM",
+      "publishedAt": "2026-12-12T12:29:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "May trim informal fees for overseas citizens, but the economic effect is small."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "An administrative reform aimed at reducing middlemen and delays, if delivered, supports institutional credibility."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Could save overseas Pakistanis time and cost, though users without good digital access may be affected by counter closures."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Minor relevance to markets or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "All three outlets relay the minister's announcement with little independent comment, but report it as an announcement rather than endorsing it."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Three outlets report matching core details; implementation claims remain the minister's own."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
+      "summary": "AI summary: Unidentified gunmen killed a police constable guarding a polio vaccination team in Bajaur on the first day of the year's final nationwide polio drive, also wounding a child passerby; the vaccinators were unhurt, no group has claimed the attack, and the KP governor condemned it.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694800-policeman-guarding-polio-vaccination-team-martyred-in-kps-bajaur"
+        },
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur"
+        }
+      ],
+      "timestamp": "Dec 12, 11:54 AM",
+      "publishedAt": "2026-12-12T11:54:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Localized security incident with no direct economic effect."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Another attack on state security personnel during a national health campaign signals continuing instability in KP's tribal districts."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "A death and a child injury, plus risk to polio coverage in a province carrying most of this year's cases."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little direct relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Both reports attribute facts to police and the governor, with neutral framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Corroborated by two outlets with matching core facts; full articles read."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Instability in Hormuz, Red Sea grave threat to global energy security, Pakistan warns UN",
+      "summary": "AI summary: Pakistan's UN envoy Syed Haider Shah told a Security Council maritime security meeting that unrest along the Strait of Hormuz and Red Sea routes seriously endangers global energy supplies, and called for preventive diplomacy to stop conflicts spreading to sea lanes.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694794-instability-in-hormuz-red-sea-grave-threat-to-global-energy-security-pakistan-warns-un"
+        }
+      ],
+      "timestamp": "Dec 12, 10:59 AM",
+      "publishedAt": "2026-12-12T10:59:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Highlights shipping-route risks that can raise fuel and freight costs for an import-dependent economy."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Diplomatic statement; no change to domestic governance stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct immediate effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to energy and shipping-exposed investors as a risk signal, though it adds no new data."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports Pakistan's stated position at the UN; one-sided by nature but not framed around domestic government versus opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, single source; regional background in the piece is unattributed."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Gunman bearing a swastika kills 1 at US mosque in Wisconsin, is then shot dead",
+      "summary": "AI summary: A gunman wearing a swastika opened fire outside a Milwaukee mosque during Friday prayers, killing a volunteer security guard and wounding another person before an observer shot him dead; local police described it as a targeted attack on Muslims, and CAIR pointed to a rise in threats against US mosques.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050743/gunman-bearing-a-swastika-kills-1-at-us-mosque-in-wisconsin-is-then-shot-dead"
+        }
+      ],
+      "timestamp": "Dec 12, 10:20 AM",
+      "publishedAt": "2026-12-12T10:20:34+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Foreign incident with no direct effect on Pakistan's economy."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No bearing on Pakistan's institutional stability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "A fatal hate-motivated attack on worshippers, with reported anti-mosque incidents rising, harms community safety."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not relevant to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "No Pakistani government/opposition angle; commentary drawn mostly from police and advocacy groups."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, single outlet carrying wire reporting; motive classification is still the police's preliminary description."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Balochistan youth: FD establishes Implementation Cell for recruitment process",
+      "summary": "AI summary: The Finance Division has created a cell headed by a joint secretary to help private-sector hiring of young people from Balochistan, with a three-month deadline to complete its work.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453240/balochistan-youth-fd-establishes-implementation-cell-for-recruitment-process"
+        }
+      ],
+      "timestamp": "Dec 12, 4:44 AM",
+      "publishedAt": "2026-12-12T04:44:32+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Aimed at creating jobs for Balochistan youth, though scale is not stated."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "An administrative step toward inclusion of an underserved province may modestly support stability."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Potential employment access for young people in Balochistan."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Small relevance to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight report of an office order."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; outcomes and numbers not given."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Pakistan, Britain agree to strengthen counterterrorism cooperation",
+      "summary": "AI summary: In a joint statement after their first bilateral political dialogue in Islamabad, Pakistan and the UK pledged closer counterterrorism cooperation, with the UK condemning the Reko Diq attack and both sides agreeing to hold the dialogue annually and expand work on trade, fintech and climate.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453237/pakistan-britain-agree-to-strengthen-counterterrorism-cooperation"
+        }
+      ],
+      "timestamp": "Dec 12, 4:44 AM",
+      "publishedAt": "2026-12-12T04:44:32+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Trade and fintech commitments with a major partner are mildly supportive for business."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "A new annual dialogue mechanism and security cooperation support diplomatic and institutional stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct immediate effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Of interest to investors tracking UK ties and the Reko Diq project's security."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports a joint official statement without editorial slant."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only."
+        }
+      }
+    }
+  ]
+}
