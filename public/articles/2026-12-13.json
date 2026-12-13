@@ -1,0 +1,445 @@
+{
+  "generatedAt": "2026-12-13T09:11:44+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "65 children died of measles, 22 of diphtheria in Sindh this year",
+      "summary": "AI summary: Official immunisation programme data show 104 children in Sindh died of measles, diphtheria or tetanus between January and November, while hospital records suggest Karachi alone saw at least 89 such deaths, pointing to undercounting. EPI officials blame vaccine hesitancy and deny any shortage, a view an IHHN paediatrician disputes along with the lab-only confirmation rule.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050859/65-children-died-of-measles-22-of-diphtheria-in-sindh-this-year"
+        }
+      ],
+      "timestamp": "Dec 13, 8:58 AM",
+      "publishedAt": "2026-12-13T08:58:18+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Public health figures with little direct effect on jobs or prices."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Raises questions about health surveillance but not about governance stability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Preventable child deaths and likely underreporting point to real gaps in immunisation coverage."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to investors or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports official EPI data and explanations alongside a doctor's rebuttal."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; detailed official and hospital figures with named sources."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Flour gets costlier amid govt claims of ample supplies",
+      "summary": "AI summary: A federal steering committee led by Ishaq Dar says wheat stocks are sufficient, yet official statistics put a 20kg flour bag at about Rs3,315, roughly 50pc higher than a year ago. Millers warn of a 1m-tonne shortfall and blame delayed imports, while FAO also projects imports and irrigation water for the 2027 crop is estimated 30pc short.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050881/flour-gets-costlier-amid-govt-claims-of-ample-supplies"
+        }
+      ],
+      "timestamp": "Dec 13, 8:55 AM",
+      "publishedAt": "2026-12-13T08:55:38+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Steep, still-rising flour prices squeeze household budgets and food businesses."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Policy criticism from millers, but no direct threat to institutional stability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "A staple food costing half again as much as last year hits daily life, especially for low-income households."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Wheat supply, imports and food inflation matter to commodity traders, millers and macro outlooks."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Carries both the government's supply claims and the millers' critique, though millers get more space."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; PBS price data and named sources on both sides."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Dollar shortage persists despite higher inflows",
+      "summary": "AI summary: Despite remittances rising 14.3pc to $18.5bn in five months, market sources say interbank dollars have been scarce for over a month, with importers paying roughly Rs1-3 above quoted rates. The rupee looks officially stable near Rs276, but analysts call the effective premium artificial as the trade deficit widens 22pc; SBP reserves stand above $21.5bn.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050878/dollar-shortage-persists-despite-higher-inflows"
+        }
+      ],
+      "timestamp": "Dec 13, 7:41 AM",
+      "publishedAt": "2026-12-13T07:41:50+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Hidden premiums on dollars raise import costs and signal strain from a widening trade deficit."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A monetary and market issue, not a governance one."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Effects on daily life are indirect, through import costs over time."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Directly relevant to importers, banks, currency markets and investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Includes the official stability view and critics' concerns side by side."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; official data plus several named market participants."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "PTI's KP lawmakers form panel for talks",
+      "summary": "AI summary: PTI's Khyber Pakhtunkhwa parliamentary party has named Barrister Gohar, Allama Noorul Haq Qadri and Ali Amin Gandapur to negotiate an end to governor's rule, relief for lawmakers and workers, and medical care for Imran Khan and Bushra Bibi. Party sources describe a difficult period with key provincial leaders in custody, and the central party says the panel is the KP group's own initiative.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2050914/ptis-kp-lawmakers-form-panel-for-talks"
+        }
+      ],
+      "timestamp": "Dec 13, 7:21 AM",
+      "publishedAt": "2026-12-13T07:21:41+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct bearing on jobs, prices or business activity."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Reported governor's rule, detained provincial leaders and an internally divided party point to ongoing political instability in KP, even if talks are proposed."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Mainly affects political actors rather than public daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited immediate relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports PTI's internal views, including critical ones; the government side is absent but the framing does not take a side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but much of it rests on unnamed party sources and has no government response."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "SC says death sentence should be awarded in cases where no mitigating factors exist",
+      "summary": "AI summary: A three-member Supreme Court bench held that the death penalty should be reserved for the rarest cases with no mitigating circumstances, commuting a petitioner's death sentence to life imprisonment because he was around 17 or 18 at the time of the 2020 offence. The ruling builds on earlier judgments treating youth as a mitigating factor.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453369/sc-says-death-sentence-should-be-awarded-in-cases-where-no-mitigating-factors-exist"
+        }
+      ],
+      "timestamp": "Dec 13, 5:26 AM",
+      "publishedAt": "2026-12-13T05:26:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A sentencing judgment with no economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine exercise of judicial authority consistent with precedent."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Reinforces safeguards around capital punishment, particularly for young offenders."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight report of a court judgment."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Overseas Pakistanis to get passports, CNICs thru Pak ID: Naqvi",
+      "summary": "AI summary: Interior Minister Mohsin Naqvi says passport, CNIC and visa services for Pakistanis abroad will move to the Pak ID online platform from January 2027, with NADRA and passport offices abroad limited to designated categories and emergencies. He framed the shift as a fix for agent exploitation, extra fees and long appointment waits.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453364/overseas-pakistanis-to-get-passports-cnics-thru-pak-id-naqvi"
+        }
+      ],
+      "timestamp": "Dec 13, 5:21 AM",
+      "publishedAt": "2026-12-13T05:21:09+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Administrative change with marginal economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A service-delivery reform, not a governance stability issue."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Could cut fees and waits for many, but ending routine in-person services may disadvantage those less comfortable online."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relays the minister's announcement factually; no opposing voices, but none are central to a policy notice."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "President advocates for effective implementation of polio drive",
+      "summary": "AI summary: President Asif Ali Zardari urged parents to ensure every child under five is vaccinated during the year's final nationwide polio campaign running December 12 to 18, which he said mobilises over 400,000 workers to reach more than 45 million children in 167 districts. He called for provincial coordination, stronger routine immunisation and support for field and security staff.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453363/president-advocates-for-effective-implementation-of-polio-drive"
+        }
+      ],
+      "timestamp": "Dec 13, 4:57 AM",
+      "publishedAt": "2026-12-13T04:57:58+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Public health appeal with no direct economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine official messaging around a scheduled campaign."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "A large vaccination drive supports child health and polio eradication efforts."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports a public-health appeal without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Country's first electric tram set for CBD Route 47",
+      "summary": "AI summary: CBD Route 47 in Lahore has been chosen for Pakistan's first tyre-based autonomous electric tram, with CBD Punjab redesigning speed tables on the route to fit the project's specifications for the Punjab Mass Transit Authority. Officials linked the project to the provincial government's sustainable urban development agenda.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453361/countrys-first-electric-tram-set-for-cbd-route-47"
+        }
+      ],
+      "timestamp": "Dec 13, 4:57 AM",
+      "publishedAt": "2026-12-13T04:57:58+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "New transit infrastructure can support construction activity and urban commerce."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Provincial development project with no stability implications."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Cleaner public transport could improve commuting in Lahore if delivered."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Of interest to infrastructure, transport and real-estate stakeholders."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Factual project update attributed to officials."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "IoBM awards degrees to 1,464 graduates at 29th convocation",
+      "summary": "AI summary: Karachi's Institute of Business Management held its 29th convocation, conferring degrees on 1,464 graduates across undergraduate and postgraduate programmes, with 20 gold medals awarded. Meezan Bank's chief executive, the guest of honour, urged graduates to use their skills in service of society and the economy.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694855-iobm-awards-degrees-to-1464-graduates-at-29th-convocation"
+        }
+      ],
+      "timestamp": "Dec 12, 9:12 PM",
+      "publishedAt": "2026-12-12T21:12:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A single convocation has negligible economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No bearing on governance."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Marks educational achievement for over a thousand graduates and their families."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straightforward event coverage."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; simple event report with specific figures."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "Maritime security linked to economic development, sovereignty: PM Shehbaz",
+      "summary": "AI summary: Addressing a maritime security workshop at the Navy War College in Lahore, PM Shehbaz Sharif said that secure sea lanes underpin trade, energy and sovereignty, citing disruptions around Hormuz and the Red Sea. He presented Karachi, Port Qasim and Gwadar as regional gateways and said expanding the national shipping corporation could save three to four billion dollars, a figure not independently verified.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694849-maritime-security-linked-to-economic-development-sovereignty-pm-shehbaz"
+        }
+      ],
+      "timestamp": "Dec 12, 7:06 PM",
+      "publishedAt": "2026-12-12T19:06:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Statements of intent rather than concrete measures with immediate economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine leadership address with no stability implications."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Little direct effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Port, shipping and corridor plans are of some interest to trade and logistics businesses."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "State-agency copy relaying the PM's claims, including the savings estimate, without any independent analysis or other voices."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it rests entirely on the PM's own claims."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Sindh CM Murad hits back at Khawaja Asif over PPP 'blackmail' remarks",
+      "summary": "AI summary: Sindh Chief Minister Murad Ali Shah said Defence Minister Khawaja Asif showed weakness by accusing the PPP of blackmailing the government over parliamentary bills, and asked the PML-N to say whether that is party policy. The PPP's secretary general added that the government cannot keep its majority without PPP support; the report carries no response from Asif or the PML-N.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694837-cm-murad-says-asif-exposed-weakness-by-speaking-about-blackmail"
+        }
+      ],
+      "timestamp": "Dec 12, 5:54 PM",
+      "publishedAt": "2026-12-12T17:54:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Political sparring with no direct economic effect."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Open friction between the ruling party and a key ally over its parliamentary majority signals coalition strain."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Little direct effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Coalition stability matters to investors watching policy continuity."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Gives only the PPP side, but this is a dispute between coalition partners rather than government versus opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but one side of the dispute is missing."
+        }
+      }
+    }
+  ]
+}
