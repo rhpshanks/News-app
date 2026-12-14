@@ -1,0 +1,485 @@
+{
+  "generatedAt": "2026-12-14T12:45:00+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Two dead, one injured in Karachi's Korangi godown fire",
+      "summary": "AI summary: A warehouse blaze in Karachi's Korangi area left two people dead and a 25-year-old man hospitalised, according to Rescue 1122; police said the fire was put out by late morning, and no cause has been given yet.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051152/two-dead-one-injured-in-karachis-korangi-godown-fire"
+        }
+      ],
+      "timestamp": "Dec 14, 12:31 PM",
+      "publishedAt": "2026-12-14T12:31:50+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A single warehouse fire has limited wider effect on jobs or prices."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A local emergency with no governance dimension reported."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Two deaths add to a run of deadly fires in Karachi, raising safety concerns."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little direct relevance to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight incident report based on Rescue 1122 and police."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Specific details confirmed by rescue officials and the local SHO."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "5.4-magnitude earthquake in northwestern China kills 61, injures 121",
+      "summary": "AI summary: An earthquake in China's Gansu and Ningxia regions killed at least 61 people and injured 121, per Chinese state media, with rescuers working in freezing conditions; the USGS and China's own monitor gave differing magnitudes, and President Zardari sent condolences.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051146/54-magnitude-earthquake-in-northwestern-china-kills-61-injures-121"
+        }
+      ],
+      "timestamp": "Dec 14, 12:17 PM",
+      "publishedAt": "2026-12-14T12:17:49+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A regional disaster abroad with no clear effect on Pakistan's economy."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No bearing on Pakistan's institutional stability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Heavy loss of life and injuries in a neighbouring ally's territory."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited market relevance for Pakistani investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Wire report relaying official figures without slant."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Casualty figures rely on Chinese state media and magnitude estimates conflict."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "WhatsApp, Instagram, other Meta products hit by global outage",
+      "summary": "AI summary: Users in Pakistan and abroad reported problems with WhatsApp, Instagram, Facebook and other Meta services on Monday morning, per Downdetector, while Meta told the BBC it was working to restore service without giving a cause.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051151/whatsapp-instagram-other-meta-products-hit-by-global-outage"
+        }
+      ],
+      "timestamp": "Dec 14, 11:59 AM",
+      "publishedAt": "2026-12-14T11:59:09+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Many Pakistani small businesses rely on WhatsApp and Meta ad tools, so disruption hits sales and communication."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A private tech outage with no governance angle."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Disrupts daily communication for millions of users."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to firms dependent on Meta's business platforms and ads."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports user data and Meta's response without slant."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Corroborated by Downdetector data, Meta's status page and a Meta spokesperson."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Naqvi meets President Zardari amid friction between ruling allies",
+      "summary": "AI summary: Interior Minister Mohsin Naqvi reportedly met President Zardari in Karachi as tensions grow between the PPP and PML-N over proposals for new provinces, with the PPP accusing federal ministers of avoiding the cabinet and an unnamed source saying Zardari is weighing the party's place in the coalition.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051116/naqvi-meets-president-zardari-amid-friction-between-ruling-allies"
+        }
+      ],
+      "timestamp": "Dec 14, 7:38 AM",
+      "publishedAt": "2026-12-14T07:38:12+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No immediate economic measure involved, though coalition uncertainty could weigh on sentiment."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Open friction between the main ruling partners and talk of the PPP leaving the coalition signal instability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life yet."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Coalition stability matters to investors watching policy continuity."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Leans on PPP statements and anonymous sourcing, but does not clearly favour government or opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The meeting itself was not officially confirmed and key claims rest on unnamed sources."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Forces eliminate six terrorists in KP",
+      "summary": "AI summary: Security forces said they killed six militants, including a commander, in two operations in North Waziristan and Kohat, according to the official account carried in the report; the item also references an earlier Kurram clash in which ISPR reported four soldiers martyred.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453468/forces-eliminate-six-terrorists-in-kp"
+        }
+      ],
+      "timestamp": "Dec 14, 5:55 AM",
+      "publishedAt": "2026-12-14T05:55:16+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic effect reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine security operations without a reported governance shift."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Repeated armed clashes point to continuing insecurity for residents of KP."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited direct market relevance, though persistent militancy weighs on investment climate."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relays the official security account; no counter-account is available to assess framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only and claims come from official sources without independent verification."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "PM to chair security meeting in Peshawar today",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif was due in Peshawar to chair an Apex Committee session on Khyber Pakhtunkhwa's security, with federal ministers and senior military officials expected to attend and receive a law-and-order briefing.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453470/pm-to-chair-security-meeting-in-peshawar-today"
+        }
+      ],
+      "timestamp": "Dec 14, 5:52 AM",
+      "publishedAt": "2026-12-14T05:52:27+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A planning meeting with no announced economic measures."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine high-level coordination on security."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Outcome for residents depends on decisions not yet reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little immediate market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A short scheduling notice without evaluative framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "19th Urdu international conference concludes",
+      "summary": "AI summary: The Arts Council of Pakistan's four-day International Urdu Conference in Karachi ended with 11 resolutions, covering global peace, cultural exchange between provinces, second-language teaching in schools and easier book publishing and imports.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453485/19th-urdu-international-conference-concludes"
+        }
+      ],
+      "timestamp": "Dec 14, 5:13 AM",
+      "publishedAt": "2026-12-14T05:13:31+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Book import and publishing concessions are only proposals."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A cultural event with non-binding resolutions."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Promotes literature, education and cultural exchange."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Minimal relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Descriptive event coverage."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Military engineers battle to protect Sudan’s Bentiu city",
+      "summary": "AI summary: Pakistani army engineers with the UN mission in South Sudan are shoring up dykes and an airstrip in Bentiu against floods threatening more than 150,000 displaced people, a UN report said, with heavy rains forecast through February.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453494/military-engineers-battle-to-protect-sudans-bentiu-city"
+        }
+      ],
+      "timestamp": "Dec 14, 5:13 AM",
+      "publishedAt": "2026-12-14T05:13:31+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No effect on Pakistan's economy."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Peacekeeping work abroad with no domestic governance angle."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Protects a large displaced population and reflects well on Pakistani peacekeepers."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not relevant to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Draws on a UN report and quotes officers without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Pakistan, Muslim nations decry Israeli strikes on Gaza, demand immediate halt to aggression",
+      "summary": "AI summary: Pakistan and seven other Muslim-majority states issued a joint statement condemning repeated Israeli ceasefire violations in Gaza, urging an end to strikes and unhindered aid access, and restating support for a two-state solution.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694966-pakistan-seven-muslim-countries-condemn-israeli-strikes-on-gaza-demand-end-to-attacks"
+        }
+      ],
+      "timestamp": "Dec 14, 12:30 AM",
+      "publishedAt": "2026-12-14T00:30:18+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A diplomatic statement with no economic measures."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Consistent with Pakistan's established foreign policy line."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life in Pakistan."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Minimal market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports a foreign policy statement; not framed along domestic party lines."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Based on the text of an official joint statement."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "HEC introduces online portal for degree attestation services",
+      "summary": "AI summary: The Higher Education Commission has started virtual sessions on Microsoft Teams, held weekday mornings, so applicants can get degree attestation guidance without visiting its offices, alongside its existing e-services portal.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694950-hec-introduces-online-portal-for-degree-attestation-services"
+        }
+      ],
+      "timestamp": "Dec 13, 6:31 PM",
+      "publishedAt": "2026-12-13T18:31:02+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Small administrative change with no measurable economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine service improvement."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Saves students and graduates time and travel."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Not market relevant."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "An institutional announcement without political framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Concrete service details from HEC itself."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "PML-N, PPP reaffirm coalition ties despite trading barbs",
+      "summary": "AI summary: After a public spat sparked by Defence Minister Khawaja Asif's remarks and a sharp reply from Sindh CM Murad Ali Shah, both the PML-N and PPP said they remain committed to their alliance, though the PPP told federal ministers to respect coalition partners.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694937-pml-n-ppp-reaffirm-coalition-ties-despite-trading-barbs"
+        }
+      ],
+      "timestamp": "Dec 13, 5:38 PM",
+      "publishedAt": "2026-12-13T17:38:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No economic decisions involved."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Public reassurance offsets, but does not erase, visible tension between allies."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Of modest interest to investors tracking coalition stability."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Gives on-record positions from both coalition parties."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Statements are on record from named officials of both parties."
+        }
+      }
+    },
+    {
+      "id": 12,
+      "headline": "Richard Montgomery replaces Jane Marriott as UK envoy to Pakistan",
+      "summary": "AI summary: The UK has named Dr Richard Montgomery, currently its envoy to Nigeria and a former DFID head in Pakistan, as British High Commissioner in Islamabad from January 2027, succeeding Jane Marriott, the first woman in the role.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/694917-richard-montgomery-replaces-jane-marriott-as-uk-envoy-to-pakistan"
+        }
+      ],
+      "timestamp": "Dec 13, 2:40 PM",
+      "publishedAt": "2026-12-13T14:40:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A routine diplomatic rotation."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No effect on domestic institutions."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little direct market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight report of an FCDO announcement."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Based on an official UK government statement."
+        }
+      }
+    }
+  ]
+}
