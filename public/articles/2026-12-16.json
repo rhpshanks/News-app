@@ -1,0 +1,449 @@
+{
+  "generatedAt": "2026-12-16T11:05:50+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Govt plans major reforms in civil servants' evaluation, promotion system",
+      "summary": "AI summary: Citing unnamed sources, Geo reports that a cabinet-endorsed amendment to the Civil Servants Act would bring an FBR-style performance rating for federal officers, tie Grade-22 promotions to selection board advice, allow early retirement for repeatedly superseded officers, and keep the retirement age at 60. The bill is said to be headed to parliament next.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695277-govt-plans-major-reforms-in-civil-servants-evaluation-promotion-system"
+        }
+      ],
+      "timestamp": "Dec 16, 11:01 AM",
+      "publishedAt": "2026-12-16T11:01:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Administrative reform with no direct near-term effect on prices, jobs or business."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A proposed governance change still awaiting parliament; impact on stability unclear until enacted."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Affects federal officers' careers rather than daily life of the wider public."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little direct relevance to investors or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Descriptive account of a plan; no partisan framing, though no critics are quoted."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet relying on unnamed sources; details not officially confirmed."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "India coal mine blast death toll rises to 18, worst possible in two decades",
+      "summary": "AI summary: A methane-linked explosion at a coal mine in West Bengal's Raniganj coalfield has killed at least 18 people, officials say, with dozens of miners trapped and toxic gas hampering rescue. Two people from the private operator have been arrested and outside expert teams are joining the effort.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051617/india-coal-mine-blast-death-toll-rises-to-18-worst-possible-in-two-decades"
+        }
+      ],
+      "timestamp": "Dec 16, 10:38 AM",
+      "publishedAt": "2026-12-16T10:38:18+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Foreign industrial accident with negligible direct effect on Pakistan's economy."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No bearing on Pakistan's governance or institutions."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Major loss of life and worker-safety failure, with more casualties feared."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Minimal relevance to Pakistani investors or businesses."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Wire-agency reporting attributing figures to officials and the mine owner."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on Reuters/AFP, but casualty and trapped-miner figures vary between sources and are still changing."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Pakistan renews resolve against terrorism on 12th anniversary of deadly APS attack",
+      "summary": "AI summary: On the 12th anniversary of the 2014 Army Public School attack in Peshawar, which killed 147 people including 132 children, President Zardari and PM Shehbaz Sharif issued messages honouring the victims. The president urged full implementation of the National Action Plan and the PM called national unity central to defeating terrorism.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695269-pakistan-renews-resolve-against-terrorism-on-12th-anniversary-of-deadly-aps-attack"
+        }
+      ],
+      "timestamp": "Dec 16, 10:02 AM",
+      "publishedAt": "2026-12-16T10:02:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Commemorative statements with no economic measures."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine official commemoration; no change to governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Remembrance of a past tragedy; no new effect on public safety or daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No relevance to market decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relays official anniversary messages without partisan framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Well-documented historical event and on-record official statements."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "BCCI mulls imposing life bans on players withdrawing from IPL",
+      "summary": "AI summary: India's cricket board is weighing lifetime IPL bans, and a bar on later coaching or commentary roles, for players who quit the league at short notice to join rival T20 competitions, after several overseas players chose the PSL. No decision has been taken and the proposals are to be refined in the coming weeks.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051608/bcci-mulls-imposing-life-bans-on-players-withdrawing-from-ipl"
+        }
+      ],
+      "timestamp": "Dec 16, 9:46 AM",
+      "publishedAt": "2026-12-16T09:46:39+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Sports governance proposal with marginal economic effect in Pakistan."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No bearing on Pakistan's institutional stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Of interest to cricket fans but no effect on wellbeing or safety."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited relevance beyond the cricket-league business."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports a proposal attributed to anonymous board and franchise sources; not political."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Relies on anonymous sources and describes proposals that are not yet decided."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Nearly 15m in 71 districts of Pakistan food insecure: UN agencies",
+      "summary": "AI summary: An IPC analysis backed by WFP and FAO finds about 14.7 million people in 71 rural districts facing crisis-level food insecurity or worse this quarter, around 1.6 million of them in emergency, with Balochistan hardest hit proportionally. High prices, local insecurity, border closures and weak rainfall are cited as drivers, with numbers projected to ease to about 12.6 million in the first half of 2027.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051574/nearly-15m-in-71-districts-of-pakistan-food-insecure-un-agencies"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695273-nearly-15m-face-acute-food-insecurity-in-pakistan-amid-localised-conflicts-border-closures-report"
+        }
+      ],
+      "timestamp": "Dec 16, 8:00 AM",
+      "publishedAt": "2026-12-16T08:00:23+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Points to high food prices and weak household purchasing power across many districts."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A humanitarian assessment rather than a governance event."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Millions face hunger and malnutrition risk, worst in Balochistan, KP and Sindh."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to food, agriculture and aid-related business planning."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Both outlets relay the IPC findings factually without partisan framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Two independent outlets report matching figures from the same UN-backed analysis."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Bilawal set to raise issue with PM",
+      "summary": "AI summary: PPP chairman Bilawal Bhutto-Zardari told journalists he would travel to Islamabad to question PM Shehbaz Sharif over the new-provinces proposal, saying neither his party nor the president had been consulted before it reached implementation. He also dismissed the idea that the government could run without PPP support.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051587/bilawal-set-to-raise-issue-with-pm"
+        }
+      ],
+      "timestamp": "Dec 16, 7:52 AM",
+      "publishedAt": "2026-12-16T07:52:05+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No immediate economic measure, though he voiced general concern about the economy."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Signals open friction between the PM and a key partner over a major constitutional proposal."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life at this stage."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Coalition strain can weigh on investor sentiment about policy continuity."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports Bilawal's remarks and notes unconfirmed claims as unconfirmed; government side not quoted but framing is neutral."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet based on informal remarks, with no government response yet."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "First Pakistan Army drone competition held",
+      "summary": "AI summary: The army held its first drone competition from 1 to 15 December to test unmanned and counter-drone capabilities, including swarm operations and loitering munitions, with local manufacturers taking part. Army chief Field Marshal Asim Munir presented awards at the closing ceremony.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453853/first-pakistan-army-drone-competition-held"
+        }
+      ],
+      "timestamp": "Dec 16, 5:09 AM",
+      "publishedAt": "2026-12-16T05:09:08+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Some interest for local drone makers but no broad economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine military event with no governance implications."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on public wellbeing or safety."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Niche relevance to defence-technology suppliers only."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Descriptive account of an official event."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Worked from the RSS excerpt only; the article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "‘Army’s assistance has been sought for development projects in KP’",
+      "summary": "AI summary: Law Minister Azam Nazeer Tarar told the National Assembly that army help had been requested for development work in Khyber Pakhtunkhwa because of the security situation there. He was responding to points raised by opposition and other members, also touching on the constitutional court, parliamentary oversight and media workers' rights.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453774/armys-assistance-has-been-sought-for-development-projects-in-kp"
+        }
+      ],
+      "timestamp": "Dec 16, 5:09 AM",
+      "publishedAt": "2026-12-16T05:09:08+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Concerns delivery of existing projects rather than new spending or policy."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Parliamentary exchange; reliance on the army for civil work is notable but not a new rupture."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Reflects ongoing insecurity in KP, but reports no new event affecting residents."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little direct relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Excerpt reports the minister's replies alongside the members who raised the issues."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Worked from the RSS excerpt only; the article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Talented AJ&K youth: PM announces distribution of 25,000 chromebooks",
+      "summary": "AI summary: PM Shehbaz Sharif announced 25,000 Chromebooks for students in Azad Jammu and Kashmir as part of a youth programme aiming for 500,000 devices nationwide over two years. The package also covers scholarships, a research fund, school buses, Daanish Schools and mobile hospitals.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453799/talented-ajampk-youth-pm-announces-distribution-of-25000-chromebooks"
+        }
+      ],
+      "timestamp": "Dec 16, 5:09 AM",
+      "publishedAt": "2026-12-16T05:09:08+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Modest public spending with limited broader economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine government announcement."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Expands education and health access for students and residents in AJ&K."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Minor relevance to device suppliers only."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight relay of an official announcement via APP, without editorialising."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Worked from the RSS excerpt only; the article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "New provinces: petition filed in FCC",
+      "summary": "AI summary: A Rawalpindi resident has asked the Federal Constitutional Court to have the Council of Common Interests set up a neutral technocratic commission on creating new provinces, and a similar petition from Khanewal followed. The petitioners say the court should not redraw boundaries itself and also raise local government and NFC resource-sharing issues.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453771/new-provinces-petition-filed-in-fcc"
+        }
+      ],
+      "timestamp": "Dec 16, 5:09 AM",
+      "publishedAt": "2026-12-16T05:09:07+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No immediate economic effect, though NFC resource sharing is raised."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine legal step in an ongoing constitutional debate."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life at this stage."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited near-term relevance to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Descriptive report of a court filing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Worked from the RSS excerpt only; the article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Leaders condemn Pasni massacre, pledge to eliminate terrorism and its foreign sponsors",
+      "summary": "AI summary: ISPR said militants fired on civilians on the Coastal Highway near Pasni, Gwadar, killing 10 civilians and a soldier, and that security forces killed six attackers. The president, PM, interior minister and Balochistan CM condemned the attack, with officials blaming foreign-backed networks; these claims have not been independently verified.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695253-leaders-condemn-pasni-massacre-pledge-to-eliminate-terrorism-and-its-foreign-sponsors"
+        }
+      ],
+      "timestamp": "Dec 16, 2:06 AM",
+      "publishedAt": "2026-12-16T02:06:01+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Damage to a bank and vehicles is local; no wider economic effect reported yet."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Deadly attack on a key coastal route points to continuing instability in Balochistan."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Civilians and a soldier killed and others injured, worsening safety for travellers and residents."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Security on the Gwadar coastal corridor matters to investors and logistics."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relays official statements with attribution; no partisan framing between parties."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Casualty figures and blame rest on ISPR and officials, with no independent verification."
+        }
+      }
+    }
+  ]
+}
