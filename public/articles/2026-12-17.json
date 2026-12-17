@@ -1,0 +1,485 @@
+{
+  "generatedAt": "2026-12-17T11:05:00+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "US House rejects defense policy bill, raising concern it may fail for the first time",
+      "summary": "AI summary: The US House of Representatives voted 216 to 205 against the roughly $1.15 trillion defence authorisation bill, largely over Democratic objections to added Iran war spending, putting at risk a law Congress has passed every year since 1961.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051843/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time"
+        }
+      ],
+      "timestamp": "Dec 17, 10:22 AM",
+      "publishedAt": "2026-12-17T10:22:23+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "US budget dispute with no direct effect on Pakistani jobs or prices."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Concerns US legislative politics, not Pakistan's governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life in Pakistan."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "US defence spending and Iran war funding are watched by global markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Wire report quoting lawmakers from both US parties."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single wire-service report via one outlet, full article read."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Federal Constitutional Court suspends schedule for Punjab local govt elections",
+      "summary": "AI summary: Acting on a petition challenging the Punjab Local Government Act, a two-member Federal Constitutional Court bench froze the ECP's timetable for Punjab local body polls, which had been set to begin on February 7, 2027, and adjourned the case indefinitely with notices to the federal and provincial law officers.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695393-federal-constitutional-court-suspends-schedule-for-punjab-local-govt-elections"
+        }
+      ],
+      "timestamp": "Dec 17, 10:17 AM",
+      "publishedAt": "2026-12-17T10:17:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Little immediate effect on jobs, prices or business activity."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Further delays Punjab local elections, last held in 2015, leaving local governance in limbo."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Prolongs the absence of elected local bodies that deliver municipal services."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited relevance to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Neutral, factual reporting without one-sided framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet, full article read; court order details are specific."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "PPP conveyed it stance on new provinces but 'given no assurance', says PM's aide",
+      "summary": "AI summary: PM's political adviser Rana Sanaullah said the PPP shared its position on creating new provinces during the Bilawal-Shehbaz meeting but made no commitment, adding a referendum on the issue is unlikely to reach parliament soon; sources say both parties agreed to halt public sniping and consult before legislating.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695386-ppp-conveyed-it-stance-on-new-provinces-but-given-no-assurance-says-pms-aide"
+        }
+      ],
+      "timestamp": "Dec 17, 9:36 AM",
+      "publishedAt": "2026-12-17T09:36:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No immediate economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Coalition partners remain divided on provinces but agreed to keep consulting."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Political debate with limited near-term market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Quotes both a government adviser and a PPP senator; consensus agreement attributed to sources."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Partly relies on unnamed sources and a secondary report."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "IMF says no talks with govt on new provinces",
+      "summary": "AI summary: After concluding its fourth EFF review, the IMF's Pakistan mission chief said no plan for new provinces has been shared with the Fund, while noting tax-to-GDP rose to 12.6pc in two years and calling projected 3.5pc FY2027 growth too low; reserves rose to about $23bn after a roughly $1.2bn inflow.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051814/imf-says-no-talks-with-govt-on-new-provinces"
+        }
+      ],
+      "timestamp": "Dec 17, 7:42 AM",
+      "publishedAt": "2026-12-17T07:42:48+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Improved revenue and reserves offset by IMF's view that growth is too low."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Programme review proceeding; provinces issue not under IMF discussion."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life."
+        },
+        "market": {
+          "value": "high",
+          "reason": "IMF programme progress, reserves and growth outlook are central to market sentiment."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports IMF statements directly with supporting data and an independent think tank estimate."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "On-record IMF briefing with specific figures, full article read."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "R4+E4 moot to renew push for US-Iran peace process revival",
+      "summary": "AI summary: Deputy PM and Foreign Minister Ishaq Dar left for Berlin to join a meeting of Pakistan, Saudi Arabia, Turkiye and Egypt, followed by a joint session with France, Germany, Italy and the UK, aimed at reviving stalled US-Iran diplomacy and discussing Gaza, Yemen-Saudi tensions and maritime security.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051811/r4e4-moot-to-renew-push-for-us-iran-peace-process-revival"
+        }
+      ],
+      "timestamp": "Dec 17, 7:31 AM",
+      "publishedAt": "2026-12-17T07:31:12+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Diplomatic effort with no immediate economic effect."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Raises Pakistan's diplomatic role in regional de-escalation."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Progress on US-Iran tensions matters for regional energy and markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Based on Foreign Office statement and an unnamed diplomat, no contested claims."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet; outcome of talks not yet known."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Car loans rise to Rs417bn",
+      "summary": "AI summary: SBP data show outstanding auto financing edged up to Rs417.26bn in November, a 24th straight monthly rise, even as vehicle sales fell 10pc year on year to 13,973 units, with analysts blaming buyers holding off for the delayed Auto Policy 2026-31.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2051817/car-loans-rise-to-rs417bn"
+        }
+      ],
+      "timestamp": "Dec 17, 6:56 AM",
+      "publishedAt": "2026-12-17T06:56:53+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Sharp drop in car sales as policy uncertainty delays purchases."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Reflects policy delay but no governance disruption."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Limited effect on general wellbeing."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Directly relevant to auto makers, banks and investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Central bank data with an analyst and a banker quoted."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Based on official SBP data, full article read."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "SC upholds IHC order in WWF contribution case",
+      "summary": "AI summary: A three-member Supreme Court bench dismissed five appeals by the former Pak-Saudi Fertilizers (now part of Fauji Fertiliser), ruling it was a private company liable to contribute to the Workers Welfare Fund, and upholding the Islamabad High Court's judgment.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453996/sc-upholds-ihc-order-in-wwf-contribution-case"
+        }
+      ],
+      "timestamp": "Dec 17, 5:21 AM",
+      "publishedAt": "2026-12-17T05:21:08+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Adds a liability for one firm while supporting worker welfare funding."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine appellate ruling."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Upholds contributions to a fund that supports workers."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to investors in the fertiliser sector."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Neutral, factual reporting without one-sided framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based only on the RSS description excerpt; article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "10 civilians, soldier martyred in Pasni",
+      "summary": "AI summary: The army said militants killed 10 civilians and a soldier in Balochistan's Pasni on Tuesday, an attack claimed by the separatist Baloch Liberation Front, which earlier this month also targeted Barrick's Reko Diq copper-gold project.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453997/10-civilians-soldier-martyred-in-pasni"
+        }
+      ],
+      "timestamp": "Dec 17, 5:21 AM",
+      "publishedAt": "2026-12-17T05:21:08+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Continued attacks threaten flagship mining investment in Balochistan."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Ongoing militancy in Balochistan undermines state stability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Civilian deaths and insecurity harm public safety."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Security risk to Reko Diq and foreign investment is market relevant."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Casualty figures attributed to the army; claim attributed to the BLF."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based only on the RSS description excerpt; article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Alhamra celebrates Quaid's birthday with Kathak performances",
+      "summary": "AI summary: Lahore Arts Council Alhamra marked Quaid-e-Azam's birth anniversary with a classical Kathak evening and music jam session featuring young performers and their mentor.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453987/alhamra-celebrates-quaids-birthday-with-kathak-performances"
+        }
+      ],
+      "timestamp": "Dec 17, 5:21 AM",
+      "publishedAt": "2026-12-17T05:21:08+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No governance relevance."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Cultural event supporting young artists and public enjoyment."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Neutral, factual reporting without one-sided framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based only on the RSS description excerpt; article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "12th anniversary of APS attack: Anti-terrorism fight claims 90,000 lives, causes huge economic losses: FO",
+      "summary": "AI summary: Marking 12 years since the 2014 Army Public School attack in Peshawar, the Foreign Office said terrorism has cost Pakistan over 90,000 lives and more than $150bn, and urged stronger international action against terrorist sanctuaries, financing and cross-border support.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453979/12th-anniversary-of-aps-attack-anti-terrorism-fight-claims-90000-lives-causes-huge-economic-losses-fo"
+        }
+      ],
+      "timestamp": "Dec 17, 5:21 AM",
+      "publishedAt": "2026-12-17T05:21:08+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Statement on past losses; no new economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Commemorative statement, no change in governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Remembrance statement; no new event affecting daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports an official statement; figures attributed to the Foreign Office."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based only on the RSS description excerpt; article page returned 403."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Lawmakers, legal experts discuss gender-responsive constitutional reforms",
+      "summary": "AI summary: A National Assembly committee on gender mainstreaming, with AGHS Legal Aid Cell and EU co-funding, held a roundtable in Islamabad reviewing the constitution's gendered wording, with a background paper estimating about 102 of 305 articles need rewording; organisers plan draft amendments and parliamentary pathways.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695338-lawmakers-legal-experts-discuss-gender-responsive-constitutional-reforms"
+        }
+      ],
+      "timestamp": "Dec 16, 9:41 PM",
+      "publishedAt": "2026-12-16T21:41:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Consultative discussion, no legislation yet."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Work toward gender-inclusive constitutional language supports women's rights."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Event report; no contested claims, though no dissenting views quoted."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet, full article read."
+        }
+      }
+    },
+    {
+      "id": 12,
+      "headline": "PM Shehbaz, Bilawal discuss 'national, political affairs' amid row over new provinces",
+      "summary": "AI summary: PPP chairman Bilawal Bhutto-Zardari met PM Shehbaz Sharif in Islamabad, where, according to sources, he raised his party's reservations about creating new provinces and both sides agreed to continue consultations and decide by consensus; the official statement only mentioned national and political affairs.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695327-pm-shehbaz-bilawal-discuss-national-political-affairs-amid-row-over-new-provinces"
+        }
+      ],
+      "timestamp": "Dec 16, 8:10 PM",
+      "publishedAt": "2026-12-16T20:10:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No immediate economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Coalition partners keeping dialogue open despite disagreement."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited near-term market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Separates official statement from sourced claims; no one-sided framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Key details rest on unnamed sources."
+        }
+      }
+    }
+  ]
+}
