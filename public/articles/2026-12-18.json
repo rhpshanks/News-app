@@ -1,0 +1,449 @@
+{
+  "generatedAt": "2026-12-18T10:55:00+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Rules for support to terror victims notified, IHC told",
+      "summary": "AI summary: The interior ministry informed the Islamabad High Court that a cabinet-approved compensation framework for people killed or hurt in terror attacks was notified on Dec 14, and the court ordered payouts processed once Islamabad's administration verifies victim data, with compliance reports due Dec 23.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052046/rules-for-support-to-terror-victims-notified-ihc-told"
+        }
+      ],
+      "timestamp": "Dec 18, 7:47 AM",
+      "publishedAt": "2026-12-18T07:47:48+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Compensation payouts are small in fiscal terms with no wider business effect."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Shows the court pushing the executive to deliver on a stated policy commitment."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Creates a formal route to support for terror victims and their families."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance for markets or investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Built on official compliance reports and court orders, with no partisan framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; facts are procedural and drawn from court records."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "DPM Dar, Ed Miliband discuss next UN chief selection",
+      "summary": "AI summary: According to the Foreign Office, Deputy PM Ishaq Dar and UK Foreign Secretary Ed Miliband spoke by phone about choosing the next UN secretary general, agreeing only to keep consulting, as the Security Council has now failed 11 times to settle on a candidate before Guterres's term ends on Dec 31.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052050/dpm-dar-ed-miliband-discuss-next-un-chief-selection"
+        }
+      ],
+      "timestamp": "Dec 18, 7:40 AM",
+      "publishedAt": "2026-12-18T07:40:21+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Diplomatic call with no direct economic measures."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine diplomatic engagement with no domestic governance effect."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life in Pakistan."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Minimal relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports an official readout without partisan framing on domestic politics."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single-source account relying on the Foreign Office statement, with no UK-side comment."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "PTI seeks proof of life for 'missing' KP leaders",
+      "summary": "AI summary: PTI leaders including Barrister Gohar Ali Khan and Asad Qaiser demanded at a parliament news conference that authorities disclose the whereabouts and condition of detained party figures, among them KP chief minister Sohail Afridi, saying nine MPAs and six MNAs are held; the report carries no government or police response.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052064/pti-seeks-proof-of-life-for-missing-kp-leaders"
+        }
+      ],
+      "timestamp": "Dec 18, 7:26 AM",
+      "publishedAt": "2026-12-18T07:26:02+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Party's claims about flour prices and loadshedding in KP are unverified and the story is not about economic policy."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Reported detention of a sitting chief minister and lawmakers signals serious institutional strain."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Uncertainty over detained public representatives and claimed hardships in KP weigh on public wellbeing."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Political instability in a province can affect investor sentiment."
+        },
+        "lean": {
+          "value": "pro-opposition",
+          "reason": "Coverage presents only PTI's claims with no government, police or governor response."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but claims are single-sided and not independently verified."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Pakistan, China agree to deepen maritime cooperation",
+      "summary": "AI summary: At the sixth round of their maritime dialogue in Islamabad, Pakistan and China agreed to expand cooperation in the Indian Ocean covering ports, maritime security, energy, technology, fisheries and disaster reduction, according to the Foreign Office.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052063/pakistan-china-agree-to-deepen-maritime-cooperation"
+        }
+      ],
+      "timestamp": "Dec 18, 7:18 AM",
+      "publishedAt": "2026-12-18T07:18:03+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Port, energy and fisheries cooperation could support investment and maritime trade."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine bilateral dialogue with no domestic governance effect."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to CPEC, Gwadar and maritime-linked business."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Based on the Foreign Office statement without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single-source account of an official statement; no concrete projects announced."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Defence capabilities: CDF emphasises indigenous production, inter-services synergy",
+      "summary": "AI summary: ISPR said Field Marshal Asim Munir visited Karachi with Sindh CM Murad Ali Shah to mark the start of work on the first 100 units at the Malir Industrial Park, and at Karachi Shipyard stressed local defence production and coordination between the services.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454186/defence-capabilities-cdf-emphasises-indigenous-production-inter-services-synergy"
+        }
+      ],
+      "timestamp": "Dec 18, 5:19 AM",
+      "publishedAt": "2026-12-18T05:19:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Construction of new industrial units in Karachi points to added business activity and jobs."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Ceremonial visit with no change to governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on public wellbeing."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Industrial park progress is relevant to manufacturers and investors in Sindh."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports ISPR's statement without partisan framing on government versus opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only (article page returned 403), sourced to ISPR."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "CPEC funding breakdown revealed before National Assembly",
+      "summary": "AI summary: The Planning Ministry told the National Assembly that Chinese investment under CPEC since 2013 totals about USD25.6 billion, including USD5.88 billion in interest-free loans, USD18.33 billion in energy and Gwadar investment it says is not public debt, and USD470 million in grants.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454164/cpec-funding-breakdown-revealed-before-national-assembly"
+        }
+      ],
+      "timestamp": "Dec 18, 5:19 AM",
+      "publishedAt": "2026-12-18T05:19:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Disclosure of past funding rather than a new economic measure."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Parliamentary disclosure of CPEC financing adds transparency."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Debt composition and CPEC financing matter to investors and analysts."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports ministry figures without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only (article page returned 403); figures are the ministry's own."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "FCC suspends ECP schedule for LG polls in 21 districts of Punjab",
+      "summary": "AI summary: The Federal Constitutional Court suspended the Election Commission's schedule for local government elections in 21 Punjab districts, set for Feb 7, 2027, while it hears a voter's challenge to the Punjab Local Government Act, 2025; the petitioner noted local polls have been overdue since end-2021.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454171/fcc-suspends-ecp-schedule-for-lg-polls-in-21-districts-of-punjab"
+        }
+      ],
+      "timestamp": "Dec 18, 5:19 AM",
+      "publishedAt": "2026-12-18T05:19:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic effect."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Further delay to long-overdue local elections prolongs the gap in local governance."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Absence of elected local bodies affects municipal services and representation."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports court proceedings and the petitioner's arguments without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only (article page returned 403)."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Heavy rain, snowfall forecast in parts of KP and Punjab",
+      "summary": "AI summary: The Met Office expects a western disturbance to bring rain, thunderstorms and mountain snow to parts of Punjab and KP from Dec 19 to 22, warning of possible landslides and avalanches, and PDMA Punjab has put rescue services on alert and advised farmers to plan ahead.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695526-heavy-rain-snowfall-forecast-in-parts-of-kp-and-punjab"
+        }
+      ],
+      "timestamp": "Dec 18, 1:47 AM",
+      "publishedAt": "2026-12-18T01:47:32+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Rain may help winter crops but could disrupt travel briefly; net effect unclear."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine weather advisory."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Landslide and avalanche risk and colder conditions threaten safety in hilly areas."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Weather advisory based on official agencies."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Full article read; based on PMD and PDMA statements."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "PPP, PML-N agree to resolve key national issues, PM Shehbaz says after meeting Bilawal",
+      "summary": "AI summary: Speaking at the launch of online passport renewal services in Islamabad, PM Shehbaz Sharif said PML-N and PPP had agreed after his meeting with Bilawal Bhutto-Zardari to settle national issues through consultation, though no breakthrough was reported on the dispute over creating new provinces.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695474-ppp-pml-n-agree-to-resolve-key-national-issues-pm-shehbaz-says-after-meeting-bilawal"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454172/new-administrative-units-pml-n-ppp-have-agreed-to-resolve-all-issues-through-consultation-pm"
+        }
+      ],
+      "timestamp": "Dec 17, 8:08 PM",
+      "publishedAt": "2026-12-17T20:08:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Online passport renewals are a service improvement with little wider economic effect."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Coalition partners signalling continued consultation supports governance stability."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Online passport renewal with home delivery eases a common public service."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Coalition stability is watched by investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Business Recorder notes unresolved friction and Geo also cites the Senate opposition leader."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Corroborated by two independent outlets with matching details."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "UNGA adopts Pakistan-led resolution reaffirming right to self-determination of peoples under occupation",
+      "summary": "AI summary: The UN General Assembly adopted by consensus a Pakistan-sponsored resolution, co-sponsored by 62 countries, reaffirming the right to self-determination for peoples under foreign occupation; the report links it to Kashmir and Palestine and carries no other state's response.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695465-unga-adopts-pakistan-led-resolution-reaffirming-right-to-self-determination-of-peoples-under-occupation"
+        }
+      ],
+      "timestamp": "Dec 17, 7:19 PM",
+      "publishedAt": "2026-12-17T19:19:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Diplomatic resolution with no economic measures."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Annual resolution Pakistan has tabled since 1981; no domestic governance change."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Minimal market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Framing is national rather than favouring government or opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single source based on an APP report, with no opposing voices and a date inconsistency."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Pakistan extends airspace ban on Indian aircraft by another month",
+      "summary": "AI summary: A Pakistan Airports Authority Notam extends the ban on Indian-registered and Indian-operated aircraft to Jan 23, 2027, continuing restrictions in place since April 2025 amid tensions with India; the report includes no Indian response.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695447-pakistan-extends-airspace-ban-on-indian-aircraft-by-another-month"
+        }
+      ],
+      "timestamp": "Dec 17, 5:15 PM",
+      "publishedAt": "2026-12-17T17:15:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Continuation of an existing restriction with no new economic measure."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Extends an existing policy with no change to governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No new effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to aviation operators and regional trade sentiment."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "One-sided on India-Pakistan matters but not framed around government versus opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Notam-based fact is clear, but background claims are uncontested single-source assertions."
+        }
+      }
+    }
+  ]
+}
