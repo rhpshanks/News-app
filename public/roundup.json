@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-11T23:13:58+05:00",
-  "periodStart": "2026-12-04",
-  "periodEnd": "2026-12-11",
-  "periodLabel": "Dec 4 to Dec 11, 2026",
-  "totalArticles": 76,
+  "generatedAt": "2026-12-19T23:31:56+05:00",
+  "periodStart": "2026-12-11",
+  "periodEnd": "2026-12-18",
+  "periodLabel": "Dec 11 to Dec 18, 2026",
+  "totalArticles": 77,
   "stats": {
     "economic": {
-      "positive": 12,
-      "neutral": 43,
-      "negative": 21
+      "positive": 10,
+      "neutral": 57,
+      "negative": 10
     },
     "political": {
-      "positive": 18,
-      "neutral": 44,
-      "negative": 14
+      "positive": 11,
+      "neutral": 53,
+      "negative": 13
     },
     "social": {
-      "positive": 14,
-      "neutral": 36,
-      "negative": 26
+      "positive": 17,
+      "neutral": 40,
+      "negative": 20
     }
   },
   "summary": [
-    "This roundup covers the seven most recent daily crawls, which span Dec 4 to Dec 11; there is no separate entry for Dec 6, and the Dec 7 crawl (18 articles, the week's largest) carries several Dec 6 stories. Across 76 articles, social coverage was the most negative of the three categories: 26 social readings (34%) were negative against 14 (18%) positive. Economic coverage leaned negative too, at 21 negative (28%) to 12 positive (16%). Political coverage was, on these counts, the least negative, with 14 negative (18%) and 18 positive (24%), and a large neutral share (58%) driven by procedural parliamentary and election reporting.",
-    "The week's dominant storyline began on Dec 5 with the militant attack on the Barrick-operated Reko Diq copper and gold camp in Chagai, and almost everything heavy that followed traces back to it. Interior Minister Mohsin Naqvi said India's RAW was behind the attack, citing intercepted communications that were not made public; Afghanistan said it carried out strikes in Balochistan in retaliation for Pakistani strikes after the attack, a claim Pakistani authorities rejected as baseless; and by Dec 11 Pakistan's UN envoy was telling the Security Council that Pakistan reserves the right to self-defence against attacks launched from Afghanistan. A UN monitoring team report, also in the window, estimated 6,000 to 7,000 TTP fighters and said attacks on Pakistan were at their highest since May 2022. That chain explains the shape of the numbers: from Dec 8 to Dec 10, social coverage logged 15 negative readings and only 2 positive, and economic coverage logged zero positive readings across those three days, since security stories were scored as a risk to investment in a flagship mining project and to border trade.",
-    "The second thread was domestic and constitutional. The federal cabinet approved, and a joint sitting of parliament then adopted, a two-month extension of governor's rule in Khyber Pakhtunkhwa to February 11, 2027. The government side cited a constitutional breakdown and militancy figures; PTI protested the move as unconstitutional, and Senate Opposition Leader Raja Nasir Abbas criticised the PPP for backing it. A related dispute over whether KP Chief Minister Sohail Afridi is in custody (Rana Sanaullah said he is neither detained nor arrested, PTI's Ali Muhammad Khan disputed this) remained unresolved in the coverage. Miqyas takes no position on either. The modest political negativity overall reflects that these stories sat alongside many routine procedural items scored neutral, not that the week was politically calm.",
-    "On lean, 72 of 76 articles were rated balanced and 4 pro-government, with none rated pro-opposition. That held even on the most charged stories, largely because outlets attributed claims to named officials, though several flagged items carried only one side (the Indian, Afghan Taliban or PPP responses were missing in a number of them), which the indicators note. Confidence readings were mostly medium (51 of 76), with 24 high and a single low, on Dec 8. The medium readings clustered on the security stories, where casualty figures, the RAW allegation and the Afghan strike claims came from officials on opposing sides and could not be checked against independent evidence. Dec 11 closed the window with a partial rebound in positive economic and political readings, but the security storyline itself showed no sign of easing."
+    "This roundup covers the seven most recent recorded days, Dec 11 to Dec 18, 2026. Dec 15 has no entry in Miqyas's history, so the window spans eight calendar days with one day missing rather than a clean week. Across those seven days Miqyas analysed 77 articles. Social readings were the most negative of the three categories: 20 negative (26.0%) against 17 positive (22.1%). Political readings ran 13 negative (16.9%) to 11 positive (14.3%), while economic readings split evenly at 10 positive and 10 negative (13.0% each), with 74.0% neutral, the highest neutral share of the three.",
+    "The social skew traces largely to violence. On Dec 12 gunmen killed a police constable guarding a polio vaccination team in Bajaur, Khyber Pakhtunkhwa, and wounded a child, on the opening day of the year's last nationwide polio drive. On Dec 16 the army's media wing, ISPR, said militants had killed 10 civilians and a soldier on the Coastal Highway near Pasni in Gwadar; a later report attributed a claim of responsibility to the separatist Baloch Liberation Front, which the same report linked to an earlier attack this month on the Reko Diq mining project. On Dec 11 Pakistan's UN envoy told the Security Council that Pakistan reserves the right to self-defence against attacks launched from Afghanistan, citing his government's figure of more than 4,700 Pakistanis killed in three years. The envoy and Pasni stories also drew negative economic readings, tied to risk to mining investment in Balochistan; none of the week's flagged stories concerned an economic policy decision, which helps explain why the economic category stayed so heavily neutral.",
+    "The dominant political storyline was strain inside the governing coalition. It began with Defence Minister Khawaja Asif's reported claim that the PPP had pressured the PML-N over parliamentary business, which Sindh Chief Minister Murad Ali Shah dismissed as a show of 'weakness'. By Dec 14 the dispute had widened to proposals for new provinces, with Interior Minister Mohsin Naqvi reportedly meeting President Zardari in Karachi, and on Dec 16 PPP chairman Bilawal Bhutto-Zardari said that neither his party nor the president had been consulted on that proposal. A second thread concerned PTI in Khyber Pakhtunkhwa: the party named a negotiating panel on Dec 13, and on Dec 18 its leaders demanded proof of life for detained party figures, including chief minister Sohail Afridi, by PTI's account. Separately, the Federal Constitutional Court suspended the Election Commission's schedule for Punjab local government elections that had been due to begin on Feb 7, 2027.",
+    "Despite the charged political coverage, Miqyas's lean reading stayed balanced on 74 of 77 articles, with two marked pro-government and one pro-opposition. The pro-opposition reading was the Dec 18 PTI story, which carried only the party's claims with no response from the government, police or governor. Several coalition stories were balanced only in a narrow sense: each gave one party's side, but because the dispute was between coalition partners rather than government against opposition, Miqyas did not score them as leaning either way. AI confidence was never rated low this week (23 high, 54 medium), but every coalition and PTI story among the flagged set was rated medium, mostly because each rested on one source, unnamed sources, or one side of a dispute. By contrast, the Bajaur attack and the envoy's Security Council remarks, each reported by two independent sources with matching facts, were rated high. Two flagged stories, Business Recorder's reports on Pasni and on the Punjab polls, were assessed from RSS excerpts alone because the article pages returned errors, and readers should weigh them accordingly."
   ],
   "notableStories": [
     {
-      "headline": "Five martyred in attack on Reko Diq project, three terrorists killed in clearance operation",
-      "context": "The militant attack on Pakistan's flagship foreign-backed copper and gold project set off the week's main chain of events, from blame directed at India to cross-border exchanges with Afghanistan.",
+      "headline": "Pakistan reserves the right to self-defence against cross-border terrorism from Afghanistan, envoy tells UNSC",
+      "context": "Pakistan's UN envoy used the Security Council to warn of possible self-defence against militants based in Afghanistan, a sign of rising tension between the two neighbours.",
       "sourceName": "Geo News",
-      "sourceUrl": "https://www.geo.tv/latest/693927-security-personnel-martyred-three-terrorists-killed-in-attack-on-reko-diq-project"
+      "sourceUrl": "https://www.geo.tv/latest/694652-pakistan-urges-taliban-to-take-verifiable-action-against-militant-groups"
     },
     {
-      "headline": "Two Afghan drones neutralised",
-      "context": "Afghanistan said its strikes in Balochistan were retaliation for Pakistani strikes after the Reko Diq attack, Pakistan rejected its casualty claims as baseless, marking an escalation from accusation to military exchange.",
-      "sourceName": "Business Recorder",
-      "sourceUrl": "https://www.brecorder.com/news/40452914/two-afghan-drones-neutralised"
+      "headline": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
+      "context": "The attack hit the opening day of the year's last nationwide polio drive, in the province that carries most of this year's cases.",
+      "sourceName": "Geo News",
+      "sourceUrl": "https://www.geo.tv/latest/694800-policeman-guarding-polio-vaccination-team-martyred-in-kps-bajaur"
     },
     {
-      "headline": "Hibatullah ‘unable or unwilling’ to confront TTP",
-      "context": "A UN Security Council monitoring team report put the TTP at 6,000 to 7,000 fighters and said attacks on Pakistan were at their highest since May 2022, giving outside context to the week's security tensions.",
+      "headline": "Leaders condemn Pasni massacre, pledge to eliminate terrorism and its foreign sponsors",
+      "context": "ISPR reported 10 civilians and a soldier killed on the Gwadar coastal highway, the deadliest attack among this week's flagged stories, with officials blaming foreign-backed networks.",
+      "sourceName": "Geo News",
+      "sourceUrl": "https://www.geo.tv/latest/695253-leaders-condemn-pasni-massacre-pledge-to-eliminate-terrorism-and-its-foreign-sponsors"
+    },
+    {
+      "headline": "Naqvi meets President Zardari amid friction between ruling allies",
+      "context": "The reported meeting came as the PPP and PML-N clashed over proposals for new provinces, the centre of the week's coalition dispute.",
       "sourceName": "Dawn News",
-      "sourceUrl": "https://www.dawn.com/news/2050019/hibatullah-unable-or-unwilling-to-confront-ttp"
+      "sourceUrl": "https://www.dawn.com/news/2051116/naqvi-meets-president-zardari-amid-friction-between-ruling-allies"
     },
     {
-      "headline": "Parliament extends KP Governor’s rule",
-      "context": "A joint sitting of parliament extended governor's rule in Khyber Pakhtunkhwa to February 11, 2027 with PPP support, while PTI protested that the move is unconstitutional.",
-      "sourceName": "Business Recorder",
-      "sourceUrl": "https://www.brecorder.com/news/40452723/parliament-extends-kp-governors-rule"
-    },
-    {
-      "headline": "Pakistan charges India with weaponising water, backing militant groups at UN conference",
-      "context": "At the UN Water Conference a Pakistani diplomat called India's suspension of the Indus Waters Treaty unlawful, a dispute with direct stakes for agriculture-dependent livelihoods; India's position is described but not quoted in the report.",
-      "sourceName": "Geo News",
-      "sourceUrl": "https://www.geo.tv/latest/694612-pakistan-charges-india-with-weaponising-water-backing-militant-groups-at-un-conference"
+      "headline": "PTI seeks proof of life for 'missing' KP leaders",
+      "context": "PTI leaders say a sitting chief minister and fifteen lawmakers are in detention, a claim the report carried without any government response.",
+      "sourceName": "Dawn News",
+      "sourceUrl": "https://www.dawn.com/news/2052064/pti-seeks-proof-of-life-for-missing-kp-leaders"
     }
   ]
 }
