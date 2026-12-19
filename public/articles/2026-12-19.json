@@ -1,0 +1,377 @@
+{
+  "generatedAt": "2026-12-19T23:32:56+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Bilawal says 'conspiracies' afoot to divide Sindh",
+      "summary": "AI summary: In a video message played at a Sindh cultural festival, PPP chairman Bilawal Bhutto-Zardari alleged plots to split the province and said residents would resist them through peaceful, democratic means, amid a wider national debate over creating new administrative units.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh"
+        }
+      ],
+      "timestamp": "Dec 19, 10:32 PM",
+      "publishedAt": "2026-12-19T22:32:19+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct effect on jobs, prices or business reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Sharpens a divisive dispute over new provinces between major political actors."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Rhetorical dispute with no immediate effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited direct relevance to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Quotes Bilawal alongside others who back new units; no clear one-sided framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet, though the statement is directly quoted."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
+      "summary": "AI summary: At least four people died and dozens were hurt in Bangladesh when Awami League supporters enforcing a blockade around Gopalganj clashed with security forces, according to health officials cited by AFP.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052375/clashes-between-ex-pm-sheikh-hasina-supporters-police-kill-4-in-bangladesh"
+        }
+      ],
+      "timestamp": "Dec 19, 9:49 PM",
+      "publishedAt": "2026-12-19T21:49:23+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Regional unrest with no reported direct effect on Pakistan's economy."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Deadly clashes signal continued political instability in Bangladesh."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Deaths, injuries and road blockades harm public safety."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little direct relevance to Pakistani markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Wire report citing health officials and witnesses; no Awami League statement, but no evident slant."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single wire report; casualty figures attributed to health officials."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "PM's fuel scheme to conclude on Dec 20 after providing Rs80bn in relief",
+      "summary": "AI summary: The Prime Minister's fuel relief programme, which started in September with a Rs50bn estimate and was extended, will end on December 20 after roughly Rs80bn in support, a government spokesperson said, claiming about 20 million families benefited.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief"
+        }
+      ],
+      "timestamp": "Dec 19, 7:59 PM",
+      "publishedAt": "2026-12-19T19:59:03+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Subsidy ends, but petrol prices are reported lower than when it began."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine wind-down of a government programme."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "End of weekly relief may pinch some households, offset by lower fuel prices."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Fiscal cost and fuel demand are relevant to markets."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "All figures and assessments come from the government, with no independent or critical voice."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet relying on official claims that are not independently checked."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Pakistan condemns killing of civilian in 'unprovoked' Indian firing along Kasur border",
+      "summary": "AI summary: Pakistan's Foreign Office said Indian Border Security Force fire on December 17 killed an unarmed local farmer near the Kasur border, rejected India's infiltration claim and called for an impartial Indian inquiry; no Indian response is included in the reports.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695692-pakistan-condemns-killing-of-civilian-in-unprovoked-indian-firing-along-kasur-border"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454387/pakistan-calls-for-probe-into-indian-bsf-firing-that-killed-farmer"
+        }
+      ],
+      "timestamp": "Dec 19, 2:12 PM",
+      "publishedAt": "2026-12-19T14:12:24+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic effect reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Adds to Pakistan-India border tensions after similar October incidents."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "A civilian death and recurring border firing threaten local safety."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited market relevance unless tensions escalate."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the FO's position as attributed claims; Indian side absent but framing is not domestic-partisan."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Two outlets agree, but both rest on one side's account; one is an RSS excerpt."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Islamabad, Riyadh hail 'special bond' in Berlin meeting; Dar also meets foreign ministers of UK, France, Italy",
+      "summary": "AI summary: On the sidelines of the R4 and R4+E4 meetings in Berlin, Deputy PM Ishaq Dar and Saudi FM Prince Faisal reaffirmed their strategic partnership, with Dar backing Saudi sovereignty amid Houthi attacks; he also met UK, French and Italian counterparts, discussing trade, labour mobility and GSP+ support.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695682-at-berlin-summit-pakistan-reaffirms-full-support-for-saudi-sovereignty-amid-houthi-attacks"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454383/pakistan-saudi-arabia-reaffirm-commitment-to-further-strengthening-strategic-partnership"
+        },
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-in-berlin-meeting-dar-also-meets-foreign-ministers-of-uk-france-italy"
+        }
+      ],
+      "timestamp": "Dec 19, 1:10 PM",
+      "publishedAt": "2026-12-19T13:10:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Talks on trade, investment and GSP+ support could aid exports."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Strengthens diplomatic ties with key partners."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Gulf and EU trade ties matter to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Factual account of official meetings, without partisan framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Three outlets report matching details."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Headquarters Karachi Corps: CDF briefed about prevailing security environment",
+      "summary": "AI summary: Field Marshal Asim Munir visited Karachi Corps Headquarters and Hyderabad Garrison, where he was briefed on security and operational readiness and praised coordination between the armed forces, police and other agencies, according to ISPR.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454334/headquarters-karachi-corps-cdf-briefed-about-prevailing-security-environment"
+        }
+      ],
+      "timestamp": "Dec 19, 3:55 AM",
+      "publishedAt": "2026-12-19T03:55:42+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No economic content reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine military visit with no policy change."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No reported effect on public safety or daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relays an ISPR statement without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single source, based on an RSS excerpt of an official statement."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Gulf, Yemen, Gaza and Ukraine: R4-E4 meet to de-escalate, protect supplies",
+      "summary": "AI summary: Foreign ministers from Pakistan, Saudi Arabia, Turkiye, Egypt, France, Germany, Italy and the UK issued a joint Berlin statement urging Gulf de-escalation, safe shipping through Hormuz and Bab al-Mandab, protected energy and food supply chains, a Ukraine ceasefire and a two-state solution for Gaza.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454336/gulf-yemen-gaza-and-ukraine-r4-e4-meet-to-de-escalate-protect-supplies"
+        }
+      ],
+      "timestamp": "Dec 19, 3:55 AM",
+      "publishedAt": "2026-12-19T03:55:42+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Statement of intent on supply chains; no concrete economic measures yet."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Multilateral coordination supports diplomatic stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life in Pakistan."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Shipping routes and energy supplies matter to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Summarises a joint statement neutrally."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single source, based on an RSS excerpt."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Pakistan, Turkiye, Egypt, Saudi Arabia stress 'sustained dialogue' for peace, stability",
+      "summary": "AI summary: At their eighth meeting in Berlin, the foreign ministers of Pakistan, Turkiye, Egypt and Saudi Arabia discussed Palestine, Iran, Yemen, Lebanon and key shipping lanes, and pledged continued dialogue and coordination to back regional de-escalation.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695610-pakistan-turkiye-egypt-saudi-arabia-stress-sustained-dialogue-for-peace-stability"
+        }
+      ],
+      "timestamp": "Dec 18, 10:11 PM",
+      "publishedAt": "2026-12-18T22:11:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic measures announced."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Regional diplomatic coordination supports stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited direct market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Based on a joint statement, without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet relaying official statements."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Pakistan can't indefinitely bear consequences of Afghan Taliban regime's counter-terrorism failure: FO",
+      "summary": "AI summary: The Foreign Office spokesperson said Pakistan cannot keep absorbing the fallout of the Afghan Taliban's failure to curb militants, citing a UN monitoring report that puts TTP strength at roughly 6,000 to 7,000 fighters, and said Pakistan reserves its right to self-defence while staying open to dialogue.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695598-pakistan-cant-indefinitely-bear-consequences-of-afghan-talibans-counter-terrorism-failure-fo"
+        }
+      ],
+      "timestamp": "Dec 18, 8:32 PM",
+      "publishedAt": "2026-12-18T20:32:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Mentions investor protection after the Reko Diq attack but no new economic measures."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Signals hardening tensions with Kabul and possible escalation."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Ongoing militant threat affects public safety."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Security risk and the Reko Diq attack concern foreign investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the FO's stated position as attributed claims; no domestic partisan slant."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet; Afghan side not included."
+        }
+      }
+    }
+  ]
+}
