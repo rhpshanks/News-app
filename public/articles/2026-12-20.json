@@ -1,0 +1,289 @@
+{
+  "generatedAt": "2026-12-20T10:30:00+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Four Paws expert's visit brings Madhubala's health back into focus",
+      "summary": "AI summary: A Four Paws veterinarian examined Karachi Safari Park's ailing elephant Madhubala, with unnamed sources saying she has lost weight and collapsed repeatedly, while a city corporation spokesperson insisted she is fine apart from weak bones.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052406/four-paws-experts-visit-brings-madhubalas-health-back-into-focus"
+        }
+      ],
+      "timestamp": "Dec 20, 9:25 AM",
+      "publishedAt": "2026-12-20T09:25:08+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No measurable effect on jobs, prices or business."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A municipal animal-care issue with no bearing on governance stability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Reported decline of an animal under civic care raises public welfare concerns."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No relevance to investors or markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Carries both the sources' concerns and the city spokesperson's rebuttal."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet; health claims rest on unnamed sources and are disputed officially."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Fuel subsidy ends today; funds held for future shocks",
+      "summary": "AI summary: The Prime Minister's fuel relief scheme, launched in September and costed at Rs50bn, ends on December 20 after delivering about Rs80bn to roughly 20 million families, with officials citing steadier oil markets, denying IMF pressure, and saying leftover funds will be kept for future price shocks.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052509/fuel-subsidy-ends-today-funds-held-for-future-shocks"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454481/pms-fuel-subsidy-scheme-conclude-ls-today-after-providing-rs80bn-in-relief-it-ministry"
+        }
+      ],
+      "timestamp": "Dec 20, 8:05 AM",
+      "publishedAt": "2026-12-20T08:05:52+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Ending weekly fuel relief raises transport costs for low-income households while pump prices remain above pre-war levels."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A planned policy wind-down with no sign of institutional friction."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "About 20 million families lose a direct cash cushion against fuel costs."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Relevant to fiscal outlook, fuel demand and consumer spending."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relies mainly on official sources but presents facts without partisan framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Two outlets report matching figures (Rs80bn, end date), one from the full article."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Pakistan eyes stronger trade ties with Russia, Tatarstan",
+      "summary": "AI summary: Ahead of a Pakistani business delegation's December 22 to 24 trip to Kazan, PM Shehbaz Sharif said Pakistan wants deeper trade with Russia and Tatarstan, with around 20 Pakistani firms and 28 Russian and Tatar companies due at a business roundtable there.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052503/pakistan-eyes-stronger-trade-ties-with-russia-tatarstan"
+        }
+      ],
+      "timestamp": "Dec 20, 7:58 AM",
+      "publishedAt": "2026-12-20T07:58:29+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Opens potential export and investment channels across several sectors."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine trade diplomacy with no domestic governance impact."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Of interest to exporters in dairy, textiles, pharma, IT and energy."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Draws on a PM Office readout, but is a factual meeting report rather than advocacy."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet relaying an official statement; outcomes still prospective."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Medical colleges told not to discriminate against Afghan students",
+      "summary": "AI summary: The Lahore High Court ordered the PMDC and medical bodies to treat Afghan medical students equally, ruled the PM Office's October 6 directive telling them to leave Pakistan had no legal effect, and barred coercive action until each student's visa case is decided individually.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052453/medical-colleges-told-not-to-discriminate-against-afghan-students"
+        }
+      ],
+      "timestamp": "Dec 20, 4:54 AM",
+      "publishedAt": "2026-12-20T04:54:42+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No material effect on jobs or prices."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine judicial review of an executive directive, not a destabilising clash."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Protects dozens of students from abrupt removal and disruption of their training."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little relevance to markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the court order factually without taking sides."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Detailed single-source report of a court order."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Stakeholders demand roadmap for aviation uplift",
+      "summary": "AI summary: Aviation sector stakeholders called for a national roadmap with rationalised taxes, affordable financing and gradual liberalisation, referencing a Competition Commission draft study that sets a plan to 2035 and views PIA's privatisation as an opening.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454478/stakeholders-demand-roadmap-for-aviation-uplift"
+        }
+      ],
+      "timestamp": "Dec 20, 2:19 AM",
+      "publishedAt": "2026-12-20T02:19:18+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Policy proposals only; no measures adopted yet."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No effect on governance stability."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on travellers or daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to airlines, investors and the PIA privatisation outlook."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Presents stakeholder demands without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; full article returned 403."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Harassment, blackmail case: Suspect sentenced to two-year RI, imposed Rs1m fine",
+      "summary": "AI summary: A local court handed a suspect two years of rigorous imprisonment and fines totalling Rs1 million in a social media harassment and blackmail case filed by the NCCIA under PECA.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454479/harassment-blackmail-case-suspect-sentenced-to-two-year-ri-imposed-rs1m-fine"
+        }
+      ],
+      "timestamp": "Dec 20, 2:19 AM",
+      "publishedAt": "2026-12-20T02:19:18+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Ordinary criminal case with no governance impact."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "A conviction in an online harassment case may deter similar abuse."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight court reporting."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; full article returned 403."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "PCJCCI appoints chairman standing body on jewellery, gemstone",
+      "summary": "AI summary: The Pakistan-China Joint Chamber of Commerce and Industry named Muhammad Ahmad to chair its Standing Committee on Jewellery and Gemstone for 2026-27, a panel capped at ten members.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454434/pcjcci-appoints-chairman-standing-body-on-jewellery-gemstone"
+        }
+      ],
+      "timestamp": "Dec 20, 2:19 AM",
+      "publishedAt": "2026-12-20T02:19:18+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "An internal chamber appointment with no direct economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No governance relevance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Marginal interest to the gems and jewellery trade."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Neutral announcement."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the RSS excerpt only; full article returned 403."
+        }
+      }
+    }
+  ]
+}

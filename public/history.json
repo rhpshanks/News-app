@@ -4478,5 +4478,37 @@
       "medium": 8,
       "low": 0
     }
+  },
+  {
+    "date": "2026-12-20",
+    "articleCount": 7,
+    "counts": {
+      "economic": {
+        "positive": 1,
+        "neutral": 5,
+        "negative": 1
+      },
+      "political": {
+        "positive": 0,
+        "neutral": 7,
+        "negative": 0
+      },
+      "social": {
+        "positive": 2,
+        "neutral": 3,
+        "negative": 2
+      }
+    },
+    "flaggedForReview": 0,
+    "lean": {
+      "balanced": 7,
+      "pro-government": 0,
+      "pro-opposition": 0
+    },
+    "confidence": {
+      "high": 1,
+      "medium": 6,
+      "low": 0
+    }
   }
 ]
