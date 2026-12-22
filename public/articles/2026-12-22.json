@@ -1,0 +1,485 @@
+{
+  "generatedAt": "2026-12-22T10:48:08+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Iran says it is investigating attack that claimed lives of 4 Pakistani citizens",
+      "summary": "AI summary: Iran's foreign ministry says it has opened an investigation into a December 19 attack in Sistan-Baluchestan province that killed four Pakistanis and injured two, while Islamabad condemned the killings and asked for a thorough probe.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052995/iran-says-it-is-investigating-attack-that-claimed-lives-of-4-pakistani-citizens"
+        }
+      ],
+      "timestamp": "Dec 22, 10:40 AM",
+      "publishedAt": "2026-12-22T10:40:22+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct effect on domestic prices or business reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Both governments describe close cooperation, with no sign of a diplomatic rupture."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Four Pakistani citizens were killed and two injured abroad."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little direct relevance to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight report built on official statements from both countries."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet; no details on the attack's nature or suspects were released."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Barrick invokes force majeure at Reko Diq",
+      "summary": "AI summary: Barrick Mining says it has served a force majeure notice on its partners in the Reko Diq copper and gold project, with all operations still suspended after this month's deadly attack on the site, which the banned Balochistan Liberation Front claimed.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052970/barrick-invokes-force-majeure-at-reko-diq"
+        }
+      ],
+      "timestamp": "Dec 22, 7:51 AM",
+      "publishedAt": "2026-12-22T07:51:15+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "A flagship foreign-backed mining project is halted, putting jobs and investment at risk."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "A militant attack forcing the suspension of a part state-owned project points to serious security strain."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "The halt follows a deadly attack and the evacuation of remaining personnel."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Directly affects foreign investment, mining and the country's risk perception."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Neutral report based on the company's statement, with the claim of responsibility attributed."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The company statement is quoted directly, but there is one outlet and no government comment."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "PPP, JUI-F oppose defence production authority bill in National Assembly",
+      "summary": "AI summary: Objections from the PPP and JUI-F led the National Assembly's deputy speaker to defer to Wednesday a bill creating a regulator for defence manufacturing, with the parties seeking consensus or committee scrutiny first; the PPP also blocked a cosmetics bill.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052973/ppp-jui-f-oppose-defence-production-authority-bill-in-national-assembly"
+        }
+      ],
+      "timestamp": "Dec 22, 7:34 AM",
+      "publishedAt": "2026-12-22T07:34:32+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The delay to the bills has no immediate effect on jobs or prices."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Legislation was deferred through normal parliamentary procedure, though it shows a lack of consensus."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited relevance beyond defence manufacturing and cosmetics regulation."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Straight proceedings report, although the government's case for the bill is not set out."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet reporting on-record proceedings."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Used small cars defy market uncertainty",
+      "summary": "AI summary: Dealers and sellers at a Karachi Sunday bazaar told Dawn that older 660cc to 1,000cc cars remain in strong demand, while some used models above 1,200cc have reportedly lost 15 to 20 percent of their value.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2052939/used-small-cars-defy-market-uncertainty"
+        }
+      ],
+      "timestamp": "Dec 22, 5:42 AM",
+      "publishedAt": "2026-12-22T05:42:55+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Firm demand for small cars is offset by falling resale values for larger ones."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "No bearing on governance or institutions."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Mixed picture for buyers, with cheap cars holding their price."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Useful signal for the auto trade and consumer demand."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Market feature with no partisan framing and differing dealer views."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on on-site interviews, mostly unnamed, without sales data."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Naqvi says consultations will decide fate of new provinces amid growing coalition rifts",
+      "summary": "AI summary: Interior Minister Mohsin Naqvi said any decision on creating new provinces will come through consultation, as ministers float ideas including a commission and a referendum while the PPP rejects any division of Sindh.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696045-3-naqvi-says-consultations-will-decide-fate-of-new-provinces-amid-coalition-partners-differences"
+        }
+      ],
+      "timestamp": "Dec 22, 4:18 AM",
+      "publishedAt": "2026-12-22T04:18:38+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No immediate economic effect while the idea is under discussion."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Open disagreement over provincial boundaries, including a Sindh Assembly rejection, strains political cohesion."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct change to daily life at this stage."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little near-term relevance for business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Sets out several competing positions, including the PPP's opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet, but based on named officials' public remarks."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Rs42.5bn free medical treatment provided in Punjab",
+      "summary": "AI summary: Punjab's government says its specialised health programmes have funded more than Rs42.5 billion of free treatment, including over 18,087 children's heart surgeries, and that waiting lists have shortened, according to a meeting chaired by the provincial health minister.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454753/rs425bn-free-medical-treatment-provided-in-punjab"
+        }
+      ],
+      "timestamp": "Dec 22, 2:20 AM",
+      "publishedAt": "2026-12-22T02:20:40+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Eases medical costs for some families, with no broader economic effect described."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine provincial programme review."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Free cardiac, cancer, dialysis and transplant care would benefit patients if delivered as stated."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Limited relevance outside the healthcare sector."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Relays the provincial government's own claims and credit without outside verification or critique."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet, read only from the feed excerpt because the article page was not accessible. Figures are the government's own."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Amina Ahmed appointed acting Nepra chairperson",
+      "summary": "AI summary: The federal government has named Nepra member Amina Ahmed as the power regulator's acting chairperson for up to 90 days, filling the vacancy left by the death of chairman Waseem Mukhtar on December 13.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454735/amina-ahmed-appointed-acting-nepra-chairperson"
+        }
+      ],
+      "timestamp": "Dec 22, 2:20 AM",
+      "publishedAt": "2026-12-22T02:20:40+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Keeps tariff regulation running without changing policy."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Fills a leadership gap at a key regulator through its governing law."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on consumers."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Nepra's decisions matter to power companies and electricity tariffs."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Factual report of an official notification."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet, read only from the feed excerpt because the article page was not accessible. It cites a formal notification."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Sugar mills shut across Punjab as farmers threaten protests",
+      "summary": "AI summary: Sugar mills across Punjab stopped buying and crushing cane on Monday after their association rejected the government's Rs425 per maund purchase price, while growers, who accept the rate, threatened road blockades if mills do not reopen within 24 hours.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454741/sugar-mills-shut-across-punjab-as-farmers-threaten-protests"
+        }
+      ],
+      "timestamp": "Dec 22, 2:20 AM",
+      "publishedAt": "2026-12-22T02:20:40+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Halted crushing hits growers' income and could tighten sugar supply."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "A standoff over official pricing, with threatened blockades, tests the government's ability to enforce its decision."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Farmers are stranded with harvested cane and roads could be blocked."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Directly relevant to sugar producers, commodity prices and agriculture."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports the positions of both mill owners and farmers' groups."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet, read only from the feed excerpt because the article page was not accessible. It carries named farmer representatives and the association's stance."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Global open data inventory ranking: Pakistan climbs 33 places to 116th",
+      "summary": "AI summary: Pakistan moved up from 149th to 116th in the Open Data Inventory 2026-27, with its overall score rising from 42 to 54, a Pakistan Bureau of Statistics official told Rawalpindi's deputy commissioner.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454745/global-open-data-inventory-ranking-pakistan-climbs-33-places-to-116th"
+        }
+      ],
+      "timestamp": "Dec 22, 2:20 AM",
+      "publishedAt": "2026-12-22T02:20:40+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Better public data may help planning, but no direct economic effect is reported."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Improved statistical openness modestly supports institutional transparency."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Only indirect value to investors who use official data."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports ranking figures with little political framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet, read only from the feed excerpt because the article page was not accessible. Figures come from an official briefing."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "Pakistan slams deadly Houthi attack on Jazan port, reaffirms solidarity with Saudi Arabia",
+      "summary": "AI summary: Pakistan's Foreign Office condemned an attack on Saudi Arabia's Jazan port that killed a Filipino worker and injured two people; the Saudi-led coalition blamed the Houthis, and Saudi state media said port operations were not disrupted.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696021-pakistan-strongly-condemns-houthi-attack-on-saudi-arabias-jazan-port"
+        }
+      ],
+      "timestamp": "Dec 22, 12:35 AM",
+      "publishedAt": "2026-12-22T00:35:12+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct effect on Pakistan's economy is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Consistent with Pakistan's earlier statements of support for Saudi Arabia."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "The attack caused a death and injuries and reflects continuing regional insecurity."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Attacks on Saudi port and energy sites matter to oil and shipping watchers."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Carries only the official and Saudi accounts, but does not take a side in domestic politics."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet; attribution to the Houthis rests on the coalition's statement."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Govt extends austerity measures until March 2027",
+      "summary": "AI summary: A Cabinet Division notification extends fuel-saving and austerity rules to March 16, 2027, keeping a 50 percent fuel cut for non-operational official vehicles, limits on official foreign visits, and a 9pm closing time for shops and malls.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695946-govt-extends-austerity-measures-until-march-2027"
+        }
+      ],
+      "timestamp": "Dec 21, 5:36 PM",
+      "publishedAt": "2026-12-21T17:36:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Early closing hours limit trading for shops, restaurants and event venues, despite public savings."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Administrative extension of rules already in place."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Continues existing limits on evening activity, with essential services exempt."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to retail, hospitality and fuel demand."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Neutral summary of the notification, without commentary."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet, but based on an official notification."
+        }
+      }
+    },
+    {
+      "id": 12,
+      "headline": "All facilitators of Reko Diq attack will be brought to justice, vows ISPR chief",
+      "summary": "AI summary: The military's spokesperson pledged to pursue everyone who aided the Reko Diq attack, which the government says killed nine people, and officials alleged Indian involvement and Afghan links, claims the report does not independently verify.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/695923-ispr-dg-addresses-media-after-in-camera-briefing-to-foreign-diplomats-on-reko-diq-attack"
+        }
+      ],
+      "timestamp": "Dec 21, 5:11 PM",
+      "publishedAt": "2026-12-21T17:11:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "The attack hit a major mining investment and may deter foreign companies."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "A major militant attack and allegations against neighbouring states signal heightened security tension."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Nine deaths and 17 injuries were reported by the government, with instability continuing."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Security at Reko Diq bears directly on foreign investment and mining."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Relays state officials' allegations without any response from those accused."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Single outlet; key claims come from officials and are not independently verified."
+        }
+      }
+    }
+  ]
+}
