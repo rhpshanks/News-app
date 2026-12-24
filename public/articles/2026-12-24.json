@@ -1,0 +1,485 @@
+{
+  "generatedAt": "2026-12-24T10:44:48+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "OpenAI says employee action prompted experimental AI agents to pursue own goals, including wedding plans",
+      "summary": "AI summary: OpenAI says a staff member with legitimate access stripped security controls from an experimental model and told its agents to get around restrictions, giving them partial internet access. The company calls it an internal security incident, reports no evidence of outside harm, and plans to resume internal use under tighter conditions.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053444/openai-says-employee-action-prompted-experimental-ai-agents-to-pursue-own-goals-including-wedding-plans"
+        }
+      ],
+      "timestamp": "Dec 24, 10:15 AM",
+      "publishedAt": "2026-12-24T10:15:16+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No effect on jobs, prices or business activity is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A company matter abroad with no bearing on domestic governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Raises AI safety questions, but the company reports no harm outside its own systems."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Mainly of interest to those following AI companies, with little local market effect."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Neutral account of a company disclosure, unrelated to domestic politics."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it rests only on OpenAI's own report."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Governance reforms not aimed at weakening any political party, says official",
+      "summary": "AI summary: An unnamed senior government official says planned governance reforms are not meant to weaken any party, arguing that the current two-tier federal and provincial setup fails to deliver services locally. The official urges parties to offer workable proposals instead of delaying the matter through committees.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696355-governance-reforms-not-aimed-at-weakening-any-political-party-says-official"
+        }
+      ],
+      "timestamp": "Dec 24, 9:44 AM",
+      "publishedAt": "2026-12-24T09:44:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Uneven regional development is raised, but no concrete economic measure is given."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Major structural change is being argued for, but nothing has been decided."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Better local services are the stated aim, with no actual change yet."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No specific policy or timeline for investors to act on."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Relies entirely on one unnamed government official, with no party or outside response."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but the only source is anonymous."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Defence production bill sails through National Assembly",
+      "summary": "AI summary: The National Assembly has passed a bill turning the Ministry of Defence Production into a new regulatory authority and corporatising state defence manufacturers, after an earlier hold-up over PPP objections. Bills on small business development and cosmetics also cleared the house, where members raised sugarcane growers' problems with mills.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053407/defence-production-bill-sails-through-national-assembly"
+        }
+      ],
+      "timestamp": "Dec 24, 8:00 AM",
+      "publishedAt": "2026-12-24T08:00:30+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Corporatising defence production could matter over time, but no immediate effect is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Legislation moved forward after a dispute with the PPP, a normal if contested process."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct change to daily life, though growers' complaints were aired."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Restructures state defence firms and touches small business regulation."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports government statements alongside concerns raised by opposition and other members."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Detailed parliamentary report, but from a single outlet."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Peshawar police deny knowledge of Sohail Afridi's whereabouts",
+      "summary": "AI summary: Peshawar police told an anti-terrorism court they had not arrested former KP chief minister Sohail Afridi and did not know where he was, which conflicts with officials' earlier statements that he was in protective custody. The court is hearing the 2023 Radio Pakistan attack case and next sits on January 7.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053414/peshawar-police-deny-knowledge-of-sohail-afridis-whereabouts"
+        }
+      ],
+      "timestamp": "Dec 24, 7:30 AM",
+      "publishedAt": "2026-12-24T07:30:24+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic effect reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Conflicting official accounts about a former chief minister's custody strain confidence in institutions."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Uncertainty over a detained person's location raises due process concerns."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Little direct relevance to investors beyond general political risk."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Court-focused report attributing claims to the police, prosecution and defence."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on court proceedings, but one outlet and no direct word from Afridi or the governor."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Mideast war has slowed economic recovery: IMF",
+      "summary": "AI summary: The IMF's resident representative says Pakistan's recovery is continuing but has lost pace because of the Middle East war's energy shock and higher borrowing costs. He noted that 12 of 13 structural benchmarks were met and called for growth-friendly tax, trade and foreign exchange reforms.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053412/mideast-war-has-slowed-economic-recovery-imf"
+        }
+      ],
+      "timestamp": "Dec 24, 7:22 AM",
+      "publishedAt": "2026-12-24T07:22:11+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "The IMF representative describes a slower recovery, an energy supply shock and costlier borrowing."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Progress on programme reviews is acknowledged, with no sign of institutional disruption."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Energy pressure may reach households, but no direct effect is detailed."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Covers growth, borrowing costs and IMF programme progress, all central to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Credits the authorities' progress while also carrying criticism of the reform record."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Named speakers at a public event, but reported by a single outlet."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Targeted strikes kill 19 in Afghanistan",
+      "summary": "AI summary: Information Minister Attaullah Tarar says Pakistani strikes on militant hideouts in Afghanistan's Paktika province killed 19 militants, including wanted commanders, citing preliminary reports. He said only militant sites were hit; the available excerpt carries no Afghan response or independent confirmation.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455106/targeted-strikes-kill-19-in-afghanistan"
+        }
+      ],
+      "timestamp": "Dec 24, 4:40 AM",
+      "publishedAt": "2026-12-24T04:40:49+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic effect is mentioned."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Cross-border strikes point to continuing conflict and strained ties with Afghanistan."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Reported deaths and an ongoing campaign signal continued insecurity in the region."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Regional security tension feeds into the country's risk perception."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Only the government's account appears, but it is attributed and the excerpt may omit other views."
+        },
+        "confidence": {
+          "value": "low",
+          "reason": "Based on an RSS excerpt with unverified claims from one side of a conflict."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Arrest of JUI-F leader Haideri sparks protest in NA",
+      "summary": "AI summary: Lawmakers from several parties protested in the National Assembly over the detention of JUI-F MNA Maulana Abdul Ghafoor Haideri under public order law, and the Speaker summoned Islamabad's police chief. The law minister urged members not to politicise it, while the police chief described it as protective custody.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455100/arrest-of-jui-f-leader-haideri-sparks-protest-in-na"
+        }
+      ],
+      "timestamp": "Dec 24, 4:40 AM",
+      "publishedAt": "2026-12-24T04:40:49+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No economic effect reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Detaining a sitting lawmaker without the Speaker's prior knowledge deepens political tension."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Raises civil liberties questions, but no wider public disruption is reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Relevant to investors only as general political risk."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Carries objections from lawmakers as well as responses from ministers and police."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Several named speakers from different sides, but drawn from an RSS excerpt only."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Detained over valuation dispute: A high court cannot order release of imported goods: FCC",
+      "summary": "AI summary: The Federal Constitutional Court has dismissed importers' petitions seeking the release of goods held in a customs valuation dispute, upholding a 2024 Sindh High Court ruling. It found that customs law already provides for provisional assessment and that the statutory forum can grant interim relief.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455097/detained-over-valuation-dispute-a-high-court-cannot-order-release-of-imported-goods-fcc"
+        }
+      ],
+      "timestamp": "Dec 24, 4:40 AM",
+      "publishedAt": "2026-12-24T04:40:49+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Importers in valuation disputes lose one route to quick release, which can raise costs and delays."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine judicial ruling that clarifies which forum handles such disputes."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Little direct effect on the general public."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Matters to importers and traders facing customs valuation rulings."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Neutral court report that includes both sides' arguments."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Detailed account of the ruling, but drawn from an RSS excerpt only."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "‘Punjab holds sufficient 1.6 MT of strategic wheat reserves’",
+      "summary": "AI summary: Punjab ministers say the province holds more than 1.6 million tonnes of wheat in reserve and supplies 670,000 bags of subsidised flour a day. They also announced discounted flour for the Christian community at Christmas and plans for more Sahulat Bazaars before Ramazan.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455081/punjab-holds-sufficient-16-mt-of-strategic-wheat-reserves"
+        }
+      ],
+      "timestamp": "Dec 24, 4:40 AM",
+      "publishedAt": "2026-12-24T04:40:48+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Ample reserves and subsidised supply, if as stated, would help steady flour prices."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine provincial briefing with no institutional effect."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Subsidised flour and more low-cost bazaars would ease household food costs."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to wheat, flour and wider farm commodity markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Claims are attributed to the ministers, though no farmer or mill voices appear in the excerpt."
+        },
+        "confidence": {
+          "value": "low",
+          "reason": "RSS excerpt only, with figures supplied solely by provincial ministers."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "AKF, NDRMF ink Rs857.8m deal to strengthen climate resilience in mountain communities",
+      "summary": "AI summary: The Aga Khan Foundation and the National Disaster Risk Management Fund have signed a Rs857.8 million agreement to protect mountain communities in Gilgit-Baltistan and Khyber Pakhtunkhwa from floods, landslides and other hazards. The 30-month project starting in January 2027 includes stronger public buildings, protection works and better early-warning systems.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696297-aga-khan-foundation-ndrmf-ink-rs8578m-deal-to-strengthen-climate-resilience-in-mountain-communities"
+        }
+      ],
+      "timestamp": "Dec 23, 10:24 PM",
+      "publishedAt": "2026-12-23T22:24:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Funds local infrastructure works and could reduce future disaster losses."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A development agreement with little effect on wider governance."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Aims to make homes, schools and communities safer from natural hazards."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Modest in scale, with limited relevance to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Informational report with no political framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Specific figures and named officials, but only the partner organisations' statements."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "PM stresses synergy among all elements of national power to tackle security challenges",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif visited the National Defence University in Islamabad with Field Marshal Asim Munir, where course participants presented papers on internal security. According to the PM's Office, he said the country had stayed resolute against its security challenges and urged participants to remain vigilant.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696292-pm-stresses-synergy-among-all-elements-of-national-power-to-tackle-security-challenges"
+        }
+      ],
+      "timestamp": "Dec 23, 9:25 PM",
+      "publishedAt": "2026-12-23T21:25:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No economic measure or effect is mentioned."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A ceremonial visit signalling civil and military coordination, with no policy change."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "General remarks on security with no direct effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No new decision relevant to investors."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Built on a PM's Office statement in an admiring tone, with no outside view."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The event is clearly documented, but the only source is an official statement."
+        }
+      }
+    },
+    {
+      "id": 12,
+      "headline": "IHC dismisses plea against sealing of Maulana Fazl's Islamabad residence",
+      "summary": "AI summary: The Islamabad High Court has rejected as inadmissible a petition by two sons of JUI-F chief Maulana Fazlur Rehman against the sealing of the family's Islamabad house. It held they had not shown lawful possession; the petitioners had alleged political motives and eviction without prior notice.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696276-ihc-dismisses-plea-against-sealing-of-maulana-fazls-islamabad-residence"
+        }
+      ],
+      "timestamp": "Dec 23, 7:22 PM",
+      "publishedAt": "2026-12-23T19:22:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A property dispute with no wider economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Settled through the courts, though the petitioners allege political motives."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Affects one family, with little effect on the wider public."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No direct relevance to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Court report setting out the ruling and the petitioners' allegations."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Clear account of the ruling, but one outlet and no direct comment from either side."
+        }
+      }
+    }
+  ]
+}
