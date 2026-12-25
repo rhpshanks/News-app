@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-19T23:31:56+05:00",
-  "periodStart": "2026-12-11",
-  "periodEnd": "2026-12-18",
-  "periodLabel": "Dec 11 to Dec 18, 2026",
-  "totalArticles": 77,
+  "generatedAt": "2026-12-25T23:14:50+05:00",
+  "periodStart": "2026-12-17",
+  "periodEnd": "2026-12-25",
+  "periodLabel": "Dec 17 to Dec 25, 2026",
+  "totalArticles": 72,
   "stats": {
     "economic": {
-      "positive": 10,
-      "neutral": 57,
+      "positive": 6,
+      "neutral": 56,
       "negative": 10
     },
     "political": {
-      "positive": 11,
-      "neutral": 53,
-      "negative": 13
+      "positive": 9,
+      "neutral": 47,
+      "negative": 16
     },
     "social": {
-      "positive": 17,
-      "neutral": 40,
-      "negative": 20
+      "positive": 11,
+      "neutral": 42,
+      "negative": 19
     }
   },
   "summary": [
-    "This roundup covers the seven most recent recorded days, Dec 11 to Dec 18, 2026. Dec 15 has no entry in Miqyas's history, so the window spans eight calendar days with one day missing rather than a clean week. Across those seven days Miqyas analysed 77 articles. Social readings were the most negative of the three categories: 20 negative (26.0%) against 17 positive (22.1%). Political readings ran 13 negative (16.9%) to 11 positive (14.3%), while economic readings split evenly at 10 positive and 10 negative (13.0% each), with 74.0% neutral, the highest neutral share of the three.",
-    "The social skew traces largely to violence. On Dec 12 gunmen killed a police constable guarding a polio vaccination team in Bajaur, Khyber Pakhtunkhwa, and wounded a child, on the opening day of the year's last nationwide polio drive. On Dec 16 the army's media wing, ISPR, said militants had killed 10 civilians and a soldier on the Coastal Highway near Pasni in Gwadar; a later report attributed a claim of responsibility to the separatist Baloch Liberation Front, which the same report linked to an earlier attack this month on the Reko Diq mining project. On Dec 11 Pakistan's UN envoy told the Security Council that Pakistan reserves the right to self-defence against attacks launched from Afghanistan, citing his government's figure of more than 4,700 Pakistanis killed in three years. The envoy and Pasni stories also drew negative economic readings, tied to risk to mining investment in Balochistan; none of the week's flagged stories concerned an economic policy decision, which helps explain why the economic category stayed so heavily neutral.",
-    "The dominant political storyline was strain inside the governing coalition. It began with Defence Minister Khawaja Asif's reported claim that the PPP had pressured the PML-N over parliamentary business, which Sindh Chief Minister Murad Ali Shah dismissed as a show of 'weakness'. By Dec 14 the dispute had widened to proposals for new provinces, with Interior Minister Mohsin Naqvi reportedly meeting President Zardari in Karachi, and on Dec 16 PPP chairman Bilawal Bhutto-Zardari said that neither his party nor the president had been consulted on that proposal. A second thread concerned PTI in Khyber Pakhtunkhwa: the party named a negotiating panel on Dec 13, and on Dec 18 its leaders demanded proof of life for detained party figures, including chief minister Sohail Afridi, by PTI's account. Separately, the Federal Constitutional Court suspended the Election Commission's schedule for Punjab local government elections that had been due to begin on Feb 7, 2027.",
-    "Despite the charged political coverage, Miqyas's lean reading stayed balanced on 74 of 77 articles, with two marked pro-government and one pro-opposition. The pro-opposition reading was the Dec 18 PTI story, which carried only the party's claims with no response from the government, police or governor. Several coalition stories were balanced only in a narrow sense: each gave one party's side, but because the dispute was between coalition partners rather than government against opposition, Miqyas did not score them as leaning either way. AI confidence was never rated low this week (23 high, 54 medium), but every coalition and PTI story among the flagged set was rated medium, mostly because each rested on one source, unnamed sources, or one side of a dispute. By contrast, the Bajaur attack and the envoy's Security Council remarks, each reported by two independent sources with matching facts, were rated high. Two flagged stories, Business Recorder's reports on Pasni and on the Punjab polls, were assessed from RSS excerpts alone because the article pages returned errors, and readers should weigh them accordingly."
+    "This roundup covers the seven most recent recorded days, Dec 17 to Dec 25, 2026. Dec 21 and Dec 23 have no entries in Miqyas's history, so the window spans nine calendar days with two missing, and Dec 17 and 18 also appeared in last week's roundup. Across those seven days Miqyas analysed 72 articles. Social readings were the most negative, at 19 (26.4%) against 11 positive (15.3%). Political readings leaned negative too, with 16 (22.2%) against 9 positive (12.5%). Economic readings stayed mostly neutral (77.8%), with 10 negative (13.9%) and 6 positive (8.3%). One pattern stands out: all 16 negative political readings came with a review flag, and those 16 were the only flagged stories of the week. The political strain was concentrated in a small group of serious stories, while most political coverage was neutral.",
+    "The dominant storyline was militancy and its growing diplomatic and commercial cost. Mining company Barrick served a force majeure notice at the Reko Diq copper and gold project, where operations remain suspended after an attack this month that the government says killed nine people and that the banned Balochistan Liberation Front claimed. The army separately said militants killed 10 civilians and a soldier in Pasni. Tension with Kabul rose in parallel. The Foreign Office said Pakistan could not indefinitely bear the consequences of what it called the Afghan Taliban's counter-terrorism failure, and Information Minister Attaullah Tarar later said Pakistani strikes in Paktika had killed 19 militants. By Dec 25 the coverage had turned to a suicide bombing at a funeral gathering in Khyber's Bara tehsil, which Dawn reported killed more than 20 people. Officials alleged Indian involvement in the Reko Diq attack, and the Khyber Pakhtunkhwa governor alleged Indian and Israeli backing for militants based in Afghanistan. Neither report independently verified those allegations.",
+    "Domestic politics supplied the second cluster, much of it about institutions and custody. PTI leaders demanded proof of life for detained party figures on Dec 18. Days later Peshawar police told a court they had not arrested former Khyber Pakhtunkhwa chief minister Sohail Afridi and did not know where he was, which conflicts with earlier official statements that he was in protective custody. Lawmakers also protested the detention of JUI-F's Maulana Abdul Ghafoor Haideri, which Islamabad's police chief described as protective custody. The argument about new provinces continued: Bilawal Bhutto-Zardari alleged 'conspiracies' to divide Sindh, while Interior Minister Mohsin Naqvi said consultation would decide the matter. On the economic side, the negative readings had varied causes. Four of the 10 came with flagged stories: three on militant attacks and one on Punjab's sugar mills, which stopped crushing after rejecting the Rs425 per maund cane price. The other six included the end of the fuel relief scheme, lower car sales, extended early closing hours for shops and an IMF official's description of a slower recovery.",
+    "Miqyas's lean reading was balanced on 64 of 72 articles, but the exceptions moved in one direction. Seven were marked pro-government, up from two in last week's roundup, and one pro-opposition. The pro-government readings mostly reflect stories built on official statements with no other voice, including two flagged ones: the military spokesperson's remarks on Reko Diq and the governor's on the Khyber bombing. The pro-opposition reading was the PTI story, which carried no government or police response. Confidence was also weaker. Only 9 articles were rated high, against 23 last week, and two were rated low. None of the 16 flagged stories reached high confidence, so the week's most consequential reports also rest on its thinnest verification. The Paktika strikes story is the clearest case: it was rated low because it came from a short excerpt carrying only the Pakistani government's preliminary account, so the figure of 19 should be read as a claim and not an established toll."
   ],
   "notableStories": [
     {
-      "headline": "Pakistan reserves the right to self-defence against cross-border terrorism from Afghanistan, envoy tells UNSC",
-      "context": "Pakistan's UN envoy used the Security Council to warn of possible self-defence against militants based in Afghanistan, a sign of rising tension between the two neighbours.",
-      "sourceName": "Geo News",
-      "sourceUrl": "https://www.geo.tv/latest/694652-pakistan-urges-taliban-to-take-verifiable-action-against-militant-groups"
-    },
-    {
-      "headline": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
-      "context": "The attack hit the opening day of the year's last nationwide polio drive, in the province that carries most of this year's cases.",
-      "sourceName": "Geo News",
-      "sourceUrl": "https://www.geo.tv/latest/694800-policeman-guarding-polio-vaccination-team-martyred-in-kps-bajaur"
-    },
-    {
-      "headline": "Leaders condemn Pasni massacre, pledge to eliminate terrorism and its foreign sponsors",
-      "context": "ISPR reported 10 civilians and a soldier killed on the Gwadar coastal highway, the deadliest attack among this week's flagged stories, with officials blaming foreign-backed networks.",
-      "sourceName": "Geo News",
-      "sourceUrl": "https://www.geo.tv/latest/695253-leaders-condemn-pasni-massacre-pledge-to-eliminate-terrorism-and-its-foreign-sponsors"
-    },
-    {
-      "headline": "Naqvi meets President Zardari amid friction between ruling allies",
-      "context": "The reported meeting came as the PPP and PML-N clashed over proposals for new provinces, the centre of the week's coalition dispute.",
+      "headline": "Barrick invokes force majeure at Reko Diq",
+      "context": "Barrick served the notice on its partners with all operations at the flagship copper and gold project still suspended after this month's deadly attack, turning a security incident into an investment problem.",
       "sourceName": "Dawn News",
-      "sourceUrl": "https://www.dawn.com/news/2051116/naqvi-meets-president-zardari-amid-friction-between-ruling-allies"
+      "sourceUrl": "https://www.dawn.com/news/2052970/barrick-invokes-force-majeure-at-reko-diq"
     },
     {
-      "headline": "PTI seeks proof of life for 'missing' KP leaders",
-      "context": "PTI leaders say a sitting chief minister and fifteen lawmakers are in detention, a claim the report carried without any government response.",
+      "headline": "Targeted strikes kill 19 in Afghanistan",
+      "context": "Pakistan's information minister said strikes in Paktika province killed 19 militants, a significant claim that Miqyas rated low confidence because it rests on one government's account in a short excerpt.",
+      "sourceName": "Business Recorder",
+      "sourceUrl": "https://www.brecorder.com/news/40455106/targeted-strikes-kill-19-in-afghanistan"
+    },
+    {
+      "headline": "KP governor announces financial package for those killed, injured in Khyber suicide attack",
+      "context": "A suicide bombing at a funeral gathering killed more than 20 people, according to Dawn, making it the deadliest attack among this week's flagged stories.",
       "sourceName": "Dawn News",
-      "sourceUrl": "https://www.dawn.com/news/2052064/pti-seeks-proof-of-life-for-missing-kp-leaders"
+      "sourceUrl": "https://www.dawn.com/news/2053707/kp-governor-announces-financial-package-for-those-killed-injured-in-khyber-suicide-attack"
+    },
+    {
+      "headline": "Peshawar police deny knowledge of Sohail Afridi's whereabouts",
+      "context": "Police told a court they did not know where the former Khyber Pakhtunkhwa chief minister was, which conflicts with earlier official statements that he was in protective custody.",
+      "sourceName": "Dawn News",
+      "sourceUrl": "https://www.dawn.com/news/2053414/peshawar-police-deny-knowledge-of-sohail-afridis-whereabouts"
+    },
+    {
+      "headline": "Sugar mills shut across Punjab as farmers threaten protests",
+      "context": "A dispute about the official cane price halted crushing across the province and left growers holding harvested crops, the week's clearest flagged story about household and farm incomes.",
+      "sourceName": "Business Recorder",
+      "sourceUrl": "https://www.brecorder.com/news/40454741/sugar-mills-shut-across-punjab-as-farmers-threaten-protests"
     }
   ]
 }
