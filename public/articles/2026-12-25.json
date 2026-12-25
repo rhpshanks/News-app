@@ -1,0 +1,377 @@
+{
+  "generatedAt": "2026-12-25T14:49:28+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "KP governor announces financial package for those killed, injured in Khyber suicide attack",
+      "summary": "AI summary: Governor Faisal Karim Kundi has announced Rs10m for each bereaved family and smaller sums for the injured after a suicide bombing at a funeral gathering in Khyber's Bara tehsil, which Dawn reports killed more than 20 people. He ruled out talks with Afghanistan and alleged that India and Israel are backing militants from Afghan soil.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053707/kp-governor-announces-financial-package-for-those-killed-injured-in-khyber-suicide-attack"
+        }
+      ],
+      "timestamp": "Dec 25, 2:17 PM",
+      "publishedAt": "2026-12-25T14:17:50+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Compensation helps affected families, but no wider effect on jobs or prices is reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "A mass-casualty attack in a province under emergency and governor's rule, with talks with Afghanistan ruled out, points to continued instability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Heavy loss of life at a funeral gathering, with many injured."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Security conditions in KP and tension with Afghanistan can weigh on investor sentiment."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Only the governor is quoted, and his claims about foreign involvement go unchallenged."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it is a developing single-source report and casualty counts vary between outlets."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Several people injured in strikes on Ukraine's Zaporizhzhia, authorities say",
+      "summary": "AI summary: Officials on both sides of the front in Ukraine's Zaporizhzhia region reported injuries from strikes as a brief holiday ceasefire reached its last day, claims Reuters could not confirm. Moscow turned down Kyiv's request to extend the truce, though both leaders described it as largely holding.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053708/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say"
+        }
+      ],
+      "timestamp": "Dec 25, 1:59 PM",
+      "publishedAt": "2026-12-25T13:59:34+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Damage to homes and vehicles is local, with no broader economic effect reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A conflict abroad with no direct bearing on governance in Pakistan."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Civilians were reported hurt and homes damaged despite a truce."
+        },
+        "market": {
+          "value": "low",
+          "reason": "The report contains no direct market development."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Claims from Ukrainian and Russian-appointed officials are both given and attributed; unrelated to domestic politics."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but the battlefield claims are not independently confirmed."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "PM Shehbaz arrives in Karachi, chairs special federal cabinet meeting at Mazar-e-Quaid",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif made a day-long trip to Karachi for Jinnah's 150th birth anniversary, laying a wreath at the mausoleum with cabinet members. According to his office, he then led a special cabinet session on the premises to mark the occasion.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455304/pm-shehbaz-arrives-in-karachi-chairs-special-federal-cabinet-meeting-at-mazar-e-quaid"
+        }
+      ],
+      "timestamp": "Dec 25, 1:02 PM",
+      "publishedAt": "2026-12-25T13:02:30+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A commemorative visit with no economic decisions reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A ceremonial cabinet session, with no policy outcome described in the excerpt."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Symbolic national observance with no direct effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No decision relevant to investors is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Plain account of an official visit, attributed to the Prime Minister's Office."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, as the full article could not be opened."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "summary": "AI summary: US President Donald Trump says he will sign a unanimously passed bill that tightens controls on advanced AI chips and chipmaking equipment going to China. Beijing's embassy in Washington has warned of countermeasures, and Reuters has reported that China is weighing tougher limits on rare earth exports.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053698/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation"
+        }
+      ],
+      "timestamp": "Dec 25, 10:56 AM",
+      "publishedAt": "2026-12-25T10:56:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Tighter controls and possible rare earth curbs could disrupt chip sales and technology supply chains."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Raises US-China friction, but has no direct bearing on governance in Pakistan."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on public wellbeing or safety is reported."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Directly relevant to chipmakers, equipment suppliers and rare earth markets."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Includes US, Chinese and independent analyst views; unrelated to domestic politics."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read with several named sources, but it comes from one outlet and retaliation remains uncertain."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Christian community marks Christmas with religious devotion across Pakistan",
+      "summary": "AI summary: Christians across Pakistan attended Christmas services, with large turnouts in Islamabad and Lahore and tighter security around churches. The president and prime minister sent greetings, praised the community's contributions and restated commitments to minority rights.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696463-christian-community-marks-christmas-with-religious-devotion-across-pakistan"
+        }
+      ],
+      "timestamp": "Dec 25, 10:21 AM",
+      "publishedAt": "2026-12-25T10:21:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No effect on jobs, prices or business activity is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Official messages restate existing commitments without any new measure."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Services drew large turnouts, alongside public messages of religious tolerance."
+        },
+        "market": {
+          "value": "low",
+          "reason": "A religious observance with no market relevance."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Festive coverage of a non-partisan occasion, though only officials are quoted."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it is an agency report without community or independent voices."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "President, PM call for upholding Quaid's democratic ideals on 150th birth anniversary",
+      "summary": "AI summary: President Asif Ali Zardari and Prime Minister Shehbaz Sharif marked Jinnah's 150th birth anniversary with messages stressing democracy, equal citizenship and minority rights. The day also saw gun salutes, a guard change at his mausoleum and a pledge from the military chiefs to follow his vision.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696459-president-pm-urge-nation-to-uphold-quaids-democratic-ideals-on-150th-birth-anniversary"
+        },
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053697/on-quaids-150th-birth-anniversary-rulers-pledge-to-demonstrate-practical-commitment-to-his-ideals"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455283/president-pm-pay-tribute-to-quaid-e-azam-on-150th-birth-anniversary"
+        }
+      ],
+      "timestamp": "Dec 25, 9:35 AM",
+      "publishedAt": "2026-12-25T09:35:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Commemorative messages with no economic measures."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Leaders voiced support for constitutional democracy, but announced no concrete step."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "A shared national occasion with no direct change to daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Nothing here bears on business or investment decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Ceremonial coverage of a non-partisan anniversary, although all voices are official."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Three outlets carry matching accounts of the messages."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "PM Shehbaz calls for national unity on Quaid-e-Azam's 150th birth anniversary",
+      "summary": "AI summary: At an Islamabad ceremony held a day before the anniversary, Prime Minister Shehbaz Sharif urged Pakistanis to live by Jinnah's principles and pointed to infrastructure, defence and digital programmes as national progress. He also credited Field Marshal Asim Munir's leadership in the May 2025 conflict, which he described as a Pakistani victory.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696457-shehbaz-calls-for-national-unity-on-quaid-e-azams-150th-birth-anniversary"
+        }
+      ],
+      "timestamp": "Dec 25, 7:37 AM",
+      "publishedAt": "2026-12-25T07:37:34+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Past projects and digital plans are cited, but nothing new is announced."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A call for unity in a ceremonial speech, with no institutional change."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Youth education and IT training are mentioned only in general terms."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No new policy or figures for investors to act on."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Carries the prime minister's account of government and military achievements without any other view."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it rests on a single speech."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Birth anniversary of Quaid-e-Azam today",
+      "summary": "AI summary: Pakistan was set to observe Jinnah's 150th birth anniversary on Friday with a public holiday, gun salutes, special prayers and a guard change at his Karachi mausoleum. Seminars, exhibitions and special broadcasts were also planned.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455246/birth-anniversary-of-quaid-e-azam-today"
+        }
+      ],
+      "timestamp": "Dec 25, 5:12 AM",
+      "publishedAt": "2026-12-25T05:12:47+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A routine public holiday with no notable economic effect reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A commemorative programme with no bearing on governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Schools are closed and events planned, a normal feature of the annual holiday."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No information relevant to markets beyond the holiday itself."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Descriptive listing of events and biography, with no partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, as the full article could not be opened."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Defence production bill sails through Senate after getting National Assembly's nod",
+      "summary": "AI summary: The Senate has approved a bill creating a new authority to take over the Ministry of Defence Production's functions and regulate state defence manufacturers, following its passage by the National Assembly. It also cleared a small business agency bill, while a minister rejected a PTI senator's request to parole Imran Khan for a hospital opening.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696403-defence-production-bill-sails-through-senate-after-getting-national-assemblys-nod"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455242/senate-clears-defence-production-authority-bill"
+        }
+      ],
+      "timestamp": "Dec 24, 7:38 PM",
+      "publishedAt": "2026-12-24T19:38:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Restructuring defence manufacturing may matter over time, but no immediate effect is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The bill cleared both houses through the normal process, with a brief exchange over the PTI request."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct effect on daily life from the main bill."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Changes oversight of major state defence manufacturers and touches small business policy."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports both the PTI senator's request and the minister's refusal."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Two outlets report the same vote with matching details."
+        }
+      }
+    }
+  ]
+}
