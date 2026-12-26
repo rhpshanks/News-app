@@ -1,0 +1,485 @@
+{
+  "generatedAt": "2026-12-26T14:28:56+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Murder case registered after TikToker found shot dead at home near Charsadda-Mardan border",
+      "summary": "AI summary: Police have opened a murder case after Reda Aman, a TikToker with more than 400,000 followers, was found shot dead at her house near the Charsadda-Mardan boundary. Her brother's complaint accuses her husband of abetting the killing; police say he was already in custody on a separate weapons charge.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053910/murder-case-registered-after-tiktoker-found-shot-dead-at-home-near-charsadda-mardan-border"
+        }
+      ],
+      "timestamp": "Dec 26, 1:52 PM",
+      "publishedAt": "2026-12-26T13:52:56+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A criminal case with no reported effect on jobs or prices."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "An individual criminal investigation with no direct bearing on institutions."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "A woman was killed at home, and the report links the case to earlier killings of women over TikTok."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No connection to investors or business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Crime reporting with no partisan framing, though the accused family's side is absent."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but the investigation is at an early stage and the allegations are untested."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
+      "summary": "AI summary: The container ship MSC Micol, with a 15.9-metre draft and capacity for 24,070 containers (TEU), has docked at Karachi's South Asia Pakistan Terminal, a record depth for the port according to the maritime minister. He said dredging had raised the port's draft limit from 15 to 16 metres.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053913/largest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal"
+        }
+      ],
+      "timestamp": "Dec 26, 1:40 PM",
+      "publishedAt": "2026-12-26T13:40:47+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Handling deeper ships can support trade volumes and port revenue."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "An infrastructure milestone with no direct effect on governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on daily life is reported."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Port capacity and diverted shipping matter directly to traders, carriers and logistics firms."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Mostly a factual account of a ship's arrival, though the minister is the only voice."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but the record claim rests on a ministerial press release."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Pakistan's strength lies in diversity: CDF",
+      "summary": "AI summary: Field Marshal Syed Asim Munir told a Christmas gathering at a Rawalpindi cathedral that Pakistan draws strength from its diversity and shared constitutional values. He acknowledged the Christian community's part in the country's development and defence, and called for interfaith harmony.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455376/pakistans-strength-lies-in-diversity-cdf"
+        }
+      ],
+      "timestamp": "Dec 26, 11:47 AM",
+      "publishedAt": "2026-12-26T11:47:27+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A ceremonial speech with no economic content."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A message of unity, with no institutional or policy change reported."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Public support for minority inclusion from a senior figure can encourage interfaith harmony."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Nothing relevant to investors is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Coverage of a religious occasion with no party-political framing, though no independent voice appears."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, as Business Recorder's article pages refuse automated fetches."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Karachi braces for colder weather as temperatures expected to dip further",
+      "summary": "AI summary: The Met Office expects dry days and cold nights in Karachi, with no rain forecast and minimum temperatures of about 8 to 9 degrees Celsius early next week. Low temperatures were also recorded on Saturday morning in other cities, including Quetta and Gilgit.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696562-karachi-braces-for-colder-weather-as-temperatures-expected-to-dip-further"
+        }
+      ],
+      "timestamp": "Dec 26, 10:50 AM",
+      "publishedAt": "2026-12-26T10:50:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A routine forecast with no reported effect on business activity."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Weather reporting with no bearing on governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Colder nights call for some care, but no disruption or harm is reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No market development is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A weather report with no political framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but some of the temperature figures in the report look inconsistent with each other."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "US warship spotted off Cuba as fears of military strike mount",
+      "summary": "AI summary: Reuters says it verified footage filmed by a cruise passenger on December 24 showing the US Navy ship Hershel \"Woody\" Williams about 12 km off Cuba's coast. The sighting comes amid hints from the Trump administration of a possible invasion; neither US Southern Command nor Cuba's embassy responded to questions.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053899/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount"
+        }
+      ],
+      "timestamp": "Dec 26, 10:44 AM",
+      "publishedAt": "2026-12-26T10:44:42+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Cuba's fuel crisis is described, but no effect on Pakistan's economy is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A tension abroad with no direct bearing on governance in Pakistan."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "The prospect of military action raises safety concerns for civilians in Cuba, already facing an economic crisis."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "A US-Cuba conflict would be a geopolitical risk for global markets, though none is confirmed."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Notes that both governments were approached for comment; unrelated to domestic politics."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read and the footage was verified by Reuters, but the ship's purpose is unknown."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Pakistan hopes new year will bring 'good news' on Gulf ceasefire",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif told a Christmas ceremony in Islamabad that he hopes the new year will bring a Gulf ceasefire, and said Pakistan would keep pressing for dialogue and de-escalation. He credited partner countries and Field Marshal Asim Munir for their part in US-Iran mediation.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696561-pakistan-hopes-new-year-will-bring-breakthrough-on-gulf-ceasefire"
+        }
+      ],
+      "timestamp": "Dec 26, 10:16 AM",
+      "publishedAt": "2026-12-26T10:16:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A ceasefire could ease trade pressure, but only a hope is expressed so far."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Continues an existing diplomatic position, with no new agreement announced."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate change to public safety or daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Gulf stability affects energy and shipping, although no concrete progress is reported."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Only the prime minister is quoted, and his praise for Pakistan's mediation goes unexamined."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it is a single-source account of one speech."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "World rallies behind Pakistan after deadly KP bombing",
+      "summary": "AI summary: Governments and bodies including Saudi Arabia, Iran, China, Russia, Turkiye, the UK, the UN and the OIC have condemned Thursday's suicide bombing at a funeral in Bara, Khyber district. Dawn reports that at least 22 people were killed and 51 injured at the funeral of a mediator who had been in talks with militants.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2053852/world-rallies-behind-pakistan-after-deadly-kp-bombing"
+        }
+      ],
+      "timestamp": "Dec 26, 7:58 AM",
+      "publishedAt": "2026-12-26T07:58:25+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct economic effect is reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Diplomatic support is broad, but the killing of a mediator and an attack on his funeral point to serious instability in KP."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Heavy loss of life and injury among mourners."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Security conditions in KP can weigh on investor sentiment."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A compilation of attributed foreign statements that favours no domestic side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read and the statements are attributed, but casualty figures may still change."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "EU condemns KP suicide bomb blast",
+      "summary": "AI summary: The European Union's diplomatic service has condemned the suicide attack on mourners at a funeral in northwestern Pakistan and offered condolences to the victims' families. It called for restraint and dialogue to prevent further violence.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455374/eu-condemns-kp-suicide-bomb-blast"
+        }
+      ],
+      "timestamp": "Dec 26, 5:16 AM",
+      "publishedAt": "2026-12-26T05:16:28+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A diplomatic statement with no economic measures."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "The statement is supportive, but the attack behind it reflects continuing instability in KP."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Concerns a deadly attack on civilians at a funeral."
+        },
+        "market": {
+          "value": "low",
+          "reason": "The statement itself carries no market development."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relays an EU statement without favouring any domestic side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, as Business Recorder's article pages refuse automated fetches."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "LHC declares PFA's regulation 4 unconstitutional",
+      "summary": "AI summary: The Lahore High Court has struck down a 2017 Punjab Food Authority regulation that let officials destroy seized food without a proper hearing or independent check. It told the authority to review its rules, preferably within 90 days, while allowing for urgent action where public health is at imminent risk.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455365/lhc-declares-pfas-regulation-4-unconstitutional"
+        }
+      ],
+      "timestamp": "Dec 26, 5:16 AM",
+      "publishedAt": "2026-12-26T05:16:27+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Food businesses gain protection against losing stock without due process."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "Judicial review of a regulator's powers reinforces legal safeguards."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Fairer procedure is balanced against food safety, with an exception kept for urgent health threats."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to food producers, traders and retailers operating in Punjab."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Sets out the court's reasoning without partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, as Business Recorder's article pages refuse automated fetches."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "PM reaffirms commitment to empowering youth",
+      "summary": "AI summary: Speaking to students at Jinnah's mausoleum in Karachi, Prime Minister Shehbaz Sharif said the government would direct national resources towards skills and opportunities for young people, including in AI, IT and small business. He also said the country must acknowledge its shortcomings along with its successes.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455340/pm-reaffirms-commitment-to-empowering-youth"
+        }
+      ],
+      "timestamp": "Dec 26, 5:16 AM",
+      "publishedAt": "2026-12-26T05:16:27+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Skills investment could help employment, but no funding or programme is detailed."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A restated commitment with no institutional change."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Encouraging in tone, with no concrete measure for young people reported yet."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No specific policy or budget for investors to act on."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Relays the prime minister's pledges from the state news agency without any other view."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, as Business Recorder's article pages refuse automated fetches."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Dense fog closes several motorway sections as snowfall hits northern areas",
+      "summary": "AI summary: Fog shut stretches of the M-2, M-3, M-4 and M-11 motorways on Friday, while heavy snow closed connecting roads in upper Astore, where food and fodder shortages were reported. Rescue officials said lightning killed two young men and injured another in Narowal district.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696514-snowfall-cuts-off-northern-areas-fog-shuts-motorways-lightning-kills-two"
+        }
+      ],
+      "timestamp": "Dec 25, 9:27 PM",
+      "publishedAt": "2026-12-25T21:27:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Closed motorways and cut-off roads disrupt transport and local supplies."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Weather disruption with no direct effect on governance."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Two deaths, travel hazards and reported shortages in snowbound areas."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Motorway closures matter to freight and logistics, though they are likely to be temporary."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Weather and safety reporting with no partisan framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read with officials cited, but the reported shortages carry no named source."
+        }
+      }
+    },
+    {
+      "id": 12,
+      "headline": "In pictures: Christmas joy sweeps across Pakistan",
+      "summary": "AI summary: A photo gallery shows Christian communities marking Christmas with services and decorated churches in cities including Karachi, Lahore, Islamabad, Quetta and Peshawar. Geo News reports that special security was arranged around churches and other sensitive sites.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696505-in-pictures-christmas-joy-sweeps-across-pakistan"
+        }
+      ],
+      "timestamp": "Dec 25, 7:26 PM",
+      "publishedAt": "2026-12-25T19:26:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Festive coverage with no reported economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A religious celebration with no bearing on governance."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Shows communities celebrating openly across several cities."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No market development is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A photo feature with no political framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full page read, but it is mainly captions with little detail."
+        }
+      }
+    }
+  ]
+}
