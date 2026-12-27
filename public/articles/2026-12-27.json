@@ -1,0 +1,341 @@
+{
+  "generatedAt": "2026-12-27T17:43:49+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Bilawal addresses gathering marking Benazir Bhutto's 19th death anniversary in Larkana",
+      "summary": "AI summary: PPP Chairman Bilawal Bhutto Zardari took the stage at Garhi Khuda Bakhsh in Larkana as the party marked 19 years since former prime minister Benazir Bhutto's death. President Asif Ali Zardari was among those present; both outlets were still updating their reports and had not yet carried what he said.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696694-bilawal-addresses-gathering-marking-benazir-bhuttos-19th-death-anniversary-in-larkana"
+        },
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054154/bilawal-addresses-garhi-khuda-bakhsh-gathering-on-benazirs-19th-death-anniversary"
+        }
+      ],
+      "timestamp": "Dec 27, 5:33 PM",
+      "publishedAt": "2026-12-27T17:33:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A commemorative rally with no reported economic content."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "An annual party event; no policy or institutional change is reported."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No effect on public safety or daily life is reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Nothing relevant to investors is reported so far."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Brief factual reports of an event, with no argument made for any side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Two outlets confirm the event, but both reports are early and omit the speech itself."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Chenab at Punjab's Marala and Khanki in low flood after rains, release of water from India",
+      "summary": "AI summary: The Chenab reached low flood level at the Marala and Khanki headworks on Sunday, which Dawn attributes to rainfall and water released from India's Salal Dam. The Flood Forecasting Division said flow at Marala had begun to ease by 4pm, while a Punjab irrigation official said conditions were not yet dangerous but could worsen.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054143/chenab-at-punjabs-marala-and-khanki-in-low-flood-after-rains-release-of-water-from-india"
+        }
+      ],
+      "timestamp": "Dec 27, 5:12 PM",
+      "publishedAt": "2026-12-27T17:12:10+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No crop, property or business losses are reported at the low flood level."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "It touches on the stalled water treaty with India, but reports no new change to governance."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Riverside communities face a flood risk that an official said could grow."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "River flows and the water dispute matter to agriculture, though no disruption is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Relies on flood data and officials without favouring a domestic political side; no Indian official is quoted."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read with specific flow data, but it is one outlet and conditions are changing."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Wave of US military aircraft positioning near Cuba: analysis",
+      "summary": "AI summary: An AFP review of flight data found at least 22 US tanker aircraft moved to Florida within a day, along with search and rescue planes sent to the Florida Keys. US Southern Command would not explain the movements; President Trump said he would decide in the coming weeks whether military action is needed, and Cuba's president said his country does not seek confrontation but is ready to resist.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054149/wave-of-us-military-aircraft-positioning-near-cuba-analysis"
+        }
+      ],
+      "timestamp": "Dec 27, 4:31 PM",
+      "publishedAt": "2026-12-27T16:31:08+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No direct effect on jobs or prices is reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "The buildup and talk of possible military action point to rising instability between the US and Cuba."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "A possible armed conflict would put civilians at risk."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Geopolitical tension can unsettle markets, though no market reaction is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A foreign affairs report that carries both US and Cuban positions and takes no domestic side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read and based on flight data, but the purpose of the movements is unconfirmed."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Pakistan Army rescues 19 in separate operations as snow, landslide disrupt travel in AJK",
+      "summary": "AI summary: Radio Pakistan reported that the army moved 14 snowbound travellers to safety in AJK's Leepa Valley and rescued five people from a Roads Department official's vehicle caught in a glacier-related incident. All five were injured, two of them critically, while crews worked to clear a landslide at Kundal Shahi in Lower Neelum.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054135/14-travellers-stranded-in-ajks-leepa-valley-after-heavy-snowfall-rescued-by-army-personnel-state-media"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455501/pakistan-army-rescues-19-in-separate-operations-as-snow-landslide-disrupt-travel-in-ajk"
+        }
+      ],
+      "timestamp": "Dec 27, 3:43 PM",
+      "publishedAt": "2026-12-27T15:43:27+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Road closures affect local travel and tourism, but no wider economic loss is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "An emergency response with no bearing on institutional stability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "The rescues succeeded, but five people were hurt and winter hazards are still stranding travellers."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Local weather disruption with little relevance to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Factual rescue reporting with no partisan framing, though it draws mainly on state media."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Two outlets agree on the details, but both rely on the same Radio Pakistan report."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Bilawal calls for constitutional supremacy on Benazir Bhutto's 19th death anniversary",
+      "summary": "AI summary: In a message for the anniversary of Benazir Bhutto's assassination, PPP Chairman Bilawal Bhutto Zardari urged unity, dialogue and democratic consensus in response to polarisation, economic strain and terrorism. He also backed constitutional supremacy and provincial autonomy, and said jobs, health and education should be national priorities.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696673-bilawal-calls-for-constitutional-supremacy-on-benazir-bhuttos-19th-death-anniversary"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455500/bilawal-calls-for-unity-dialogue-to-tackle-political-polarisation-economic-woes"
+        }
+      ],
+      "timestamp": "Dec 27, 1:05 PM",
+      "publishedAt": "2026-12-27T13:05:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Economic hardship is mentioned, but no measure is announced."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A call for dialogue and consensus, with no concrete political step attached."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Welfare priorities are named without any policy that would change daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "A commemorative message with no business or market detail."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Reports a tribute message; it has no critical voice, but it does not argue for or against the government."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Two outlets carry matching accounts, though one was read only as a feed excerpt."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Parliament to decide all matters concerning new provinces, says minister",
+      "summary": "AI summary: Minister of State for Interior Talal Chaudhry told Geo News that any move to create new provinces would go through parliament, by consensus and within the Constitution. He said remarks by individuals should not be taken as party policy and that his own party would discuss the matter separately.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696682-parliament-to-decide-all-matters-concerning-new-provinces-says-minister"
+        }
+      ],
+      "timestamp": "Dec 27, 11:36 AM",
+      "publishedAt": "2026-12-27T11:36:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No proposal or economic consequence is set out."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "New provinces would be a major change, but the minister describes only a process, not a decision."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on the public is reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "The discussion is at an early stage, with nothing for businesses to act on."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The minister is the only person quoted, but the report notes that there is opposition to dividing Sindh."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Full article read, but it rests on one interview."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "KP records 1,740 terrorism-related incidents in 2026, 549 police personnel and civilians killed",
+      "summary": "AI summary: Khyber Pakhtunkhwa police said in their annual report that 1,740 terrorism-related incidents up to December 15 killed 254 police personnel and 295 civilians. The force said it thwarted about 60% of 588 attacks on police and that 504 militants were killed in operations; Geo noted that independent monitors disagree on whether violence rose or fell.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696661-terror-takes-a-devastating-toll-on-kp-in-2026-claiming-549-lives-in-1740-incidents"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455487/kp-records-1740-terrorism-related-incidents-in-2026-549-police-personnel-and-civilians-killed"
+        }
+      ],
+      "timestamp": "Dec 27, 5:18 AM",
+      "publishedAt": "2026-12-27T05:18:33+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Sustained violence and extortion cases weigh on business activity in the province."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Persistent attacks strain the province, where Geo reports governor's rule was imposed over counterterrorism failings."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Hundreds of deaths and about 1,400 injuries show a severe toll on public safety."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Provincial security affects investment risk, though no specific market effect is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Police figures are attributed, and one outlet sets them against independent data."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Two outlets match on the figures, but both draw on the same police report."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Karachi records season's lowest temp of 11°C",
+      "summary": "AI summary: Karachi's temperature dropped to 11°C on Saturday, its lowest of the winter so far, according to the Met Office, which expects Monday's low to be between 8°C and 10°C. The department said a 0°C reading that briefly showed on its website was a technical fault.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455472/karachi-records-seasons-lowest-temp-of-11c"
+        }
+      ],
+      "timestamp": "Dec 27, 2:08 AM",
+      "publishedAt": "2026-12-27T02:08:36+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No effect on business or prices is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A weather report with no political content."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Nights are getting colder, but no harm or disruption is reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Routine seasonal weather with little relevance to investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A factual weather report with no political framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on a detailed feed excerpt citing the Met Office, not the full article."
+        }
+      }
+    }
+  ]
+}
