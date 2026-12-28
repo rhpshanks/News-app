@@ -1,0 +1,485 @@
+{
+  "generatedAt": "2026-12-28T10:44:42+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Ousted Bangladesh PM Sheikh Hasina nears border for risky return as deadly violence erupts",
+      "summary": "AI summary: Reuters, carried by Dawn, reports that Sheikh Hasina flew to Kolkata and set off for the Benapole crossing, planning to re-enter Bangladesh despite a death sentence there. Violence broke out before her arrival: a hospital director reported at least one death near Gopalganj, a police officer was shot dead in Jashore, and more than 1,500 security personnel were posted at the crossing.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054337/ousted-bangladesh-pm-sheikh-hasina-nears-border-for-risky-return-as-deadly-violence-erupts"
+        }
+      ],
+      "timestamp": "Dec 28, 10:33 AM",
+      "publishedAt": "2026-12-28T10:33:10+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Bangladesh Railway cancelled 27 train services and a main land port is under heavy security."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "A sentenced former leader's attempted return is setting off clashes and a major security deployment in Bangladesh."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Deaths, bullet injuries and crude bomb blasts are reported."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Unrest in a sizeable South Asian economy matters to regional investors, though no direct effect on Pakistan is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Awami League figures and Bangladeshi officials are both represented, and the story does not concern Pakistan's government or opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The agency had a witness on the ground, but events are still unfolding and the death toll is not consolidated."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "3 killed, over 290 rescued amid AJK snowfall",
+      "summary": "AI summary: Dawn reports at least three deaths in 24 hours of snow and landslide accidents in AJK, including two tourists from Sargodha whose pickup was hit by a boulder, and one man is missing after a bridge over the Neelum River collapsed. A disaster authority report covering a longer period counts four deaths and 296 people rescued, and a committee has three days to explain the bridge collapse.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054292/3-killed-over-290-rescued-amid-ajk-snowfall"
+        }
+      ],
+      "timestamp": "Dec 28, 9:34 AM",
+      "publishedAt": "2026-12-28T09:34:36+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "A bridge, homes and shops were destroyed or damaged in the region."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "An inquiry into the bridge collapse was ordered, with no wider effect on governance reported."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "People were killed, injured and stranded, and homes were lost."
+        },
+        "market": {
+          "value": "low",
+          "reason": "The damage is local, with no wider business effect reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A factual account of the emergency that relies on disaster officials without praising or criticising them."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Detailed figures come from named officials, but the tolls cover different time periods and only one outlet is used."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Kabul hasn't pulled out of Pakistan peace talks, says Muttaqi",
+      "summary": "AI summary: Taliban Foreign Minister Amir Khan Muttaqi told Al Jazeera that Afghanistan is still open to talks with Pakistan, though he rejected Islamabad's demands as unworkable. He welcomed mediation by Qatar, Turkiye and Saudi Arabia and said Kabul was prepared to defend itself; the two sides give conflicting accounts of recent cross-border strikes.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054299/kabul-hasnt-pulled-out-of-pakistan-peace-talks-says-muttaqi"
+        }
+      ],
+      "timestamp": "Dec 28, 7:36 AM",
+      "publishedAt": "2026-12-28T07:36:32+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No trade or border commerce measures are reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Talks remain formally open, but Kabul rejects Pakistan's demands and both sides report recent strikes."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "The report describes recent civilian deaths and continuing insecurity along the border."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Pakistan-Afghanistan tension affects security risk and border trade, though no new measure is announced."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Muttaqi's claims are attributed to him and Pakistan's accusations appear as background, though no fresh response from Islamabad is included."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The interview remarks are clearly sourced, but casualty claims are disputed and one outlet is used."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Economy better placed to sustain growth: SBP chief",
+      "summary": "AI summary: State Bank Governor Jameel Ahmed told Dawn that Pakistan can now grow without upsetting economic stability, provided it relies more on investment, manufacturing and exports than on consumption. The central bank projects growth of 3.5% to 4.5%, and he said the current account deficit had shrunk to about $399 million in FY26 from $17.5 billion in FY22.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054298/economy-better-placed-to-sustain-growth-sbp-chief"
+        }
+      ],
+      "timestamp": "Dec 28, 7:24 AM",
+      "publishedAt": "2026-12-28T07:24:47+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "The governor points to steadier growth and a much smaller external deficit."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The interview covers economic management and reports no institutional change."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Growth could support incomes, but no direct change to daily life is reported."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Central bank projections on growth, imports, remittances and debt bear directly on investment decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "An interview with the central bank chief that also cites IMF and ADB forecasts; no critics are quoted, but it does not argue for a political side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The figures come from the central bank governor, but this is one interview without independent economists."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Naqvi pays surprise visit to Islamabad Airport",
+      "summary": "AI summary: Interior Minister Mohsin Naqvi made an unannounced visit to Islamabad's airport on Sunday to look at immigration procedures and speak with passengers, according to a private TV channel cited by Business Recorder. The report says most passengers described the process as quick and that Naqvi commended the counter staff.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455560/naqvi-pays-surprise-visit-to-islamabad-airport"
+        }
+      ],
+      "timestamp": "Dec 28, 5:03 AM",
+      "publishedAt": "2026-12-28T05:03:56+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No spending, staffing or business measure is announced."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine ministerial inspection with no policy change reported."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Passengers reportedly described smooth service, but no actual change to it is announced."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Nothing in the report bears on investment or business decisions."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "It relays praise for a minister's department without any independent or critical view."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The event is simple, but the reading rests on a feed excerpt that itself cites another channel."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "TikToker Nadeem booked for anti-state propaganda",
+      "summary": "AI summary: The National Cyber Crime Investigation Agency has registered a case against TikToker Nadeem Mubarak over alleged misleading claims about state institutions, including that he was offered Rs1 million a day to promote an official narrative on Balochistan. A second case alleges that people at his Lahore home attacked a raiding team and helped him escape; the excerpt carries no response from him.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455557/tiktoker-nadeem-booked-for-anti-state-propaganda"
+        }
+      ],
+      "timestamp": "Dec 28, 5:03 AM",
+      "publishedAt": "2026-12-28T05:03:56+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No effect on jobs, prices or business activity is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A criminal case against an individual, with no institutional change reported."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "The case involves an alleged assault on officers and may make people more cautious about online speech."
+        },
+        "market": {
+          "value": "low",
+          "reason": "The case has no reported bearing on markets or business."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "The excerpt gives only the agency's allegations, with no reply from the accused or independent comment."
+        },
+        "confidence": {
+          "value": "low",
+          "reason": "Based on a feed excerpt with one side's unproven allegations."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Maryam pays tribute to Benazir Bhutto",
+      "summary": "AI summary: Punjab Chief Minister Maryam Nawaz marked the 19th anniversary of Benazir Bhutto's death with a message calling her a symbol of courage for Pakistani women. She also commended the former prime minister's efforts to encourage tolerance in politics.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455558/maryam-pays-tribute-to-benazir-bhutto"
+        }
+      ],
+      "timestamp": "Dec 28, 5:03 AM",
+      "publishedAt": "2026-12-28T05:03:56+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A commemorative message with no economic content."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A courteous tribute across party lines, with no policy or institutional effect."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "The message praises women's role in public life but changes nothing in practice."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Nothing relevant to investors is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A short report of a tribute to a leader of another party, with no argument for any side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The message is straightforward, but the reading is based on a feed excerpt."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Four POs killed near Punjab-Balochistan border",
+      "summary": "AI summary: Punjab's Crime Control Department said its officers killed four wanted men in an exchange of fire near Rakni in Balochistan's Barkhan district, and that three others escaped. Its spokesperson said the group opened fire when told to stop at a checkpoint and linked it to an extortion and contract killing network; the excerpt includes no independent confirmation.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455559/four-pos-killed-near-punjab-balochistan-border"
+        }
+      ],
+      "timestamp": "Dec 28, 5:03 AM",
+      "publishedAt": "2026-12-28T05:03:56+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The alleged extortion network affects businesses, but no measurable economic effect is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A police operation with no reported change to institutions or governance."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Four people died and three armed suspects are reportedly still at large."
+        },
+        "market": {
+          "value": "low",
+          "reason": "A local crime story with limited relevance to business decisions."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The account comes only from the police, but it is a crime report attributed to a spokesperson and makes no political case."
+        },
+        "confidence": {
+          "value": "low",
+          "reason": "Based on a feed excerpt that carries only the police version of a deadly shooting."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "5.6-magnitude earthquake jolts Lower Dir, Malakand, adjoining areas; no casualties reported",
+      "summary": "AI summary: A 5.6-magnitude earthquake centred in Afghanistan's Hindu Kush region shook parts of Khyber Pakhtunkhwa early on Monday, including Lower Dir, Malakand, Peshawar and Swat. Pakistan's seismic monitoring centre put its depth at 225 km, and Geo had no reports of casualties or damage when it published.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696737-56-magnitude-earthquake-jolts-lower-dir-malakand-and-adjoining-areas"
+        }
+      ],
+      "timestamp": "Dec 28, 4:01 AM",
+      "publishedAt": "2026-12-28T04:01:57+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No damage to property or business was reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A natural event with no governance effect reported."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Residents were alarmed and left their homes, but no harm was reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No damage or disruption relevant to business is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A factual report based on official seismic readings."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Magnitude and depth come from the official monitor, but the no-damage report is early and one outlet is used."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "Asif hits back at Bilawal over sharp rhetoric, says bloodshed cannot solve political problems",
+      "summary": "AI summary: Defence Minister Khawaja Asif criticised PPP Chairman Bilawal Bhutto Zardari's remarks on new provinces, saying the country could not afford more emotional rhetoric and that new provinces would be administrative units, not a division of Pakistan. Information Minister Attaullah Tarar called the PPP a valued coalition partner but said the anniversary should have focused on Benazir Bhutto's services.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696728-asif-hits-back-at-bilawal-warns-that-bloodshed-cannot-solve-political-problems"
+        }
+      ],
+      "timestamp": "Dec 28, 12:34 AM",
+      "publishedAt": "2026-12-28T00:34:38+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No economic measure is discussed."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Ministers are publicly at odds with a coalition partner over the sensitive question of new provinces."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "The exchange is verbal, with no reported effect on daily life or safety."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Strain within the ruling coalition can matter to investors, though no policy change is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The report centres on two ministers and paraphrases Bilawal without a PPP reply, but the dispute is between coalition partners and the claims are attributed."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The remarks are clearly attributed, but the report carries mainly one side and one outlet is used."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Pakistan, five countries warn Ethiopia border could become new flashpoint in Sudan war",
+      "summary": "AI summary: Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye issued a joint statement voicing concern that armed elements linked to the Rapid Support Forces were crossing into Sudan from Ethiopia. They urged neighbouring states to secure their borders and backed a Sudanese-led settlement; Ethiopia has rejected Sudan's allegation that the fighters are gathering on its territory.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696726-pakistan-five-countries-warn-ethiopia-border-could-become-new-flashpoint-in-sudan-war"
+        }
+      ],
+      "timestamp": "Dec 28, 12:23 AM",
+      "publishedAt": "2026-12-28T00:23:22+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No trade or economic measure is reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "The six states warn of a military escalation that could widen Sudan's war."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Further fighting would add to the danger facing civilians in the region."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No direct effect on Pakistani markets or business is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The joint statement is attributed and Ethiopia's denial is included."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The statement was issued by the Foreign Office, but the battlefield claims could not be verified by Reuters."
+        }
+      }
+    },
+    {
+      "id": 12,
+      "headline": "'Jugular vein': President Zardari vows Karachi can't be separated from Sindh come what may",
+      "summary": "AI summary: President Asif Ali Zardari told a Larkana gathering marking Benazir Bhutto's death anniversary that he would never sign a law dividing Sindh, while adding that dialogue on new provinces was under way. PPP Chairman Bilawal Bhutto Zardari said his party would not allow a new province in Sindh and questioned whether new provinces would curb inflation or terrorism.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696694-jugular-vein-president-zardari-vows-karachi-cant-be-separated-from-sindh-come-what-may"
+        }
+      ],
+      "timestamp": "Dec 27, 5:33 PM",
+      "publishedAt": "2026-12-27T17:33:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Inflation is mentioned as an argument, but no economic measure is reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "The president vows to block any law dividing Sindh, sharpening a constitutional dispute over new provinces."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No immediate effect on public safety or daily life is reported."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Karachi's status matters to business, though no actual change is under way."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The speeches are attributed and carry no reply, but the dispute does not divide neatly between government and opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The speeches are reported in detail, but by one outlet and without a response from other parties."
+        }
+      }
+    }
+  ]
+}
