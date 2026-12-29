@@ -1,0 +1,413 @@
+{
+  "generatedAt": "2026-12-29T11:46:01+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "'Staged event': Bangladesh raises concern over possible India role in Sheikh Hasina's return bid",
+      "summary": "AI summary: Bangladesh's foreign ministry said on Tuesday that Sheikh Hasina's appearance on the Indian side of the Benapole-Petrapole crossing looked staged and may have been helped by Indian authorities, AFP reports via Dawn. Dhaka again pressed for her extradition, which New Delhi says is still under legal review; India's foreign ministry had not yet replied to a request for comment.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054539/staged-event-bangladesh-raises-concern-over-possible-india-role-in-sheikh-hasinas-return-bid"
+        }
+      ],
+      "timestamp": "Dec 29, 11:27 AM",
+      "publishedAt": "2026-12-29T11:27:59+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No trade or business measure is reported as part of the dispute."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Dhaka is openly questioning India's conduct over a convicted former leader, straining ties further."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "This report covers a diplomatic exchange and describes no new harm to the public."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No commercial effect is reported and Pakistan is not directly involved."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Dhaka's allegation is attributed and India's known position is included; Pakistan's politics do not feature."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The ministry's statement is clearly sourced, but India had not responded and one agency report is used."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Pakistan monitors developments in Cuba as Havana remains defiant despite threats of further US attacks",
+      "summary": "AI summary: Pakistan's Foreign Office told Dawn it is closely following events in Cuba after the United States bombed a naval shipyard in Havana, which President Trump said held drones and torpedoes. AFP reports that officials counted one person injured, that Cuba is cutting diplomatic ties with Washington, and that the UN Security Council was due to hold an emergency meeting.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054537/pakistan-monitors-developments-in-cuba-as-havana-remains-defiant-despite-threats-of-further-us-attacks"
+        }
+      ],
+      "timestamp": "Dec 29, 11:05 AM",
+      "publishedAt": "2026-12-29T11:05:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The report gives no figures or measures affecting trade, prices or jobs."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "A direct strike, talk of toppling a government and a break in diplomatic ties all point to instability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "One injury is reported and Havana residents face the threat of further attacks."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "A new military confrontation involving the US raises global risk, though no market effect is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "US, Cuban and third-country positions are all given, and Pakistan's role is limited to a neutral comment."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Agency reporting with named sources, but events are still moving and US claims about the site are unproven."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Pakistan-made MG vehicles head to Bangladesh",
+      "summary": "AI summary: MG JW Automobile Pakistan says it has sent its first vehicles to Bangladesh, where they will go through testing and regulatory approval before commercial exports can begin. The company's July agreement with RANCON Auto Industries envisages 5,000 vehicles by 2029, depending on market conditions.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054462/pakistan-made-mg-vehicles-head-to-bangladesh"
+        }
+      ],
+      "timestamp": "Dec 29, 7:53 AM",
+      "publishedAt": "2026-12-29T07:53:34+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Vehicle exports would bring in foreign earnings and support local assembly if approvals come through."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A commercial shipment with no reported effect on governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No direct change to daily life or public safety is reported."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "It signals a possible new export market for the auto sector, but commercial sales have not started."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The piece relies on a company press release and does not argue for a political side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Details are specific, but they come only from the company and the shipment's size is not given."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Resolution seeks special title for Maryam",
+      "summary": "AI summary: PML-N lawmaker Falbous Christopher has submitted a Punjab Assembly resolution proposing the title \"Maryam Nawaz the Great\" for the chief minister, citing her work for religious minorities. The text credits her with the province's first official Christmas celebrations; the report does not say the resolution has been voted on.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054457/resolution-seeks-special-title-for-maryam"
+        }
+      ],
+      "timestamp": "Dec 29, 6:34 AM",
+      "publishedAt": "2026-12-29T06:34:13+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The resolution is symbolic and involves no spending or business measure."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A symbolic proposal from a ruling party member that changes no law or institution."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "It praises steps for minorities but introduces no new protection or service."
+        },
+        "market": {
+          "value": "low",
+          "reason": "There is no relevance to investment or business decisions."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "The report relays the resolution's praise for the chief minister without checking its claims or including other views."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The resolution's text is clearly attributed, but its claims are not verified and one outlet is used."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "Sans forensic exam: No audio or video can be relied upon by a court: SC",
+      "summary": "AI summary: The Supreme Court has held that courts cannot rely on audio or video recordings unless forensic examination confirms they are authentic, Business Recorder reports. The two-judge bench set aside a Punjab Service Tribunal decision against a dismissed irrigation worker accused of taking bribes, ordered his reinstatement and asked for a fresh inquiry within 45 days.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455758/sans-forensic-exam-no-audio-or-video-can-be-relied-upon-by-a-court-sc"
+        }
+      ],
+      "timestamp": "Dec 29, 5:12 AM",
+      "publishedAt": "2026-12-29T05:12:13+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The ruling concerns evidence and has no direct effect on prices or jobs."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "It sets a clearer standard for evidence and reinforces due process in official inquiries."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Stricter checks could protect people from being punished over doctored recordings."
+        },
+        "market": {
+          "value": "low",
+          "reason": "The legal principle has little immediate bearing on investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A factual account of a court judgment that favours no political side."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The ruling is described in detail, but this is based on the feed text from one outlet, not the full article page."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Mustafa Qazi made adviser to NAB chairman",
+      "summary": "AI summary: Former passports chief Mustafa Jamal Qazi has been named adviser to the chairman of the National Accountability Bureau under a notification issued on Monday, according to Business Recorder. The retired Grade 21 officer will be based in Islamabad and deal with matters relating to Sindh, where he earlier served as a commissioner.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455753/mustafa-qazi-made-adviser-to-nab-chairman"
+        }
+      ],
+      "timestamp": "Dec 29, 5:12 AM",
+      "publishedAt": "2026-12-29T05:12:13+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A single appointment with no reported economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A staffing decision at the accountability body, with no policy change reported."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "No effect on public services or safety is reported."
+        },
+        "market": {
+          "value": "low",
+          "reason": "The appointment carries no direct signal for business."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A brief notice of an appointment with no praise or criticism."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "It cites an official notification, but only a short feed item from one outlet was available."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Security forces eliminate three Fitna al-Khawarij terrorists in Hangu IBO",
+      "summary": "AI summary: Security sources cited by Geo News said forces killed three militants in an intelligence-based operation in Ghalochina village in Hangu, Khyber Pakhtunkhwa, and that several others were injured. The prime minister, president and interior minister praised the operation; the report also cites provincial police figures of 549 people killed in militant violence this year up to December 15.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696838-security-forces-eliminate-three-fitna-al-khawarij-terrorists-in-hangu-operation"
+        }
+      ],
+      "timestamp": "Dec 29, 12:39 AM",
+      "publishedAt": "2026-12-29T00:39:21+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No effect on business or infrastructure is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A continuation of existing security operations, with no change in policy reported."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "The operation and the police casualty figures point to continuing insecurity for people in the province."
+        },
+        "market": {
+          "value": "low",
+          "reason": "A local operation with no direct business effect reported."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "It relies on security sources and officials' praise, with no independent account of the operation."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The official claims are clearly presented, but they are not independently verified and one outlet is used."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Diplomatic row erupts between climate change minister and Pakistan High Commission in London",
+      "summary": "AI summary: Geo News reports a dispute over Climate Change Minister Musadik Malik's December trip to a conference at Windsor Castle, with ministry sources saying Pakistan's High Commission in London gave him no briefing and poor support. The mission rejected this and said protocol was followed, while Foreign Office sources called the claims inaccurate and exaggerated.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696827-diplomatic-row-erupts-between-climate-change-minister-and-pakistan-high-commission-in-london"
+        }
+      ],
+      "timestamp": "Dec 28, 11:08 PM",
+      "publishedAt": "2026-12-28T23:08:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The dispute is about visit arrangements and has no reported economic effect."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "It shows friction between two arms of government, but no wider consequence is reported."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "There is no direct effect on the public."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Nothing in the report bears on business or investment."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Both the ministry's complaints and the mission's rebuttal are included."
+        },
+        "confidence": {
+          "value": "low",
+          "reason": "The two accounts conflict and rest largely on unnamed sources."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Pakistan links 'meaningful talks' with Taliban regime to verifiable action against terrorists",
+      "summary": "AI summary: Responding to Afghan minister Amir Khan Muttaqi's recent interview, Pakistan's Foreign Office said it still wants dialogue but that progress depends on verifiable steps by Kabul against groups such as the TTP and BLA. Geo News and Business Recorder report that it cited UN monitoring reports and said Pakistan reserves the right to defend itself; Muttaqi had called Islamabad's demands impossible to implement.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696816-meaningful-progress-in-talks-requires-verifiable-action-against-terrorists-islamabad-tells-taliban-regime"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455756/pakistan-wants-peaceful-relations-with-afghanistan-national-security-territorial-integrity-non-negotiable-fo"
+        }
+      ],
+      "timestamp": "Dec 28, 8:18 PM",
+      "publishedAt": "2026-12-28T20:18:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No trade or border commerce measure is announced."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Both sides say they are open to talks, but their public positions remain far apart."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "The dispute centres on militant violence that continues to threaten people in Pakistan."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relations with Kabul affect security risk and border trade, though nothing new is announced."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Mainly a report of the official position, attributed throughout, with Muttaqi's opposing view summarised."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "Two outlets carry matching details of the same on-record statement, though its underlying claims are not independently tested."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "Bilawal calls for 'historic devolution' of power to end controversy over new provinces",
+      "summary": "AI summary: Speaking at a hospital groundbreaking in Larkana, PPP Chairman Bilawal Bhutto Zardari questioned calls for new provinces and urged agreement on one local government system for the whole country. Geo News and Business Recorder report that he pressed the Centre to fully implement the 18th Amendment and share more revenue, claiming provinces get 37% of resources instead of the 57% due under the NFC formula.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696801-bilawal-calls-for-historic-devolution-of-power-to-end-controversy-over-new-provinces"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455763/bilawal-steps-up-criticism-of-federal-govt-asks-how-businesspeople-can-demand-the-creation-of-new-provinces"
+        }
+      ],
+      "timestamp": "Dec 28, 7:06 PM",
+      "publishedAt": "2026-12-28T19:06:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The revenue demands could matter later, but no decision has been made."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "A major party leader is openly challenging the Centre over provincial powers, taxes and new provinces."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "The event launched a 200-bed medical centre in Larkana, with further health projects described."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Disputes over levies, revenue shares and IMF targets are relevant to fiscal planning."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The remarks are attributed to him and include both criticism and an offer of consensus, though no federal reply is given."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Two outlets agree on the speech, but his financial figures are not independently checked."
+        }
+      }
+    }
+  ]
+}
