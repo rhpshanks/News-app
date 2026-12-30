@@ -1,0 +1,449 @@
+{
+  "generatedAt": "2026-12-30T11:03:19+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Trump hails 'extremely good' Cuba talks as world warns against more strikes",
+      "summary": "AI summary: President Trump said Secretary of State Rubio had held very good talks with unnamed people in Havana, a day after a US strike on a naval shipyard that Cuban officials say injured one person, AFP reports via Dawn. The UN chief urged all sides to step back, Russia and China criticised Washington, and rights groups said at least seven Cuban opposition figures have been detained since the bombing.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
+        }
+      ],
+      "timestamp": "Dec 30, 10:45 AM",
+      "publishedAt": "2026-12-30T10:45:08+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Airspace limits disrupted flights, but most were being lifted and no wider economic effect is reported."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "A direct US strike and open talk of going further leave Cuba and regional diplomacy unstable, despite the reported talks."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "One injury and several detentions are reported, and residents face the threat of more strikes."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "A US military confrontation raises global risk, though the report describes no market reaction."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "US, Cuban, UN, Russian and Chinese positions all appear; Pakistan's politics do not feature."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Agency reporting with many named voices, but the talks are described only by the US side."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions",
+      "summary": "AI summary: State Minister for Finance Bilal Azhar Kayani said deposits are safe while the government looks into reports of cyberattacks on banking services, after users reported trouble with easypaisa, JazzCash and Upaisa. The cause is unconfirmed: JazzCash denied being attacked, easypaisa cited maintenance, and the State Bank had not issued a statement.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions"
+        }
+      ],
+      "timestamp": "Dec 30, 10:00 AM",
+      "publishedAt": "2026-12-30T10:00:45+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Outages at widely used wallets interrupt payments and can dent trust in digital banking."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The government responded publicly and has a new cybersecurity task force, with no sign of institutional strain."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "People relying on mobile wallets lost access to everyday payments and face uncertainty about the cause."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Possible security problems in banking and fintech matter directly to investors and businesses."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The minister's assurance is set beside the lack of a State Bank statement and the wallets' own explanations."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Disruptions are documented, but whether a cyberattack took place remains unconfirmed."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Islamabad serves as 'mediator of choice' in major disputes: envoy",
+      "summary": "AI summary: Pakistan's ambassador in Washington, Rizwan Saeed Sheikh, said both the US and Iran turn to Islamabad as a mediator, presenting this as part of a longer diplomatic record. He was speaking at the embassy's opening of a display of rare Jinnah photographs marking the founder's 150th birth anniversary.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054716/islamabad-serves-as-mediator-of-choice-in-major-disputes-envoy"
+        }
+      ],
+      "timestamp": "Dec 30, 8:18 AM",
+      "publishedAt": "2026-12-30T08:18:11+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No trade, investment or aid measure is mentioned."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The envoy describes an existing diplomatic role and announces no new step or agreement."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "A commemorative embassy event has little direct effect on daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Ceremonial remarks carry no immediate business consequence."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Only official and invited speakers are quoted, and the envoy's claims about Pakistan's role go unchallenged."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The remarks are clearly attributed, but the mediation claim rests on the envoy's word."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Industry to get power boost for 'many years': PM",
+      "summary": "AI summary: Prime Minister Shehbaz Sharif announced that the industrial electricity tariff will drop from Rs36.82 to Rs25.20 per unit on January 1, 2027, for large, medium and small industries, and said the rate would hold for many years. Business bodies welcomed the cut, with some asking that it be all-inclusive and not temporary.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054726/industry-to-get-power-boost-for-many-years-pm"
+        }
+      ],
+      "timestamp": "Dec 30, 7:31 AM",
+      "publishedAt": "2026-12-30T07:31:25+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "A cut of about a third in the current industrial tariff would lower production costs and could support exports and jobs."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "This is an economic policy announcement with no reported change to institutions or governance."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Any gain for households would be indirect, since the cut applies to industry and not home bills."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Energy costs directly affect manufacturers, exporters and power sector finances."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Official reform figures are presented without independent checks, and no opposition or consumer voice is quoted."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The tariff figures are specific, but wider savings claims are the government's own."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "JI seeks power tariff cuts for domestic, commercial consumers",
+      "summary": "AI summary: Jamaat-e-Islami chief Hafiz Naeem ur Rehman welcomed the lower industrial power tariff but said homes and commercial users deserve similar relief. In a post on X, he called for an end to slab-based pricing, heavy taxes in bills and capacity charges, including through a review of agreements with 57 more independent power producers.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455976/ji-seeks-power-tariff-cuts-for-domestic-commercial-consumers"
+        }
+      ],
+      "timestamp": "Dec 30, 2:16 AM",
+      "publishedAt": "2026-12-30T02:16:42+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "These are demands from a political party, not adopted policy, so there is no immediate effect on bills."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The party is pressing its case through a public statement, with no new protest or confrontation reported."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Household power costs are a real concern, but nothing changes for consumers yet."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Calls to revisit power producer contracts and capacity charges are relevant to energy investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The demands are attributed to JI, which also credits the PM's industrial cut, though no government reply appears."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, which clearly reports one party leader's statement."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "Employees and contractors: KWSC reduces outstanding liabilities by Rs5.3bn",
+      "summary": "AI summary: Karachi's water utility says it has cut what it owes employees and contractors by Rs5.3 billion through financial and administrative reforms, including a move to SAP software. Its chief financial officer said more than Rs100 billion is still owed to the utility by government departments, consumers and others, and called for a review of water tariffs.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455977/employees-and-contractors-kwsc-reduces-outstanding-liabilities-by-rs53bn"
+        }
+      ],
+      "timestamp": "Dec 30, 2:16 AM",
+      "publishedAt": "2026-12-30T02:16:42+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Clearing arrears puts money owed into the hands of workers and contractors."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "The changes are administrative and limited to one city utility."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Staff benefit from cleared dues, but no change in water supply for residents is reported."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Contractors and Karachi businesses have an interest in the utility's finances and a possible tariff review."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The account relies on utility officials but also discloses large unpaid dues, and makes no party political case."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, with figures supplied by the utility itself."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "Ahsan calls on Bangladesh PM",
+      "summary": "AI summary: Planning Minister Ahsan Iqbal met Bangladesh Prime Minister Tarique Rahman and conveyed Pakistan's solidarity on the first death anniversary of former prime minister Khaleda Zia. He also restated Islamabad's wish for closer ties and represented Pakistan at a memorial ceremony in Dhaka attended by ministers from several South Asian countries.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455971/ahsan-calls-on-bangladesh-pm"
+        }
+      ],
+      "timestamp": "Dec 30, 2:16 AM",
+      "publishedAt": "2026-12-30T02:16:42+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No trade or investment agreement is reported from the visit."
+        },
+        "political": {
+          "value": "positive",
+          "reason": "High-level contact supports warmer relations between Islamabad and Dhaka."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "A diplomatic and commemorative visit has little direct effect on the public."
+        },
+        "market": {
+          "value": "low",
+          "reason": "No commercial outcome is mentioned."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A plain account of a diplomatic visit that makes no domestic political argument."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, though the meeting and attendees are clearly described."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Banks to remain closed for public dealing on Jan 1: SBP",
+      "summary": "AI summary: The State Bank of Pakistan says banks, development finance institutions and microfinance banks will not deal with the public on Friday, January 1, 2027. Staff will still report to work so that year-end financial procedures can be completed.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696916-sbp-announces-bank-holiday-on-january-1"
+        }
+      ],
+      "timestamp": "Dec 29, 7:31 PM",
+      "publishedAt": "2026-12-29T19:31:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A planned one-day closure for year-end accounts has little lasting effect on business."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "This is a routine administrative notice from the central bank."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Customers may need to plan branch visits around the day, a minor inconvenience."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Businesses need to schedule branch transactions around the closure."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A factual public notice with no political framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "A specific, dated announcement attributed directly to the central bank and read in full."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Violence-linked deaths hit 11-year high in 2026: report",
+      "summary": "AI summary: The Center for Research and Security Studies counted 3,801 violence-linked deaths in Pakistan in 2026, up 11% on 2025 and the most since 2015, Geo reports. The think tank says over 62% of those killed were militants, while Balochistan recorded the highest toll at 1,926 and civilians made up most of the injured.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696890-pakistan-records-3801-violence-related-deaths-in-2026-highest-in-over-a-decade"
+        }
+      ],
+      "timestamp": "Dec 29, 4:58 PM",
+      "publishedAt": "2026-12-29T16:58:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The report does not measure economic losses, though insecurity can weigh on activity in affected areas."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "A sixth straight yearly rise in deaths points to deepening security strain, especially in Balochistan and Khyber Pakhtunkhwa."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Thousands were killed and 1,697 injured, with civilians making up 63% of the injured."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Worsening security affects investor risk, particularly for projects in Balochistan and Khyber Pakhtunkhwa."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The piece relays a think tank's data, noting both militant losses and largely reactive operations."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Figures are detailed but come from one think tank, and the article has small internal inconsistencies in its breakdown."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "Bilawal vows he won't join any plot against PM despite row with PML-N over provinces",
+      "summary": "AI summary: PPP Chairman Bilawal Bhutto-Zardari said in Larkana that he will not take part in any conspiracy against Prime Minister Shehbaz Sharif, citing the Charter of Democracy, even as the two parties differ over new provinces. He also spoke of unemployment and rising living costs, and urged government and opposition, including PTI, to work together against terrorism.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696881-bilawal-vows-he-wont-join-any-plot-against-pm-shehbaz-despite-ppp-pml-n-row-over-provinces"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455970/bilawal-wants-pm-to-complete-his-constitutional-term"
+        }
+      ],
+      "timestamp": "Dec 29, 3:56 PM",
+      "publishedAt": "2026-12-29T15:56:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "He describes economic hardship but announces no policy that would change it."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "His pledge of support for the PM's full term is steadying, but the dispute over new provinces remains open."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Joblessness and living costs are raised as concerns, with no immediate change for the public."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Signals about the government's stability matter to investors, though nothing concrete has changed."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "He both backs the PM and criticises conditions in the country, and the remarks are attributed throughout."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Two outlets match on the central pledge, but one was read only as an excerpt and no PML-N reply is included."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "headline": "Pakistan closely monitoring developments in Cuba after US strikes, says FO",
+      "summary": "AI summary: Foreign Office spokesperson Sajjad Haider Khan said Pakistan is closely following events after US strikes on military facilities in Havana, without taking a position in the brief statement. Geo reports a divided world response, with Russia, China, Mexico, Brazil and France condemning the action and Colombia backing it.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/696875-pakistan-closely-monitoring-developments-in-cuba-after-us-strikes-says-fo"
+        }
+      ],
+      "timestamp": "Dec 29, 2:20 PM",
+      "publishedAt": "2026-12-29T14:20:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "No trade or price effect is reported for Pakistan or elsewhere."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "The strikes and stated US aim of toppling the Cuban government have split world powers."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Havana residents were exposed to bombing, and the risk of further action remains."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "A new conflict involving the US adds to global risk, though no market effect is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "Pakistan's comment is neutral, and both critics and supporters of the strikes are included."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Statements are attributed to named officials, but events are still moving."
+        }
+      }
+    }
+  ]
+}
