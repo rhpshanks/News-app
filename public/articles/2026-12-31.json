@@ -1,0 +1,413 @@
+{
+  "generatedAt": "2026-12-31T10:45:10+05:00",
+  "articles": [
+    {
+      "id": 1,
+      "headline": "Trump mulling new attacks on Iran, US media reports",
+      "summary": "AI summary: Axios and The New York Times report that President Trump is weighing fresh strikes on Iran and met his national security team at Mar-a-Lago, with US officials said to be frustrated over attacks in the Strait of Hormuz and stalled talks. An unnamed US official said no decision has been made, and the White House had not responded to AFP.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054961/trump-mulling-new-attacks-on-iran-us-media-reports"
+        }
+      ],
+      "timestamp": "Dec 31, 10:20 AM",
+      "publishedAt": "2026-12-31T10:20:43+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Renewed strikes and attacks around the Strait of Hormuz would threaten shipping and energy supplies, though no figures are given."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Possible escalation in a roughly 10-month conflict, with talks stalled, points to further regional instability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "An Indian sailor was reported killed in a drone attack, and more strikes would put more lives at risk."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Hormuz security bears directly on oil and shipping, although the report describes no market reaction."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A foreign affairs report that takes no side in Pakistan's politics."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Two US outlets are cited, but they rely on unnamed officials and no decision is confirmed."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "headline": "Karachi’s prolonged dry spells defy conventional expectations this year",
+      "summary": "AI summary: Met department data show Karachi received just 2.62mm of rain from July to September 2026 against a normal of 141.8mm, even though April brought a record one-day fall for that month. The chief meteorologist linked the dry spells to El Niño and the seasonal swings to climate change, and suggested rainwater harvesting and water recycling.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054887/karachis-prolonged-dry-spells-defy-conventional-expectations-this-year"
+        }
+      ],
+      "timestamp": "Dec 31, 9:15 AM",
+      "publishedAt": "2026-12-31T09:15:39+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Poor rainfall strains water recharge and farming around the city, though the cost is not quantified."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A climate report with no direct bearing on governance or institutions."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "A near-dry monsoon and heat of up to 44.1°C add to pressure on water supply and daily life."
+        },
+        "market": {
+          "value": "low",
+          "reason": "Useful for long-term water planning, but no immediate business or investment effect is reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A data-led weather report with no political framing."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Rainfall figures come from official records, but the causes rest on one meteorologist's view."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "headline": "Zaffar Abbas retires as Dawn Editor today; Bahzad Alam takes over",
+      "summary": "AI summary: Dawn's editor Zaffar Abbas is stepping down after 16 years in the post, with Bahzad Alam Khan, who left the paper in 2022 to edit The News, succeeding him on January 1, 2027. The paper looks back on his 45-year career, including a 2019 press freedom award from the Committee to Protect Journalists.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054941/zaffar-abbas-retires-as-dawn-editor-today-bahzad-alam-takes-over"
+        }
+      ],
+      "timestamp": "Dec 31, 7:49 AM",
+      "publishedAt": "2026-12-31T07:49:34+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "A change of editor at one newspaper has no reported effect on jobs, prices or business."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A planned succession at a private media house, with no stated effect on state institutions."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Of interest to readers and journalists, but it does not change daily life or safety."
+        },
+        "market": {
+          "value": "low",
+          "reason": "An internal newsroom appointment with no investor angle reported."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The tone is warm towards the outgoing editor, but it favours neither government nor opposition."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "The appointment is clear, but this is the paper's own account of its editor, with no outside view."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "headline": "Islamabad to become ‘admin unit’ soon: Tariq",
+      "summary": "AI summary: Parliamentary Affairs Minister Tariq Fazal Chaudhry said Islamabad will soon become an empowered administrative unit with its own legislative assembly, a share of the National Finance Commission award and local taxes spent on the city. Health Minister Mustafa Kamal, at the same hepatitis C programme launch, called for smaller units across the country.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456103/islamabad-to-become-admin-unit-soon-tariq"
+        }
+      ],
+      "timestamp": "Dec 31, 6:27 AM",
+      "publishedAt": "2026-12-31T06:27:41+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Local control of taxes could help city development, but no amounts or dates are given."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "An elected assembly could widen representation, but this is a stated plan and new units are a contested subject."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Residents could gain a local voice in time, with no immediate change to services described."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Changes to tax use and finance shares would matter to businesses in the capital if they go ahead."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Only two federal ministers are quoted, and their case for the change is not tested by other voices."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, which clearly attributes the plan to named ministers."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "headline": "GB seeks Rs14.25bn additional funds for uplift projects",
+      "summary": "AI summary: Gilgit-Baltistan has asked Islamabad for an extra Rs14.25bn for development, including hydropower, solar, hospital and road schemes, according to minutes of a Planning Ministry meeting. The Finance Division said it has no money at present for the Rs9.45bn portion, while Rs4.2bn is to be considered at the mid-year review.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456105/gb-seeks-rs1425bn-additional-funds-for-uplift-projects"
+        }
+      ],
+      "timestamp": "Dec 31, 4:10 AM",
+      "publishedAt": "2026-12-31T04:10:51+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The projects would support power and construction, but most of the money is not currently available."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A routine funding negotiation between the region and the centre, with part deferred to a review."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "New hospitals and power would help residents, but delivery depends on funds not yet approved."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to contractors and energy developers, and a sign of tight federal finances."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "The report sets the region's request beside the Finance Division's refusal of immediate funds."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, though it cites meeting minutes and specific amounts."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "headline": "CM Punjab’s ‘Apni Chhat, Apna Ghar’ programme achieves major milestones",
+      "summary": "AI summary: Punjab Chief Minister Maryam Nawaz said the province's housing loan scheme has paid out Rs337.485bn to 254,793 people, from more than 1.9 million applications. By her figures, shared on X, 146,184 houses are finished and 82,777 are being built.",
+      "sources": [
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456127/cm-punjabs-apni-chhat-apna-ghar-programme-achieves-major-milestones"
+        }
+      ],
+      "timestamp": "Dec 31, 4:10 AM",
+      "publishedAt": "2026-12-31T04:10:51+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "positive",
+          "reason": "Lending on this scale would support construction work and demand for building materials."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "A progress update on an existing scheme, with no effect on institutions described."
+        },
+        "social": {
+          "value": "positive",
+          "reason": "Completed homes would improve living conditions for the families who received loans."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Relevant to the cement, construction and housing finance sectors."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "The chief minister's own figures are presented as milestones, with no independent check or critical view."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Based on the feed excerpt only, with detailed figures that come solely from the provincial government."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "headline": "New Year's Eve: Major traffic curbs, security measures announced across major cities",
+      "summary": "AI summary: Police have announced New Year's Eve restrictions, with checkpoints and limits on traffic towards Seaview in Karachi, and road controls in Lahore, where fireworks are planned at nine venues. Officers warned that celebratory gunfire will be treated as attempted murder, after at least 25 people were hurt that way last New Year.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697129-new-years-eve-major-traffic-curbs-security-measures-announced-across-cities"
+        }
+      ],
+      "timestamp": "Dec 31, 2:19 AM",
+      "publishedAt": "2026-12-31T02:19:44+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Traffic limits may briefly affect trade and deliveries, but no economic effect is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Routine public order planning for a holiday, with no governance implications."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "Safety measures aim to prevent gunfire injuries, but they also bring travel disruption for residents."
+        },
+        "market": {
+          "value": "low",
+          "reason": "A one-night local arrangement with little bearing on investors."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A practical public advisory with no political framing."
+        },
+        "confidence": {
+          "value": "high",
+          "reason": "The full article was read, and it relays specific arrangements announced by the traffic police."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "headline": "Record number of terrorists killed in security ops in 2026: ISPR",
+      "summary": "AI summary: An official year-end statement, attributed to ISPR by Dawn and to the information ministry by Geo, says 4,813 terrorists were killed in 77,610 operations in 2026, including 871 in strikes in Afghanistan. It also puts deaths from terrorism at 1,408, made up of 874 security personnel and 534 civilians, and Dawn reports that incidents in Balochistan rose 52 per cent.",
+      "sources": [
+        {
+          "name": "Dawn News",
+          "url": "https://www.dawn.com/news/2054926/record-number-of-terrorists-killed-in-security-ops-in-2026-ispr"
+        },
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697091-security-forces-leas-killed-4813-terrorists-in-77610-operations-during-2026"
+        }
+      ],
+      "timestamp": "Dec 30, 9:31 PM",
+      "publishedAt": "2026-12-30T21:31:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "negative",
+          "reason": "Continuing violence harms business, and Dawn notes Barrick suspended operations after the Reko Diq attack."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "Heavy losses, rising incidents in Balochistan and cross-border strikes point to continuing instability."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "The statement reports 1,408 deaths in terrorism, including 534 civilians, whatever the operational gains claimed."
+        },
+        "market": {
+          "value": "high",
+          "reason": "Security conditions weigh on investment, especially mining projects in Balochistan."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "Both reports rest on the official statement, with no Afghan, Indian or independent response."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Two outlets carry matching figures, but both draw on one official statement that is not independently verified."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "headline": "Military top brass presses Taliban regime to take 'concrete, verifiable' action against terror safe havens",
+      "summary": "AI summary: The Services Chiefs' Conference, chaired by Field Marshal Asim Munir, called on the Afghan Taliban to take verifiable action against militant sanctuaries, according to ISPR. The forum also said Pakistan would protect its Indus Waters Treaty rights at all costs and that India's unilateral steps cannot change the treaty's legal status.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697077-military-top-brass-presses-taliban-regime-to-take-concrete-verifiable-action-against-terror-safe-havens"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456118/iwt-rights-will-be-protected-at-all-costs-services-chiefs"
+        }
+      ],
+      "timestamp": "Dec 30, 7:15 PM",
+      "publishedAt": "2026-12-30T19:15:00+05:00",
+      "flaggedForReview": true,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "Water rights matter to farming in the long run, but no immediate economic measure is announced."
+        },
+        "political": {
+          "value": "negative",
+          "reason": "The statement reflects unresolved disputes with both Afghanistan and India, with no sign of easing."
+        },
+        "social": {
+          "value": "neutral",
+          "reason": "It restates security and water concerns without a direct change to daily life."
+        },
+        "market": {
+          "value": "medium",
+          "reason": "Tension with two neighbours affects country risk, though nothing new for business is announced."
+        },
+        "lean": {
+          "value": "pro-government",
+          "reason": "The coverage relays the ISPR statement without any Afghan, Indian or independent response."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Two outlets agree on what was said, but both rely on ISPR and one was read only as an excerpt."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "headline": "Building collapse kills five, injures 14 in Punjab's Sheikhupura",
+      "summary": "AI summary: At least five people died and 14 were injured when the roof of a residential building housing industrial workers fell in at Sheikhupura, rescue officials said, with fears that one more worker was trapped. The cause has not been reported, and Chief Minister Maryam Nawaz expressed grief over the deaths.",
+      "sources": [
+        {
+          "name": "Geo News",
+          "url": "https://www.geo.tv/latest/697054-building-collapse-kills-five-injures-14-in-punjabs-sheikhupura"
+        }
+      ],
+      "timestamp": "Dec 30, 5:29 PM",
+      "publishedAt": "2026-12-30T17:29:00+05:00",
+      "flaggedForReview": false,
+      "indicators": {
+        "economic": {
+          "value": "neutral",
+          "reason": "The victims were industrial workers, but no effect on local industry is reported."
+        },
+        "political": {
+          "value": "neutral",
+          "reason": "Officials responded to the emergency, and no institutional fallout is reported."
+        },
+        "social": {
+          "value": "negative",
+          "reason": "Deaths and injuries among workers in shared housing raise serious safety concerns."
+        },
+        "market": {
+          "value": "low",
+          "reason": "A local tragedy with no wider market effect described."
+        },
+        "lean": {
+          "value": "balanced",
+          "reason": "A factual account from rescue and district officials with no political argument."
+        },
+        "confidence": {
+          "value": "medium",
+          "reason": "Rescue officials are named, but the toll could change and the cause is unknown."
+        }
+      }
+    }
+  ]
+}
