@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-25T23:14:50+05:00",
-  "periodStart": "2026-12-17",
-  "periodEnd": "2026-12-25",
-  "periodLabel": "Dec 17 to Dec 25, 2026",
+  "generatedAt": "2027-01-01T23:15:01+05:00",
+  "periodStart": "2026-12-25",
+  "periodEnd": "2026-12-31",
+  "periodLabel": "Dec 25 to Dec 31, 2026",
   "totalArticles": 72,
   "stats": {
     "economic": {
-      "positive": 6,
+      "positive": 7,
       "neutral": 56,
-      "negative": 10
+      "negative": 9
     },
     "political": {
-      "positive": 9,
-      "neutral": 47,
-      "negative": 16
+      "positive": 3,
+      "neutral": 49,
+      "negative": 20
     },
     "social": {
-      "positive": 11,
-      "neutral": 42,
-      "negative": 19
+      "positive": 6,
+      "neutral": 38,
+      "negative": 28
     }
   },
   "summary": [
-    "This roundup covers the seven most recent recorded days, Dec 17 to Dec 25, 2026. Dec 21 and Dec 23 have no entries in Miqyas's history, so the window spans nine calendar days with two missing, and Dec 17 and 18 also appeared in last week's roundup. Across those seven days Miqyas analysed 72 articles. Social readings were the most negative, at 19 (26.4%) against 11 positive (15.3%). Political readings leaned negative too, with 16 (22.2%) against 9 positive (12.5%). Economic readings stayed mostly neutral (77.8%), with 10 negative (13.9%) and 6 positive (8.3%). One pattern stands out: all 16 negative political readings came with a review flag, and those 16 were the only flagged stories of the week. The political strain was concentrated in a small group of serious stories, while most political coverage was neutral.",
-    "The dominant storyline was militancy and its growing diplomatic and commercial cost. Mining company Barrick served a force majeure notice at the Reko Diq copper and gold project, where operations remain suspended after an attack this month that the government says killed nine people and that the banned Balochistan Liberation Front claimed. The army separately said militants killed 10 civilians and a soldier in Pasni. Tension with Kabul rose in parallel. The Foreign Office said Pakistan could not indefinitely bear the consequences of what it called the Afghan Taliban's counter-terrorism failure, and Information Minister Attaullah Tarar later said Pakistani strikes in Paktika had killed 19 militants. By Dec 25 the coverage had turned to a suicide bombing at a funeral gathering in Khyber's Bara tehsil, which Dawn reported killed more than 20 people. Officials alleged Indian involvement in the Reko Diq attack, and the Khyber Pakhtunkhwa governor alleged Indian and Israeli backing for militants based in Afghanistan. Neither report independently verified those allegations.",
-    "Domestic politics supplied the second cluster, much of it about institutions and custody. PTI leaders demanded proof of life for detained party figures on Dec 18. Days later Peshawar police told a court they had not arrested former Khyber Pakhtunkhwa chief minister Sohail Afridi and did not know where he was, which conflicts with earlier official statements that he was in protective custody. Lawmakers also protested the detention of JUI-F's Maulana Abdul Ghafoor Haideri, which Islamabad's police chief described as protective custody. The argument about new provinces continued: Bilawal Bhutto-Zardari alleged 'conspiracies' to divide Sindh, while Interior Minister Mohsin Naqvi said consultation would decide the matter. On the economic side, the negative readings had varied causes. Four of the 10 came with flagged stories: three on militant attacks and one on Punjab's sugar mills, which stopped crushing after rejecting the Rs425 per maund cane price. The other six included the end of the fuel relief scheme, lower car sales, extended early closing hours for shops and an IMF official's description of a slower recovery.",
-    "Miqyas's lean reading was balanced on 64 of 72 articles, but the exceptions moved in one direction. Seven were marked pro-government, up from two in last week's roundup, and one pro-opposition. The pro-government readings mostly reflect stories built on official statements with no other voice, including two flagged ones: the military spokesperson's remarks on Reko Diq and the governor's on the Khyber bombing. The pro-opposition reading was the PTI story, which carried no government or police response. Confidence was also weaker. Only 9 articles were rated high, against 23 last week, and two were rated low. None of the 16 flagged stories reached high confidence, so the week's most consequential reports also rest on its thinnest verification. The Paktika strikes story is the clearest case: it was rated low because it came from a short excerpt carrying only the Pakistani government's preliminary account, so the figure of 19 should be read as a claim and not an established toll."
+    "Miqyas analysed 72 articles across the seven days from Dec 25 to Dec 31, 2026, with an entry for every day (Dec 25 also appeared in last week's roundup). Social readings carried the most strain: 28 were negative (38.9%) and only 6 positive (8.3%). Political readings followed, with 20 negative (27.8%) and 3 positive (4.2%). Both negative shares rose from last week, when they stood at 26.4% and 22.2%. Economic readings stayed mostly neutral (77.8%), with 9 negative (12.5%) and 7 positive (9.7%). The two negative clusters have different roots. All 20 negative political readings belong to stories flagged for review, mainly on militancy, foreign conflict and the provinces dispute. The social total is broader: 13 of its 28 negatives came from unflagged stories, including deadly snow and landslides in AJK, a building collapse that killed at least five people in Sheikhupura, and mobile wallet outages.",
+    "Militancy and the standoff with Kabul dominated, accounting for 9 of the 20 flagged stories. The week opened with the aftermath of the suicide bombing at a funeral in Khyber's Bara tehsil, where Dawn reported at least 22 dead, and closed with year-end tallies that do not match. The Center for Research and Security Studies (CRSS), a think tank, counted 3,801 violence-linked deaths in Pakistan in 2026, the most since 2015, and said over 62% of them were militants. The official year-end statement claimed 4,813 militants killed, including 871 in strikes in Afghanistan. Set those 871 aside and the official militant count is still 3,942, more than the think tank's total for everyone killed. The two sources sit much closer on other deaths: the official statement gives 1,408 security personnel and civilians, while the CRSS percentages imply roughly 1,400. The wide gap is therefore in how many militants died, and the coverage Miqyas read does not explain it. Differences in method or cut-off date may play a part. On diplomacy, Taliban Foreign Minister Amir Khan Muttaqi said Kabul remained open to talks but called Islamabad's demands unworkable, and Pakistan's Foreign Office answered that progress depends on verifiable action against militant groups.",
+    "Two other storylines stood out. At home, the argument about new provinces set the ruling coalition's partners against each other in public. President Asif Ali Zardari said he would never sign a law dividing Sindh, Defence Minister Khawaja Asif replied that new provinces would be administrative units and not a division of the country, and Bilawal Bhutto Zardari called for deeper devolution instead. Bilawal also said he would not join any plot against the prime minister, which suggests a dispute being fought inside the coalition, at least for now. Abroad, four flagged stories tracked the confrontation between the United States and Cuba as it moved from aircraft deployments to a US strike on a Havana naval shipyard, then to talks President Trump described as very good. Pakistan's Foreign Office said it was watching closely and took no position. The economic positives were more practical, led by an announced cut in the industrial power tariff from Rs36.82 to Rs25.20 per unit from Jan 1. That is a promise of lower costs, and its effect on output and jobs is still to be seen.",
+    "The lean readings deserve attention. Miqyas rated 58 of the 72 articles balanced and 14 pro-government (19.4%), double last week's seven, and none pro-opposition. That label describes how a story was built, not whether its claims are false: these reports typically relayed a minister, an agency or the military with no other voice. Most were routine, but three were flagged, including the official year-end security figures. By contrast, every flagged story on the provinces dispute was rated balanced, although two of the three were marked as carrying mainly one side or no response from other parties. Confidence was modest as well, with 64 articles rated medium, 5 high and 3 low. Two of the low ratings went to law enforcement accounts that appeared without a reply or independent confirmation: a case against a TikToker over alleged anti-state claims, and a shooting in which Punjab's Crime Control Department said it killed four wanted men. Only one of the 20 flagged stories, the Foreign Office reply to Kabul, reached high confidence, and that rating covers what was said, not whether the underlying claims are proven."
   ],
   "notableStories": [
     {
-      "headline": "Barrick invokes force majeure at Reko Diq",
-      "context": "Barrick served the notice on its partners with all operations at the flagship copper and gold project still suspended after this month's deadly attack, turning a security incident into an investment problem.",
+      "headline": "Violence-linked deaths hit 11-year high in 2026: report",
+      "context": "A think tank counted 3,801 violence-linked deaths in Pakistan in 2026, up 11% on the previous year, with Balochistan recording the highest toll.",
+      "sourceName": "Geo News",
+      "sourceUrl": "https://www.geo.tv/latest/696890-pakistan-records-3801-violence-related-deaths-in-2026-highest-in-over-a-decade"
+    },
+    {
+      "headline": "Record number of terrorists killed in security ops in 2026: ISPR",
+      "context": "The official year-end account claims 4,813 militants killed and reports 1,408 deaths from terrorism, figures best read beside the think tank's different tally.",
       "sourceName": "Dawn News",
-      "sourceUrl": "https://www.dawn.com/news/2052970/barrick-invokes-force-majeure-at-reko-diq"
+      "sourceUrl": "https://www.dawn.com/news/2054926/record-number-of-terrorists-killed-in-security-ops-in-2026-ispr"
     },
     {
-      "headline": "Targeted strikes kill 19 in Afghanistan",
-      "context": "Pakistan's information minister said strikes in Paktika province killed 19 militants, a significant claim that Miqyas rated low confidence because it rests on one government's account in a short excerpt.",
-      "sourceName": "Business Recorder",
-      "sourceUrl": "https://www.brecorder.com/news/40455106/targeted-strikes-kill-19-in-afghanistan"
+      "headline": "Pakistan links 'meaningful talks' with Taliban regime to verifiable action against terrorists",
+      "context": "Islamabad's reply to the Taliban foreign minister shows both sides still professing openness to talks while remaining far apart on terms.",
+      "sourceName": "Geo News",
+      "sourceUrl": "https://www.geo.tv/latest/696816-meaningful-progress-in-talks-requires-verifiable-action-against-terrorists-islamabad-tells-taliban-regime"
     },
     {
-      "headline": "KP governor announces financial package for those killed, injured in Khyber suicide attack",
-      "context": "A suicide bombing at a funeral gathering killed more than 20 people, according to Dawn, making it the deadliest attack among this week's flagged stories.",
+      "headline": "'Jugular vein': President Zardari vows Karachi can't be separated from Sindh come what may",
+      "context": "The president's vow never to sign a law dividing Sindh sharpened a public dispute between the PPP and its coalition partner, the PML-N.",
+      "sourceName": "Geo News",
+      "sourceUrl": "https://www.geo.tv/latest/696694-jugular-vein-president-zardari-vows-karachi-cant-be-separated-from-sindh-come-what-may"
+    },
+    {
+      "headline": "Trump hails 'extremely good' Cuba talks as world warns against more strikes",
+      "context": "A day after a US strike on a Havana shipyard, Washington described promising talks while the UN chief urged restraint and Russia and China criticised the action.",
       "sourceName": "Dawn News",
-      "sourceUrl": "https://www.dawn.com/news/2053707/kp-governor-announces-financial-package-for-those-killed-injured-in-khyber-suicide-attack"
-    },
-    {
-      "headline": "Peshawar police deny knowledge of Sohail Afridi's whereabouts",
-      "context": "Police told a court they did not know where the former Khyber Pakhtunkhwa chief minister was, which conflicts with earlier official statements that he was in protective custody.",
-      "sourceName": "Dawn News",
-      "sourceUrl": "https://www.dawn.com/news/2053414/peshawar-police-deny-knowledge-of-sohail-afridis-whereabouts"
-    },
-    {
-      "headline": "Sugar mills shut across Punjab as farmers threaten protests",
-      "context": "A dispute about the official cane price halted crushing across the province and left growers holding harvested crops, the week's clearest flagged story about household and farm incomes.",
-      "sourceName": "Business Recorder",
-      "sourceUrl": "https://www.brecorder.com/news/40454741/sugar-mills-shut-across-punjab-as-farmers-threaten-protests"
+      "sourceUrl": "https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
     }
   ]
 }
